@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi · Pelajaran AI</title>
+<style>
+  :root { --canvas: #F7F4EC; --ink: #1B2340; --soft: #5B6480; --accent: #2C3DB0; }
+  @media (prefers-color-scheme: dark) { :root { --canvas: #11131B; --ink: #ECEEF6; --soft: #A4ABC3; --accent: #A9B4FF; } }
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 17px/1.55 -apple-system, system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; }
+  p { margin: 0 0 12px; }
+  .meta { color: var(--soft); font-size: 14px; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); margin: 40px 0; }
+</style>
+</head>
+<body>
+<main>
+  <!-- Mismo texto que PelajaranAI/UI/Settings/PAPrivacyPolicyView.swift -->
+  <h1>Kebijakan Privasi Pelajaran AI</h1>
+  <p class="meta">Terakhir diperbarui 24 September 2026</p>
+
+  <h2>Tanpa akun</h2>
+  <p>Pelajaran AI tidak memakai akun. Kami tidak mengumpulkan nama, email, nomor telepon, lokasi, atau kontak.</p>
+  <h2>Foto dan PDF</h2>
+  <p>Foto dan PDF dibaca langsung di iPhone kamu (pengenalan teks Apple Vision). Fotonya tidak pernah dikirim ke mana pun.</p>
+  <h2>Teks materi</h2>
+  <p>Untuk membuat ringkasan, kuis, dan flashcard, teks yang terbaca dikirim melalui server kami (Supabase) ke Anthropic (Claude). Server kami tidak menyimpan teks itu: yang disimpan hanya sidik jari (hash) teks dan jumlah pemakaian untuk jatah harian, lalu dihapus otomatis. Anthropic tidak memakai data API untuk melatih modelnya dan hanya menyimpannya sementara sesuai kebijakan privasinya.</p>
+  <h2>ID instalasi</h2>
+  <p>Aplikasi membuat ID acak untuk iPhone ini. ID ini dipakai untuk menghitung jatah gratis harian dan memeriksa langganan, dan tidak bisa dipakai untuk mengenali kamu. ID disimpan di Keychain perangkat supaya jatah gratis tidak berulang saat aplikasi dipasang ulang.</p>
+  <h2>Langganan</h2>
+  <p>Pembayaran diproses oleh Apple. RevenueCat memverifikasi langgananmu dengan ID instalasi tadi, tanpa data pribadi.</p>
+  <h2>Perpustakaan</h2>
+  <p>Materi, ringkasan, kuis, dan flashcard hanya tersimpan di iPhone ini. Menghapus materi atau aplikasi akan menghapusnya.</p>
+  <h2>Pelacakan</h2>
+  <p>Pelajaran AI tidak melacak kamu, tidak menampilkan iklan, dan tidak membagikan data ke pengiklan.</p>
+
+  <hr>
+
+  <h1 lang="en">Pelajaran AI Privacy Policy</h1>
+  <div lang="en">
+    <p class="meta">Last updated 24 September 2026</p>
+    <h2>No account</h2>
+    <p>Pelajaran AI has no accounts. We do not collect names, email addresses, phone numbers, location or contacts.</p>
+    <h2>Photos and PDFs</h2>
+    <p>Photos and PDFs are read on your iPhone (Apple Vision text recognition). Photos are never sent anywhere.</p>
+    <h2>Study text</h2>
+    <p>To create summaries, quizzes and flashcards, the recognised text is sent through our server (Supabase) to Anthropic (Claude). Our server does not store that text: it keeps only a fingerprint (hash) of the text and usage counts for the daily allowance, which are deleted automatically. Anthropic does not use API data to train its models and keeps it only temporarily, under its privacy policy.</p>
+    <h2>Install ID</h2>
+    <p>The app creates a random ID for this iPhone. It is used to count the daily free allowance and to check the subscription, and it cannot identify you. It is stored in the device Keychain so the free allowance does not reset when the app is reinstalled.</p>
+    <h2>Subscription</h2>
+    <p>Payments are processed by Apple. RevenueCat verifies your subscription using that install ID, without personal data.</p>
+    <h2>Library</h2>
+    <p>Materials, summaries, quizzes and flashcards are stored only on this iPhone. Deleting a material or the app deletes them.</p>
+    <h2>Tracking</h2>
+    <p>Pelajaran AI does not track you, show ads or share data with advertisers.</p>
+  </div>
+</main>
+</body>
+</html>
