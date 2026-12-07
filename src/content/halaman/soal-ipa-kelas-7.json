@@ -1,0 +1,242 @@
+{
+  "slug": "soal-ipa-kelas-7",
+  "mapel": "IPA",
+  "kelas": 7,
+  "jenjang": "SMP",
+  "title": "Soal IPA Kelas 7 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal IPA kelas 7 SMP Kurikulum Merdeka dengan kunci jawaban, pembahasan mudah dipahami, dan rangkuman materi tiap bab semester 1 dan 2.",
+  "intro": "Halaman ini merangkum materi IPA kelas 7 SMP Kurikulum Merdeka untuk semester 1 dan 2: hakikat ilmu sains dan metode ilmiah, zat dan perubahannya, suhu dan kalor, gerak dan gaya, klasifikasi makhluk hidup, serta ekologi dan keanekaragaman hayati Indonesia. Setiap bab dilengkapi poin penting dan latihan soal beserta pembahasannya.",
+  "bab": [
+    {
+      "judul": "Hakikat Ilmu Sains dan Metode Ilmiah",
+      "semester": 1,
+      "ringkasan": "Ilmu sains mempelajari alam dan gejalanya melalui pengamatan dan percobaan. Untuk memperoleh pengetahuan yang dapat dipercaya, ilmuwan menggunakan metode ilmiah, yaitu langkah sistematis mulai dari mengamati, merumuskan masalah, menyusun hipotesis, melakukan percobaan, menganalisis data, hingga menarik kesimpulan. Dalam percobaan kita sering melakukan pengukuran. Besaran adalah sesuatu yang dapat diukur dan dinyatakan dengan angka serta satuan. Besaran dibagi menjadi besaran pokok, seperti panjang, massa, dan waktu, serta besaran turunan yang diturunkan dari besaran pokok, seperti kecepatan dan luas.",
+      "poin": [
+        "7 besaran pokok SI: panjang (m), massa (kg), waktu (s), suhu (K), kuat arus (A), intensitas cahaya (cd), jumlah zat (mol)",
+        "Besaran turunan: luas (m²), volume (m³), kecepatan (m/s), massa jenis (kg/m³), gaya (N)",
+        "1 km/jam = 1.000 m / 3.600 s; untuk mengubah km/jam ke m/s bagi dengan 3,6",
+        "Alat ukur: mistar, jangka sorong, mikrometer sekrup, neraca, stopwatch, termometer"
+      ],
+      "contoh": "36 km/jam = 36 × 1.000 m / 3.600 s = 10 m/s."
+    },
+    {
+      "judul": "Zat dan Perubahannya",
+      "semester": 1,
+      "ringkasan": "Zat adalah segala sesuatu yang memiliki massa dan menempati ruang. Berdasarkan wujudnya, zat dibedakan menjadi padat, cair, dan gas, yang berbeda dalam susunan dan gerak partikelnya. Zat dapat berubah wujud karena menyerap atau melepas kalor, misalnya mencair, membeku, menguap, mengembun, menyublim, dan mengkristal. Setiap zat memiliki massa jenis tertentu yang dihitung dari massa dibagi volume. Perubahan zat dibedakan menjadi perubahan fisika, yang tidak menghasilkan zat baru, dan perubahan kimia, yang menghasilkan zat baru, seperti besi berkarat atau kayu terbakar.",
+      "poin": [
+        "Massa jenis: ρ = m / V (satuan g/cm³ atau kg/m³)",
+        "Benda terapung jika ρ benda < ρ zat cair, tenggelam jika ρ benda > ρ zat cair",
+        "Menyublim: padat → gas; mengkristal (deposisi): gas → padat",
+        "Ciri perubahan kimia: terbentuk zat baru, perubahan warna, muncul gas, endapan, atau perubahan suhu"
+      ],
+      "contoh": "Batu bermassa 60 g dan bervolume 20 cm³ memiliki massa jenis 60 / 20 = 3 g/cm³."
+    },
+    {
+      "judul": "Suhu, Kalor, dan Pemuaian",
+      "semester": 1,
+      "ringkasan": "Suhu menyatakan derajat panas atau dingin suatu benda dan diukur dengan termometer. Skala suhu yang umum adalah Celsius, Reamur, Fahrenheit, dan Kelvin. Kalor adalah energi panas yang berpindah dari benda bersuhu tinggi ke benda bersuhu rendah. Banyaknya kalor untuk menaikkan suhu benda bergantung pada massa, kalor jenis, dan kenaikan suhunya. Kalor dapat berpindah secara konduksi, konveksi, dan radiasi. Benda yang dipanaskan umumnya memuai, sehingga pada rel kereta dan kabel listrik diberi celah atau dibuat kendur.",
+      "poin": [
+        "°F = (9/5 × °C) + 32; K = °C + 273; °R = 4/5 × °C",
+        "Kalor: Q = m × c × ΔT",
+        "Pemuaian panjang: ΔL = L₀ × α × ΔT",
+        "Konduksi lewat zat padat, konveksi lewat aliran zat cair/gas, radiasi tanpa perantara"
+      ],
+      "contoh": "Suhu 25 °C = 25 + 273 = 298 K."
+    },
+    {
+      "judul": "Gerak dan Gaya",
+      "semester": 2,
+      "ringkasan": "Benda dikatakan bergerak jika kedudukannya berubah terhadap titik acuan. Jarak adalah panjang lintasan yang ditempuh, sedangkan perpindahan adalah perubahan posisi dari awal ke akhir. Kelajuan dihitung dari jarak dibagi waktu. Gerak lurus beraturan memiliki kecepatan tetap, sedangkan gerak lurus berubah beraturan memiliki percepatan tetap. Gaya adalah tarikan atau dorongan yang dapat mengubah gerak, arah, atau bentuk benda. Hukum Newton menjelaskan hubungan gaya dan gerak, termasuk kelembaman (hukum I), F = m × a (hukum II), serta aksi-reaksi (hukum III).",
+      "poin": [
+        "Kelajuan: v = s / t",
+        "Resultan gaya searah dijumlahkan, berlawanan arah dikurangkan",
+        "Hukum II Newton: a = ΣF / m",
+        "Gaya gesek selalu berlawanan arah dengan gerak benda",
+        "Berat: w = m × g"
+      ],
+      "contoh": "Mobil menempuh 120 km dalam 2 jam, kelajuannya 120 / 2 = 60 km/jam."
+    },
+    {
+      "judul": "Klasifikasi Makhluk Hidup",
+      "semester": 2,
+      "ringkasan": "Klasifikasi adalah pengelompokan makhluk hidup berdasarkan persamaan dan perbedaan ciri. Tujuannya mempermudah mempelajari makhluk hidup yang sangat beragam serta mengetahui hubungan kekerabatannya. Tingkatan klasifikasi disebut takson, dari yang tertinggi: kingdom, filum (divisio untuk tumbuhan), kelas, ordo, famili, genus, dan spesies. Semakin rendah takson, semakin banyak persamaan ciri dan semakin dekat kekerabatannya. Setiap spesies diberi nama ilmiah dengan sistem binomial nomenklatur dari Carolus Linnaeus, yaitu dua kata: nama genus dan penunjuk spesies.",
+      "poin": [
+        "Urutan takson: kingdom – filum/divisio – kelas – ordo – famili – genus – spesies",
+        "Binomial nomenklatur: kata pertama huruf besar, kata kedua huruf kecil, dicetak miring atau digarisbawahi",
+        "Contoh: padi = Oryza sativa, kucing = Felis catus",
+        "Kunci determinasi dipakai untuk mengidentifikasi makhluk hidup"
+      ]
+    },
+    {
+      "judul": "Ekologi dan Keanekaragaman Hayati Indonesia",
+      "semester": 2,
+      "ringkasan": "Ekologi mempelajari hubungan makhluk hidup dengan sesamanya dan dengan lingkungannya. Ekosistem terdiri atas komponen biotik dan abiotik yang saling memengaruhi. Dalam ekosistem terjadi aliran energi melalui rantai makanan dan jaring-jaring makanan, mulai dari produsen, konsumen, hingga pengurai. Makhluk hidup juga berinteraksi melalui simbiosis, kompetisi, dan predasi. Indonesia memiliki keanekaragaman hayati yang sangat tinggi, termasuk banyak hewan dan tumbuhan endemik seperti komodo, anoa, dan bunga Rafflesia arnoldii. Keanekaragaman ini perlu dijaga dari kerusakan habitat dan perburuan liar.",
+      "poin": [
+        "Mutualisme: saling untung (lebah dan bunga)",
+        "Komensalisme: satu untung, satu tidak dirugikan (anggrek dan pohon inang)",
+        "Parasitisme: satu untung, satu dirugikan (benalu dan pohon mangga)",
+        "Hewan endemik: hanya ditemukan di wilayah tertentu, misalnya komodo di Nusa Tenggara Timur"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Hakikat Ilmu Sains dan Metode Ilmiah",
+      "q": "Satuan Internasional (SI) untuk besaran massa adalah …",
+      "options": ["Gram", "Newton", "Ons", "Kilogram"],
+      "answer": 3,
+      "pembahasan": "Satuan SI massa adalah kilogram (kg). Newton adalah satuan gaya, sedangkan gram dan ons bukan satuan SI."
+    },
+    {
+      "bab": "Hakikat Ilmu Sains dan Metode Ilmiah",
+      "q": "Besaran berikut yang termasuk besaran turunan adalah …",
+      "options": ["Panjang", "Massa", "Kecepatan", "Suhu"],
+      "answer": 2,
+      "pembahasan": "Kecepatan diturunkan dari besaran pokok panjang dan waktu (m/s), sehingga termasuk besaran turunan. Panjang, massa, dan suhu adalah besaran pokok."
+    },
+    {
+      "bab": "Hakikat Ilmu Sains dan Metode Ilmiah",
+      "q": "Sebuah sepeda motor melaju dengan kecepatan 72 km/jam. Kecepatan tersebut sama dengan …",
+      "options": ["20 m/s", "7,2 m/s", "72 m/s", "200 m/s"],
+      "answer": 0,
+      "pembahasan": "72 km/jam = 72 × 1.000 m / 3.600 s = 72.000 / 3.600 = 20 m/s."
+    },
+    {
+      "bab": "Zat dan Perubahannya",
+      "q": "Kapur barus di dalam lemari lama-kelamaan habis tanpa meninggalkan cairan. Peristiwa perubahan wujud ini disebut …",
+      "options": ["Mencair", "Menguap", "Menyublim", "Mengkristal"],
+      "answer": 2,
+      "pembahasan": "Kapur barus berubah langsung dari padat menjadi gas tanpa melalui wujud cair. Peristiwa ini disebut menyublim."
+    },
+    {
+      "bab": "Zat dan Perubahannya",
+      "q": "Sebuah benda bermassa 300 gram memiliki volume 120 cm³. Massa jenis benda tersebut adalah …",
+      "options": ["0,4 g/cm³", "2,5 g/cm³", "25 g/cm³", "3,6 g/cm³"],
+      "answer": 1,
+      "pembahasan": "ρ = m / V = 300 / 120 = 2,5 g/cm³."
+    },
+    {
+      "bab": "Zat dan Perubahannya",
+      "q": "Peristiwa berikut yang termasuk perubahan kimia adalah …",
+      "options": ["Es batu mencair", "Kertas digunting", "Gula larut dalam air", "Besi berkarat"],
+      "answer": 3,
+      "pembahasan": "Besi berkarat menghasilkan zat baru, yaitu karat (besi oksida), sehingga termasuk perubahan kimia. Tiga peristiwa lain tidak menghasilkan zat baru."
+    },
+    {
+      "bab": "Zat dan Perubahannya",
+      "q": "Sebuah balok bermassa 400 gram dan bervolume 500 cm³ dimasukkan ke dalam air (massa jenis air 1 g/cm³). Balok tersebut akan …",
+      "options": ["Terapung", "Melayang", "Tenggelam", "Larut"],
+      "answer": 0,
+      "pembahasan": "Massa jenis balok = 400 / 500 = 0,8 g/cm³. Karena lebih kecil daripada massa jenis air (1 g/cm³), balok terapung."
+    },
+    {
+      "bab": "Suhu, Kalor, dan Pemuaian",
+      "q": "Suhu 50 °C jika dinyatakan dalam skala Fahrenheit adalah …",
+      "options": ["90 °F", "122 °F", "82 °F", "132 °F"],
+      "answer": 1,
+      "pembahasan": "°F = (9/5 × 50) + 32 = 90 + 32 = 122 °F."
+    },
+    {
+      "bab": "Suhu, Kalor, dan Pemuaian",
+      "q": "Suhu 40 °C sama dengan …",
+      "options": ["233 K", "273 K", "313 K", "340 K"],
+      "answer": 2,
+      "pembahasan": "K = °C + 273 = 40 + 273 = 313 K."
+    },
+    {
+      "bab": "Suhu, Kalor, dan Pemuaian",
+      "q": "Air bermassa 2 kg dipanaskan dari 25 °C menjadi 35 °C. Jika kalor jenis air 4.200 J/kg °C, kalor yang diperlukan adalah …",
+      "options": ["8.400 J", "42.000 J", "840.000 J", "84.000 J"],
+      "answer": 3,
+      "pembahasan": "ΔT = 35 - 25 = 10 °C. Q = m × c × ΔT = 2 × 4.200 × 10 = 84.000 J."
+    },
+    {
+      "bab": "Suhu, Kalor, dan Pemuaian",
+      "q": "Batang besi sepanjang 2 m (koefisien muai panjang 0,000012/°C) dipanaskan sehingga suhunya naik 50 °C. Panjang batang setelah dipanaskan adalah …",
+      "options": ["2,0012 m", "2,012 m", "2,0006 m", "2,12 m"],
+      "answer": 0,
+      "pembahasan": "ΔL = L₀ × α × ΔT = 2 × 0,000012 × 50 = 0,0012 m. Panjang akhir = 2 + 0,0012 = 2,0012 m."
+    },
+    {
+      "bab": "Gerak dan Gaya",
+      "q": "Seorang siswa berlari menempuh jarak 150 m dalam waktu 30 sekon. Kelajuan rata-ratanya adalah …",
+      "options": ["3 m/s", "5 m/s", "15 m/s", "45 m/s"],
+      "answer": 1,
+      "pembahasan": "v = s / t = 150 / 30 = 5 m/s."
+    },
+    {
+      "bab": "Gerak dan Gaya",
+      "q": "Sebuah meja didorong dengan gaya 20 N ke kanan dan ditarik dengan gaya 8 N ke kiri. Resultan gayanya adalah …",
+      "options": ["28 N ke kanan", "12 N ke kiri", "12 N ke kanan", "28 N ke kiri"],
+      "answer": 2,
+      "pembahasan": "Gaya berlawanan arah dikurangkan: 20 - 8 = 12 N. Arahnya mengikuti gaya yang lebih besar, yaitu ke kanan."
+    },
+    {
+      "bab": "Gerak dan Gaya",
+      "q": "Sebuah kotak bermassa 5 kg ditarik dengan gaya 30 N di lantai yang memiliki gaya gesek 10 N. Percepatan kotak adalah …",
+      "options": ["2 m/s²", "6 m/s²", "8 m/s²", "4 m/s²"],
+      "answer": 3,
+      "pembahasan": "Resultan gaya = 30 - 10 = 20 N. Menurut hukum II Newton, a = ΣF / m = 20 / 5 = 4 m/s²."
+    },
+    {
+      "bab": "Klasifikasi Makhluk Hidup",
+      "q": "Takson yang tepat berada satu tingkat di bawah famili adalah …",
+      "options": ["Ordo", "Kelas", "Genus", "Filum"],
+      "answer": 2,
+      "pembahasan": "Urutan takson: kingdom – filum – kelas – ordo – famili – genus – spesies. Satu tingkat di bawah famili adalah genus."
+    },
+    {
+      "bab": "Klasifikasi Makhluk Hidup",
+      "q": "Penulisan nama ilmiah padi yang benar menurut aturan binomial nomenklatur (dengan cetak miring) adalah …",
+      "options": ["Oryza Sativa", "Oryza sativa", "oryza sativa", "ORYZA SATIVA"],
+      "answer": 1,
+      "pembahasan": "Kata pertama (genus) diawali huruf besar dan kata kedua (penunjuk spesies) seluruhnya huruf kecil: Oryza sativa."
+    },
+    {
+      "bab": "Klasifikasi Makhluk Hidup",
+      "q": "Kucing rumah (Felis catus), kucing liar (Felis silvestris), dan harimau (Panthera tigris) termasuk famili Felidae. Kucing rumah lebih dekat kekerabatannya dengan kucing liar karena …",
+      "options": ["Ketiganya berada dalam famili yang sama", "Kucing rumah dan kucing liar berada dalam genus yang sama sehingga persamaan cirinya lebih banyak", "Ukuran tubuh kucing rumah dan kucing liar sama persis", "Kucing rumah dan kucing liar sama-sama karnivora"],
+      "answer": 1,
+      "pembahasan": "Kucing rumah dan kucing liar sama-sama bergenus Felis, sedangkan harimau bergenus Panthera. Semakin rendah takson yang sama, semakin banyak persamaan dan semakin dekat kekerabatannya. Harimau juga karnivora, jadi sifat itu tidak membedakan."
+    },
+    {
+      "bab": "Ekologi dan Keanekaragaman Hayati Indonesia",
+      "q": "Contoh simbiosis mutualisme adalah hubungan antara …",
+      "options": ["Lebah dan bunga", "Benalu dan pohon mangga", "Ikan remora dan ikan hiu", "Cacing pita dan manusia"],
+      "answer": 0,
+      "pembahasan": "Lebah memperoleh nektar dan bunga terbantu penyerbukannya, sehingga keduanya untung. Benalu dan cacing pita adalah parasitisme, remora dan hiu adalah komensalisme."
+    },
+    {
+      "bab": "Ekologi dan Keanekaragaman Hayati Indonesia",
+      "q": "Perhatikan rantai makanan: rumput → belalang → katak → ular → elang. Jika populasi katak menurun drastis, yang paling mungkin terjadi adalah …",
+      "options": ["Rumput bertambah banyak", "Ular bertambah banyak", "Belalang berkurang", "Belalang bertambah banyak"],
+      "answer": 3,
+      "pembahasan": "Katak adalah pemangsa belalang. Jika katak berkurang, belalang tidak banyak dimangsa sehingga populasinya bertambah, rumput justru berkurang, dan ular kekurangan makanan."
+    },
+    {
+      "bab": "Ekologi dan Keanekaragaman Hayati Indonesia",
+      "q": "Hewan endemik Indonesia yang habitat aslinya hanya di Pulau Komodo dan pulau-pulau sekitarnya di Nusa Tenggara Timur adalah …",
+      "options": ["Komodo", "Orangutan", "Harimau Sumatra", "Gajah Asia"],
+      "answer": 0,
+      "pembahasan": "Komodo (Varanus komodoensis) hanya hidup alami di Pulau Komodo, Rinca, Flores, dan pulau kecil sekitarnya di NTT. Orangutan dan harimau Sumatra hidup di Sumatra atau Kalimantan."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang dipelajari di IPA kelas 7 semester 1?",
+      "a": "Pada semester 1 umumnya dipelajari hakikat ilmu sains dan metode ilmiah (termasuk besaran dan pengukuran), zat dan perubahannya, serta suhu, kalor, dan pemuaian. Semester 2 berlanjut ke gerak dan gaya, klasifikasi makhluk hidup, serta ekologi dan keanekaragaman hayati. Urutan bab bisa sedikit berbeda di setiap sekolah, jadi tetap cocokkan dengan jadwal dan kisi-kisi dari guru."
+    },
+    {
+      "q": "Bagaimana cara mudah mengubah satuan km/jam ke m/s?",
+      "a": "Bagi nilai km/jam dengan 3,6. Contohnya, 72 km/jam dibagi 3,6 sama dengan 20 m/s. Angka 3,6 berasal dari 3.600 detik dibagi 1.000 meter. Sebaliknya, untuk mengubah m/s ke km/jam, kalikan dengan 3,6. Trik ini sangat sering dipakai pada soal kelajuan dan gerak, jadi latih sampai hafal di luar kepala."
+    },
+    {
+      "q": "Rumus apa saja yang wajib dihafal untuk ujian IPA kelas 7?",
+      "a": "Rumus yang paling sering muncul adalah massa jenis (ρ = m/V), konversi suhu (°F = 9/5 °C + 32 dan K = °C + 273), kalor (Q = m × c × ΔT), pemuaian panjang (ΔL = L₀ × α × ΔT), kelajuan (v = s/t), dan hukum II Newton (a = F/m). Pahami juga arti setiap simbol beserta satuannya agar tidak salah memasukkan angka."
+    },
+    {
+      "q": "Bagaimana cara belajar IPA kelas 7 supaya lebih paham?",
+      "a": "Kaitkan materi dengan kejadian sehari-hari, misalnya es mencair untuk perubahan wujud atau rel kereta untuk pemuaian. Coba percobaan sederhana di rumah, seperti mengamati benda terapung dan tenggelam di air. Setelah membaca rangkuman, kerjakan latihan soal dan pelajari pembahasan untuk jawaban yang salah. Belajar rutin 20 menit setiap hari lebih efektif daripada belajar lama sekaligus."
+    }
+  ]
+}

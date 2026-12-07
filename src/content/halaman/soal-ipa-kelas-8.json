@@ -1,0 +1,244 @@
+{
+  "slug": "soal-ipa-kelas-8",
+  "mapel": "IPA",
+  "kelas": 8,
+  "jenjang": "SMP",
+  "title": "Soal IPA Kelas 8 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal IPA kelas 8 SMP Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi semester 1 dan 2.",
+  "intro": "Halaman ini merangkum materi IPA kelas 8 SMP Kurikulum Merdeka untuk semester 1 dan 2: sistem organisasi kehidupan, usaha dan pesawat sederhana, tekanan zat, getaran, gelombang, dan cahaya, unsur, senyawa, dan campuran, serta struktur bumi. Setiap bab dilengkapi poin penting, contoh, dan latihan soal pilihan ganda dengan pembahasan.",
+  "bab": [
+    {
+      "judul": "Sistem Organisasi Kehidupan",
+      "semester": 1,
+      "ringkasan": "Semua makhluk hidup tersusun atas sel, yaitu unit struktural dan fungsional terkecil kehidupan. Di dalam sel terdapat organel dengan fungsi khusus, seperti nukleus sebagai pengatur kegiatan sel, mitokondria sebagai tempat respirasi sel, dan ribosom sebagai tempat sintesis protein. Sel tumbuhan memiliki dinding sel, kloroplas, dan vakuola besar yang tidak dimiliki sel hewan. Sel-sel yang sejenis membentuk jaringan, jaringan membentuk organ, organ-organ bekerja sama dalam sistem organ, dan sistem organ menyusun organisme.",
+      "poin": [
+        "Tingkat organisasi: sel → jaringan → organ → sistem organ → organisme",
+        "Mitokondria: respirasi sel penghasil energi (ATP)",
+        "Kloroplas: tempat fotosintesis, hanya pada sel tumbuhan",
+        "Dinding sel memberi bentuk tetap pada sel tumbuhan"
+      ],
+      "contoh": "Lambung (organ) tersusun atas jaringan otot, jaringan epitel, dan jaringan saraf, serta merupakan bagian dari sistem pencernaan."
+    },
+    {
+      "judul": "Usaha, Energi, dan Pesawat Sederhana",
+      "semester": 1,
+      "ringkasan": "Usaha adalah hasil kali gaya dengan perpindahan yang searah gaya. Energi adalah kemampuan untuk melakukan usaha, misalnya energi kinetik pada benda bergerak dan energi potensial pada benda di ketinggian. Jumlah energi kinetik dan potensial disebut energi mekanik. Untuk mempermudah pekerjaan, manusia menggunakan pesawat sederhana seperti tuas (pengungkit), bidang miring, katrol, dan roda berporos. Pesawat sederhana tidak mengurangi usaha, tetapi memperkecil gaya yang diperlukan atau mengubah arah gaya. Perbandingan beban dan kuasa disebut keuntungan mekanis.",
+      "poin": [
+        "Usaha: W = F × s (joule)",
+        "Energi kinetik: Ek = ½ m v²; energi potensial: Ep = m g h",
+        "Tuas: w × Lb = F × Lk; KM = Lk / Lb",
+        "Bidang miring: KM = s / h = w / F",
+        "Katrol tetap KM = 1; katrol bebas KM = 2"
+      ],
+      "contoh": "Benda 2 kg pada ketinggian 5 m (g = 10 m/s²) memiliki Ep = 2 × 10 × 5 = 100 J."
+    },
+    {
+      "judul": "Tekanan Zat",
+      "semester": 1,
+      "ringkasan": "Tekanan adalah besar gaya yang bekerja pada setiap satuan luas bidang tekan. Semakin besar gaya dan semakin kecil luas bidang, semakin besar tekanannya; karena itu pisau yang tajam lebih mudah memotong. Zat cair memberikan tekanan hidrostatis yang bertambah besar seiring kedalaman. Hukum Pascal menyatakan bahwa tekanan pada zat cair dalam ruang tertutup diteruskan ke segala arah sama besar, prinsip yang dipakai pada dongkrak dan rem hidrolik. Hukum Archimedes menjelaskan gaya angkat zat cair yang membuat kapal dapat terapung.",
+      "poin": [
+        "Tekanan zat padat: P = F / A (pascal, Pa = N/m²)",
+        "Tekanan hidrostatis: Ph = ρ × g × h",
+        "Hukum Pascal: F₁ / A₁ = F₂ / A₂",
+        "Gaya angkat Archimedes: Fa = ρ zat cair × g × V benda tercelup",
+        "Penerapan Archimedes: kapal laut, kapal selam, hidrometer"
+      ]
+    },
+    {
+      "judul": "Getaran, Gelombang, dan Cahaya",
+      "semester": 2,
+      "ringkasan": "Getaran adalah gerak bolak-balik melalui titik setimbang. Banyaknya getaran tiap sekon disebut frekuensi, sedangkan waktu untuk satu getaran disebut periode. Gelombang adalah getaran yang merambat dan membawa energi. Berdasarkan arah getarnya, ada gelombang transversal seperti gelombang tali dan cahaya, serta gelombang longitudinal seperti bunyi. Cahaya merambat lurus dan dapat dipantulkan serta dibiaskan. Pemantulan cahaya pada cermin datar, cermin cekung, dan cermin cembung menghasilkan bayangan dengan sifat berbeda, yang dapat dihitung menggunakan rumus cermin.",
+      "poin": [
+        "f = n / t; T = t / n; f = 1 / T",
+        "Cepat rambat gelombang: v = λ × f",
+        "Rumus cermin: 1/f = 1/s + 1/s'; perbesaran M = s' / s",
+        "Cermin cekung: f positif; cermin cembung: f negatif dan bayangan selalu maya, tegak, diperkecil",
+        "Bunyi tidak dapat merambat di ruang hampa"
+      ]
+    },
+    {
+      "judul": "Unsur, Senyawa, dan Campuran",
+      "semester": 2,
+      "ringkasan": "Materi dapat digolongkan menjadi zat tunggal dan campuran. Zat tunggal terdiri atas unsur dan senyawa. Unsur adalah zat yang tidak dapat diuraikan lagi menjadi zat lain dengan reaksi kimia biasa, misalnya oksigen, besi, dan emas. Senyawa terbentuk dari dua unsur atau lebih yang bergabung secara kimia dengan perbandingan tetap, seperti air (H₂O) dan garam dapur (NaCl). Campuran adalah gabungan dua zat atau lebih tanpa reaksi kimia, dan dibedakan menjadi campuran homogen dan heterogen. Komponen campuran dapat dipisahkan dengan filtrasi, distilasi, kristalisasi, kromatografi, sublimasi, atau dekantasi.",
+      "poin": [
+        "Unsur: O₂, Fe, Au, Cu; senyawa: H₂O, NaCl, CO₂",
+        "Campuran homogen: komponennya tidak dapat dibedakan (larutan garam, udara)",
+        "Campuran heterogen: komponennya masih terlihat (air dan pasir, air dan minyak)",
+        "Distilasi memisahkan berdasarkan perbedaan titik didih",
+        "Filtrasi memisahkan berdasarkan perbedaan ukuran partikel"
+      ]
+    },
+    {
+      "judul": "Struktur Bumi dan Perkembangannya",
+      "semester": 2,
+      "ringkasan": "Bumi tersusun atas beberapa lapisan, yaitu kerak bumi, mantel, inti luar yang cair, dan inti dalam yang padat. Kerak bumi terpecah menjadi lempeng-lempeng yang terus bergerak di atas astenosfer. Pergerakan lempeng dapat saling menjauh, saling mendekat, atau bergeser, dan menimbulkan gempa bumi, gunung api, serta pegunungan. Batuan di kerak bumi terbagi menjadi batuan beku, batuan sedimen, dan batuan metamorf yang saling berubah dalam siklus batuan. Indonesia rawan gempa dan memiliki banyak gunung api karena terletak di pertemuan tiga lempeng besar.",
+      "poin": [
+        "Lapisan bumi dari luar ke dalam: kerak – mantel – inti luar – inti dalam",
+        "Batuan beku: dari pembekuan magma (granit, basal, obsidian)",
+        "Batuan sedimen: dari endapan (batu pasir, batu kapur)",
+        "Batuan metamorf: batuan yang berubah karena suhu dan tekanan tinggi (marmer, batu sabak)",
+        "Indonesia terletak di pertemuan lempeng Indo-Australia, Eurasia, dan Pasifik"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Sistem Organisasi Kehidupan",
+      "q": "Organel sel yang berfungsi sebagai tempat respirasi sel untuk menghasilkan energi adalah …",
+      "options": ["Ribosom", "Mitokondria", "Kloroplas", "Badan Golgi"],
+      "answer": 1,
+      "pembahasan": "Mitokondria adalah tempat respirasi sel yang menghasilkan energi dalam bentuk ATP. Ribosom untuk sintesis protein dan kloroplas untuk fotosintesis."
+    },
+    {
+      "bab": "Sistem Organisasi Kehidupan",
+      "q": "Organel yang dimiliki sel tumbuhan tetapi tidak dimiliki sel hewan adalah …",
+      "options": ["Membran sel dan mitokondria", "Ribosom dan nukleus", "Dinding sel dan kloroplas", "Sentriol dan lisosom"],
+      "answer": 2,
+      "pembahasan": "Dinding sel dan kloroplas hanya ada pada sel tumbuhan. Membran sel, mitokondria, ribosom, dan nukleus dimiliki keduanya, sedangkan sentriol umumnya hanya pada sel hewan."
+    },
+    {
+      "bab": "Sistem Organisasi Kehidupan",
+      "q": "Lambung tersusun atas jaringan otot, jaringan epitel, dan jaringan saraf. Dalam tingkat organisasi kehidupan, lambung termasuk …",
+      "options": ["Jaringan", "Organ", "Sistem organ", "Organisme"],
+      "answer": 1,
+      "pembahasan": "Organ adalah gabungan beberapa jaringan yang bekerja sama menjalankan fungsi tertentu. Lambung adalah organ yang menjadi bagian dari sistem pencernaan."
+    },
+    {
+      "bab": "Usaha, Energi, dan Pesawat Sederhana",
+      "q": "Sebuah lemari didorong dengan gaya 50 N sehingga berpindah sejauh 4 m searah gaya. Usaha yang dilakukan adalah …",
+      "options": ["12,5 J", "54 J", "200 J", "2.000 J"],
+      "answer": 2,
+      "pembahasan": "W = F × s = 50 × 4 = 200 J."
+    },
+    {
+      "bab": "Usaha, Energi, dan Pesawat Sederhana",
+      "q": "Sebuah bola bermassa 2 kg bergerak dengan kecepatan 3 m/s. Energi kinetik bola tersebut adalah …",
+      "options": ["9 J", "6 J", "3 J", "18 J"],
+      "answer": 0,
+      "pembahasan": "Ek = ½ × m × v² = ½ × 2 × 3² = ½ × 2 × 9 = 9 J."
+    },
+    {
+      "bab": "Usaha, Energi, dan Pesawat Sederhana",
+      "q": "Sebuah tuas digunakan untuk mengangkat batu seberat 600 N. Panjang lengan beban 0,5 m dan panjang lengan kuasa 1,5 m. Gaya kuasa yang diperlukan adalah …",
+      "options": ["100 N", "200 N", "300 N", "1.800 N"],
+      "answer": 1,
+      "pembahasan": "w × Lb = F × Lk → 600 × 0,5 = F × 1,5 → F = 300 / 1,5 = 200 N."
+    },
+    {
+      "bab": "Usaha, Energi, dan Pesawat Sederhana",
+      "q": "Sebuah peti seberat 1.000 N dinaikkan ke truk setinggi 1 m menggunakan papan miring sepanjang 5 m (gesekan diabaikan). Keuntungan mekanis dan gaya dorong yang diperlukan berturut-turut adalah …",
+      "options": ["KM = 5 dan gaya 5.000 N", "KM = 0,2 dan gaya 200 N", "KM = 4 dan gaya 250 N", "KM = 5 dan gaya 200 N"],
+      "answer": 3,
+      "pembahasan": "KM = s / h = 5 / 1 = 5. Gaya F = w / KM = 1.000 / 5 = 200 N."
+    },
+    {
+      "bab": "Tekanan Zat",
+      "q": "Sebuah kotak memberikan gaya 100 N pada lantai dengan luas bidang sentuh 0,5 m². Tekanan kotak pada lantai adalah …",
+      "options": ["50 Pa", "200 Pa", "100,5 Pa", "500 Pa"],
+      "answer": 1,
+      "pembahasan": "P = F / A = 100 / 0,5 = 200 Pa."
+    },
+    {
+      "bab": "Tekanan Zat",
+      "q": "Seekor ikan berada pada kedalaman 2 m di bawah permukaan air. Jika massa jenis air 1.000 kg/m³ dan g = 10 m/s², tekanan hidrostatis yang dialami ikan adalah …",
+      "options": ["200 Pa", "2.000 Pa", "200.000 Pa", "20.000 Pa"],
+      "answer": 3,
+      "pembahasan": "Ph = ρ × g × h = 1.000 × 10 × 2 = 20.000 Pa."
+    },
+    {
+      "bab": "Tekanan Zat",
+      "q": "Alat berikut yang bekerja berdasarkan prinsip hukum Pascal adalah …",
+      "options": ["Dongkrak hidrolik", "Kapal selam", "Balon udara", "Hidrometer"],
+      "answer": 0,
+      "pembahasan": "Dongkrak hidrolik memanfaatkan tekanan zat cair dalam ruang tertutup yang diteruskan sama besar ke segala arah (hukum Pascal). Kapal selam, balon udara, dan hidrometer menerapkan prinsip Archimedes."
+    },
+    {
+      "bab": "Tekanan Zat",
+      "q": "Pengisap kecil sebuah dongkrak hidrolik memiliki luas 10 cm² dan pengisap besar 200 cm². Gaya minimal yang harus diberikan pada pengisap kecil untuk mengangkat mobil seberat 4.000 N adalah …",
+      "options": ["20 N", "2.000 N", "200 N", "80.000 N"],
+      "answer": 2,
+      "pembahasan": "F₁ / A₁ = F₂ / A₂ → F₁ = 4.000 × 10 / 200 = 200 N."
+    },
+    {
+      "bab": "Getaran, Gelombang, dan Cahaya",
+      "q": "Sebuah bandul melakukan 60 getaran dalam waktu 15 sekon. Frekuensi getaran bandul tersebut adalah …",
+      "options": ["0,25 Hz", "15 Hz", "900 Hz", "4 Hz"],
+      "answer": 3,
+      "pembahasan": "f = n / t = 60 / 15 = 4 Hz."
+    },
+    {
+      "bab": "Getaran, Gelombang, dan Cahaya",
+      "q": "Sebuah gelombang memiliki panjang gelombang 2 m dan frekuensi 50 Hz. Cepat rambat gelombang tersebut adalah …",
+      "options": ["25 m/s", "52 m/s", "100 m/s", "0,04 m/s"],
+      "answer": 2,
+      "pembahasan": "v = λ × f = 2 × 50 = 100 m/s."
+    },
+    {
+      "bab": "Getaran, Gelombang, dan Cahaya",
+      "q": "Sebuah benda diletakkan 15 cm di depan cermin cekung yang memiliki jarak fokus 10 cm. Jarak dan sifat bayangannya adalah …",
+      "options": ["30 cm, nyata, terbalik, diperbesar", "30 cm, maya, tegak, diperbesar", "6 cm, nyata, terbalik, diperkecil", "6 cm, maya, tegak, diperkecil"],
+      "answer": 0,
+      "pembahasan": "1/s' = 1/f - 1/s = 1/10 - 1/15 = 3/30 - 2/30 = 1/30, jadi s' = 30 cm (positif → nyata, terbalik). M = s'/s = 30/15 = 2, sehingga bayangan diperbesar."
+    },
+    {
+      "bab": "Unsur, Senyawa, dan Campuran",
+      "q": "Zat berikut yang termasuk senyawa adalah …",
+      "options": ["Oksigen (O₂)", "Udara", "Emas (Au)", "Air (H₂O)"],
+      "answer": 3,
+      "pembahasan": "Air tersusun atas unsur hidrogen dan oksigen yang bergabung secara kimia, sehingga termasuk senyawa. O₂ dan Au adalah unsur, sedangkan udara adalah campuran."
+    },
+    {
+      "bab": "Unsur, Senyawa, dan Campuran",
+      "q": "Contoh campuran homogen adalah …",
+      "options": ["Larutan garam", "Air dan pasir", "Air dan minyak", "Tanah"],
+      "answer": 0,
+      "pembahasan": "Pada larutan garam, garam larut sempurna sehingga komponennya tidak dapat dibedakan (homogen). Air dan pasir, air dan minyak, serta tanah adalah campuran heterogen."
+    },
+    {
+      "bab": "Unsur, Senyawa, dan Campuran",
+      "q": "Di sebuah pulau kecil, warga ingin memperoleh air tawar yang dapat diminum dari air laut. Metode pemisahan yang paling tepat adalah …",
+      "options": ["Filtrasi", "Kristalisasi", "Distilasi", "Sublimasi"],
+      "answer": 2,
+      "pembahasan": "Garam terlarut tidak dapat disaring. Pada distilasi, air laut dipanaskan, uap airnya diembunkan kembali menjadi air tawar, dan garam tertinggal. Kristalisasi menghasilkan garam, bukan air tawar."
+    },
+    {
+      "bab": "Struktur Bumi dan Perkembangannya",
+      "q": "Lapisan bumi paling luar yang menjadi tempat hidup manusia adalah …",
+      "options": ["Kerak bumi", "Mantel", "Inti luar", "Inti dalam"],
+      "answer": 0,
+      "pembahasan": "Kerak bumi adalah lapisan terluar dan paling tipis, tempat daratan dan lautan berada. Di bawahnya terdapat mantel, inti luar, dan inti dalam."
+    },
+    {
+      "bab": "Struktur Bumi dan Perkembangannya",
+      "q": "Batuan yang terbentuk dari pembekuan magma, contohnya granit dan basal, disebut …",
+      "options": ["Batuan sedimen", "Batuan beku", "Batuan metamorf", "Batu kapur"],
+      "answer": 1,
+      "pembahasan": "Batuan beku terbentuk dari magma atau lava yang mendingin dan membeku, contohnya granit dan basal. Batu kapur termasuk batuan sedimen."
+    },
+    {
+      "bab": "Struktur Bumi dan Perkembangannya",
+      "q": "Indonesia sering mengalami gempa bumi dan memiliki banyak gunung api aktif. Penyebab utamanya adalah …",
+      "options": ["Indonesia dilalui garis khatulistiwa", "Indonesia memiliki banyak sungai besar", "Indonesia beriklim tropis", "Indonesia terletak di pertemuan lempeng Indo-Australia, Eurasia, dan Pasifik"],
+      "answer": 3,
+      "pembahasan": "Pergerakan dan tumbukan tiga lempeng besar di wilayah Indonesia memicu gempa bumi dan membentuk banyak gunung api. Letak di khatulistiwa dan iklim tropis tidak berhubungan dengan gempa."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa yang paling banyak hitungan di IPA kelas 8?",
+      "a": "Bab usaha, energi, dan pesawat sederhana, tekanan zat, serta getaran, gelombang, dan cahaya memuat paling banyak soal hitungan. Rumus yang sering keluar antara lain W = F × s, rumus tuas, P = F/A, tekanan hidrostatis, hukum Pascal, v = λ × f, dan rumus cermin. Latih soal-soal ini secara bertahap sampai kamu lancar mengubah satuan, misalnya cm² ke m²."
+    },
+    {
+      "q": "Bagaimana cara membedakan hukum Pascal dan hukum Archimedes?",
+      "a": "Hukum Pascal membahas tekanan pada zat cair dalam ruang tertutup yang diteruskan sama besar ke segala arah, sehingga dipakai pada dongkrak, rem, dan pompa hidrolik. Hukum Archimedes membahas gaya angkat ke atas yang dialami benda saat tercelup dalam zat cair, sehingga menjelaskan kapal terapung, kapal selam, dan hidrometer. Kata kunci Pascal adalah ruang tertutup, sedangkan Archimedes adalah benda tercelup."
+    },
+    {
+      "q": "Bagaimana cara menentukan sifat bayangan pada cermin cekung?",
+      "a": "Hitung jarak bayangan dengan rumus 1/f = 1/s + 1/s'. Jika s' bernilai positif, bayangan nyata dan terbalik; jika negatif, bayangan maya dan tegak. Lalu hitung perbesaran M = |s'/s|: jika lebih dari 1 bayangan diperbesar, jika kurang dari 1 diperkecil. Sebagai patokan cepat, benda di antara titik fokus dan pusat kelengkungan selalu menghasilkan bayangan nyata, terbalik, dan diperbesar."
+    },
+    {
+      "q": "Bagaimana cara belajar IPA kelas 8 agar siap menghadapi ujian semester?",
+      "a": "Buat daftar rumus dan istilah penting dari setiap bab, lalu tempel di tempat yang sering kamu lihat. Kerjakan latihan soal campuran dari bab yang diujikan dan periksa pembahasan setiap jawaban yang salah. Untuk bab biologi dan bumi, gunakan gambar atau diagram agar lebih mudah diingat. Mulailah belajar setidaknya dua minggu sebelum ujian dengan jadwal singkat setiap hari."
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "slug": "soal-geografi-kelas-10",
+  "mapel": "Geografi",
+  "kelas": 10,
+  "jenjang": "SMA",
+  "title": "Soal Geografi Kelas 10 + Kunci Jawaban & Rangkuman Materi",
+  "description": "20 soal Geografi kelas 10 Kurikulum Merdeka lengkap kunci jawaban, pembahasan, dan rangkuman: konsep geografi, peta, SIG, litosfer, atmosfer, dan hidrosfer.",
+  "intro": "Halaman ini merangkum materi Geografi kelas 10 SMA Kurikulum Merdeka untuk semester 1 dan 2: pengetahuan dasar geografi; peta, penginderaan jauh, dan SIG; serta dinamika litosfer, atmosfer, dan hidrosfer. Setiap bab berisi ringkasan, poin penting, dan contoh hitungan, lalu kamu bisa berlatih dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Pengetahuan Dasar Geografi",
+      "semester": 1,
+      "ringkasan": "Geografi berasal dari bahasa Yunani geo (bumi) dan graphein (menulis atau menggambarkan). Istilah ini pertama kali digunakan oleh Eratosthenes. Geografi mempelajari persamaan dan perbedaan fenomena geosfer dalam konteks keruangan. Ada sepuluh konsep esensial geografi: lokasi, jarak, keterjangkauan, pola, morfologi, aglomerasi, nilai kegunaan, interaksi dan interdependensi, diferensiasi area, serta keterkaitan keruangan. Empat prinsip geografi adalah penyebaran, interelasi, deskripsi, dan korologi. Untuk mengkaji suatu fenomena, geografi memakai tiga pendekatan: keruangan (spasial), kelingkungan (ekologi), dan kompleks wilayah. Objek material geografi adalah geosfer, sedangkan objek formalnya adalah cara pandang keruangan terhadap fenomena tersebut.",
+      "poin": [
+        "Geo = bumi, graphein = menulis; istilah dikenalkan Eratosthenes.",
+        "Aglomerasi: pengelompokan; keterjangkauan: kemudahan dicapai; diferensiasi area: perbedaan antarwilayah.",
+        "Prinsip: penyebaran, interelasi, deskripsi, korologi.",
+        "Pendekatan: keruangan, kelingkungan (ekologi), kompleks wilayah.",
+        "Objek material: geosfer; objek formal: sudut pandang keruangan."
+      ]
+    },
+    {
+      "judul": "Peta, Penginderaan Jauh, dan SIG",
+      "semester": 1,
+      "ringkasan": "Peta adalah gambaran permukaan bumi pada bidang datar yang diperkecil dengan skala tertentu. Komponen peta meliputi judul, skala, orientasi, legenda, simbol, sumber, dan inset. Skala dapat berbentuk angka (numerik), verbal, atau grafis. Penginderaan jauh adalah teknik memperoleh informasi objek di permukaan bumi tanpa kontak langsung, menggunakan sensor pada wahana seperti pesawat atau satelit. Unsur interpretasi citra meliputi rona atau warna, bentuk, ukuran, tekstur, pola, bayangan, situs, dan asosiasi. Sistem Informasi Geografis (SIG) adalah sistem berbasis komputer untuk mengolah data bereferensi geografis, dengan subsistem input, manipulasi, analisis, dan output. Data SIG berupa vektor (titik, garis, poligon) dan raster (piksel).",
+      "poin": [
+        "Jarak sebenarnya = jarak di peta × penyebut skala.",
+        "Peta diperbesar n kali → penyebut skala dibagi n.",
+        "Pola teratur pada citra menunjukkan perkebunan; bayangan membantu mengenali tinggi objek.",
+        "Vektor: titik, garis, poligon; raster: piksel.",
+        "Overlay: menumpangsusunkan beberapa peta tematik untuk analisis."
+      ],
+      "contoh": "Skala 1 : 250.000 dan jarak di peta 8 cm → 8 × 250.000 = 2.000.000 cm = 20 km."
+    },
+    {
+      "judul": "Dinamika Litosfer",
+      "semester": 1,
+      "ringkasan": "Litosfer adalah lapisan kulit bumi yang tersusun atas batuan. Berdasarkan proses terbentuknya, batuan dibedakan menjadi batuan beku, sedimen, dan metamorf. Batuan beku dalam (plutonik) seperti granit terbentuk di dapur magma, sedangkan batuan beku luar seperti basalt dan obsidian membeku di permukaan. Batuan sedimen terbentuk dari endapan, misalnya batu gamping dan batu pasir. Batuan metamorf terbentuk akibat suhu dan tekanan tinggi, misalnya marmer dari batu gamping dan batu sabak dari batu lempung. Tenaga endogen meliputi tektonisme (lipatan dan patahan), vulkanisme, dan seisme (gempa bumi). Patahan menghasilkan horst (bagian terangkat) dan graben (bagian turun). Indonesia rawan gempa dan kaya gunung api karena terletak di pertemuan Lempeng Indo-Australia, Eurasia, dan Pasifik.",
+      "poin": [
+        "Batuan beku dalam: granit; beku luar: basalt, obsidian.",
+        "Metamorf: gamping → marmer; batu lempung → batu sabak; batu pasir → kuarsit.",
+        "Horst = terangkat; graben/slenk = turun.",
+        "Hiposentrum: pusat gempa di dalam bumi; episentrum: titik di permukaan tepat di atasnya.",
+        "Indonesia di pertemuan tiga lempeng: Indo-Australia, Eurasia, Pasifik."
+      ]
+    },
+    {
+      "judul": "Dinamika Atmosfer",
+      "semester": 2,
+      "ringkasan": "Atmosfer adalah lapisan udara yang menyelimuti bumi. Lapisannya dari bawah ke atas adalah troposfer, stratosfer, mesosfer, dan termosfer. Troposfer menjadi tempat terjadinya cuaca, dan suhunya turun sekitar 0,6°C setiap naik 100 meter. Stratosfer mengandung lapisan ozon yang menyerap sinar ultraviolet, mesosfer membakar meteor, dan termosfer memiliki ionosfer yang memantulkan gelombang radio. Suhu suatu tempat dapat diperkirakan dengan rumus Braak: T = 26,3 − 0,6h, dengan h dalam ratusan meter. Klasifikasi iklim yang dipelajari antara lain Koppen, Junghuhn, Oldeman, dan Schmidt-Ferguson. Schmidt-Ferguson menggunakan nilai Q, yaitu perbandingan rata-rata bulan kering (curah hujan < 60 mm) dengan bulan basah (> 100 mm) dikali 100%.",
+      "poin": [
+        "Urutan lapisan: troposfer – stratosfer – mesosfer – termosfer.",
+        "Rumus Braak: T = 26,3 − 0,6h (h dalam ratusan meter).",
+        "Schmidt-Ferguson: Q = (rata-rata bulan kering ÷ rata-rata bulan basah) × 100%.",
+        "Tipe C Schmidt-Ferguson (agak basah): 33,3% ≤ Q < 60%.",
+        "Angin fohn lokal: gending (Probolinggo), kumbang (Cirebon), bahorok (Deli)."
+      ],
+      "contoh": "Kota pada ketinggian 1.500 m → h = 15 → T = 26,3 − 0,6 × 15 = 17,3°C."
+    },
+    {
+      "judul": "Dinamika Hidrosfer",
+      "semester": 2,
+      "ringkasan": "Hidrosfer adalah lapisan air di bumi, meliputi laut, sungai, danau, air tanah, dan es. Air berputar melalui siklus hidrologi yang terdiri atas siklus pendek, sedang, dan panjang. Pada siklus pendek, uap air dari laut turun kembali sebagai hujan di laut; pada siklus sedang, uap air terbawa angin ke daratan, turun sebagai hujan, lalu mengalir kembali ke laut; pada siklus panjang, uap air membentuk salju atau es di daratan tinggi sebelum mencair dan mengalir ke laut. Pola aliran sungai antara lain dendritik, radial sentrifugal, radial sentripetal, trellis, dan rektangular. Berdasarkan proses terjadinya, laut dibedakan menjadi laut transgresi (contoh Laut Jawa), laut ingresi (contoh Laut Banda), dan laut regresi.",
+      "poin": [
+        "Siklus hidrologi: pendek, sedang, panjang.",
+        "Radial sentrifugal: menyebar dari puncak gunung; radial sentripetal: memusat ke cekungan.",
+        "Laut transgresi: daratan tergenang akibat naiknya muka laut setelah zaman es (Laut Jawa).",
+        "Laut ingresi: terbentuk akibat turunnya dasar laut (Laut Banda).",
+        "DAS: wilayah yang dibatasi punggung bukit dan mengalirkan air ke satu sungai utama."
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Pengetahuan Dasar Geografi",
+      "q": "Istilah geografi pertama kali diperkenalkan oleh …",
+      "options": ["Ptolemaeus", "Eratosthenes", "Strabo", "Herodotus"],
+      "answer": 1,
+      "pembahasan": "Eratosthenes, ilmuwan Yunani, adalah tokoh yang pertama kali menggunakan istilah geografi."
+    },
+    {
+      "bab": "Pengetahuan Dasar Geografi",
+      "q": "Konsep geografi yang menunjukkan kecenderungan pengelompokan suatu gejala, misalnya permukiman yang memusat di sekitar kawasan industri, adalah …",
+      "options": ["aglomerasi", "morfologi", "diferensiasi area", "keterjangkauan"],
+      "answer": 0,
+      "pembahasan": "Aglomerasi adalah kecenderungan pengelompokan gejala di suatu wilayah. Morfologi terkait bentuk muka bumi dan diferensiasi area terkait perbedaan antarwilayah."
+    },
+    {
+      "bab": "Pengetahuan Dasar Geografi",
+      "q": "Pembangunan jalan tol yang menghubungkan dua kota membuat waktu tempuh berkurang dari 5 jam menjadi 2 jam. Konsep geografi yang paling sesuai adalah …",
+      "options": ["pola", "nilai kegunaan", "morfologi", "keterjangkauan"],
+      "answer": 3,
+      "pembahasan": "Keterjangkauan (aksesibilitas) menunjukkan mudah atau sulitnya suatu tempat dicapai. Jalan tol meningkatkan keterjangkauan antara dua kota."
+    },
+    {
+      "bab": "Pengetahuan Dasar Geografi",
+      "q": "Prinsip geografi yang digunakan untuk menjelaskan hubungan antara satu gejala dengan gejala lain di suatu ruang, misalnya hubungan penggundulan hutan dengan banjir, adalah prinsip …",
+      "options": ["penyebaran", "interelasi", "deskripsi", "korologi"],
+      "answer": 1,
+      "pembahasan": "Interelasi menjelaskan keterkaitan antargejala. Penyebaran melihat sebaran gejala, deskripsi menjelaskan gejala secara rinci, dan korologi memadukan semua prinsip dalam satu ruang."
+    },
+    {
+      "bab": "Pengetahuan Dasar Geografi",
+      "q": "Seorang peneliti mengkaji banjir di suatu kota dengan menganalisis interaksi antara perilaku manusia (membuang sampah ke sungai, alih fungsi lahan resapan) dan kondisi lingkungan alamnya (curah hujan, daya serap tanah). Pendekatan geografi yang digunakan adalah pendekatan …",
+      "options": ["keruangan", "kompleks wilayah", "kelingkungan (ekologi)", "historis"],
+      "answer": 2,
+      "pembahasan": "Pendekatan kelingkungan (ekologi) menekankan interaksi manusia dengan lingkungannya. Pendekatan keruangan menekankan sebaran dan lokasi, sedangkan kompleks wilayah membandingkan atau memadukan analisis antarwilayah."
+    },
+    {
+      "bab": "Peta, Penginderaan Jauh, dan SIG",
+      "q": "Jarak dua kota pada peta berskala 1 : 250.000 adalah 8 cm. Jarak sebenarnya kedua kota tersebut adalah …",
+      "options": ["2 km", "20 km", "200 km", "25 km"],
+      "answer": 1,
+      "pembahasan": "Jarak sebenarnya = 8 cm × 250.000 = 2.000.000 cm = 20 km."
+    },
+    {
+      "bab": "Peta, Penginderaan Jauh, dan SIG",
+      "q": "Sebuah peta berskala 1 : 50.000 diperbesar sehingga panjang dan lebarnya masing-masing menjadi dua kali ukuran semula. Skala peta yang baru adalah …",
+      "options": ["1 : 25.000", "1 : 100.000", "1 : 50.000", "1 : 12.500"],
+      "answer": 0,
+      "pembahasan": "Jika peta diperbesar dua kali, penyebut skala dibagi dua: 50.000 ÷ 2 = 25.000. Jadi skalanya 1 : 25.000."
+    },
+    {
+      "bab": "Peta, Penginderaan Jauh, dan SIG",
+      "q": "Pada citra satelit, perkebunan kelapa sawit dapat dikenali dari susunan pohon yang berjajar teratur. Unsur interpretasi citra yang digunakan adalah …",
+      "options": ["rona", "bayangan", "pola", "tekstur"],
+      "answer": 2,
+      "pembahasan": "Pola adalah susunan keruangan objek. Susunan pohon yang teratur menunjukkan perkebunan, berbeda dengan hutan alami yang polanya acak."
+    },
+    {
+      "bab": "Peta, Penginderaan Jauh, dan SIG",
+      "q": "Dalam SIG, data jalan dan sungai paling tepat direpresentasikan sebagai data vektor berbentuk …",
+      "options": ["titik", "poligon", "piksel", "garis"],
+      "answer": 3,
+      "pembahasan": "Objek memanjang seperti jalan dan sungai digambarkan dengan garis. Titik dipakai untuk lokasi seperti sekolah, poligon untuk area seperti danau, dan piksel adalah unsur data raster."
+    },
+    {
+      "bab": "Peta, Penginderaan Jauh, dan SIG",
+      "q": "Pemerintah daerah ingin menentukan lokasi permukiman baru yang aman dengan menumpangsusunkan peta kemiringan lereng, peta rawan banjir, dan peta jenis tanah. Teknik analisis SIG yang digunakan adalah …",
+      "options": ["buffering", "overlay", "digitasi", "georeferensi"],
+      "answer": 1,
+      "pembahasan": "Overlay menggabungkan beberapa peta tematik untuk menghasilkan informasi baru. Buffering membuat zona di sekitar objek, digitasi mengubah peta analog menjadi digital, dan georeferensi memberi koordinat pada peta."
+    },
+    {
+      "bab": "Dinamika Litosfer",
+      "q": "Batuan yang terbentuk dari pembekuan magma di dalam dapur magma secara perlahan, misalnya granit, termasuk batuan …",
+      "options": ["beku dalam (plutonik)", "beku luar (efusif)", "sedimen", "metamorf"],
+      "answer": 0,
+      "pembahasan": "Granit membeku perlahan di dalam dapur magma sehingga kristalnya besar. Batuan seperti ini disebut batuan beku dalam atau plutonik."
+    },
+    {
+      "bab": "Dinamika Litosfer",
+      "q": "Marmer merupakan batuan metamorf yang berasal dari batuan …",
+      "options": ["granit", "basalt", "gamping (kapur)", "andesit"],
+      "answer": 2,
+      "pembahasan": "Batu gamping yang terkena suhu dan tekanan tinggi berubah menjadi marmer. Granit, basalt, dan andesit adalah batuan beku."
+    },
+    {
+      "bab": "Dinamika Litosfer",
+      "q": "Bagian kerak bumi yang terangkat di antara dua patahan disebut …",
+      "options": ["graben", "horst", "sinklin", "antiklin"],
+      "answer": 1,
+      "pembahasan": "Horst adalah blok yang terangkat, sedangkan graben adalah blok yang turun. Sinklin dan antiklin adalah bagian dari lipatan, bukan patahan."
+    },
+    {
+      "bab": "Dinamika Litosfer",
+      "q": "Penyebab utama Indonesia sering mengalami gempa bumi dan memiliki banyak gunung api adalah …",
+      "options": [
+        "Indonesia berada di garis khatulistiwa",
+        "Indonesia beriklim tropis dengan curah hujan tinggi",
+        "Indonesia terdiri atas banyak pulau yang dikelilingi laut",
+        "Indonesia terletak di pertemuan tiga lempeng besar: Indo-Australia, Eurasia, dan Pasifik"
+      ],
+      "answer": 3,
+      "pembahasan": "Pergerakan dan tumbukan Lempeng Indo-Australia, Eurasia, dan Pasifik memicu gempa tektonik dan membentuk jalur gunung api. Letak di khatulistiwa dan iklim tropis tidak menyebabkan gempa."
+    },
+    {
+      "bab": "Dinamika Atmosfer",
+      "q": "Lapisan atmosfer tempat terjadinya peristiwa cuaca seperti awan, hujan, dan petir adalah …",
+      "options": ["stratosfer", "troposfer", "mesosfer", "termosfer"],
+      "answer": 1,
+      "pembahasan": "Troposfer adalah lapisan terbawah yang mengandung sebagian besar uap air, sehingga menjadi tempat terjadinya cuaca."
+    },
+    {
+      "bab": "Dinamika Atmosfer",
+      "q": "Dengan rumus Braak T = 26,3 − 0,6h (h dalam ratusan meter), perkiraan suhu rata-rata di sebuah kota pada ketinggian 1.500 m di atas permukaan laut adalah …",
+      "options": ["20,3°C", "11,3°C", "17,3°C", "16,8°C"],
+      "answer": 2,
+      "pembahasan": "h = 1.500 ÷ 100 = 15. T = 26,3 − 0,6 × 15 = 26,3 − 9 = 17,3°C."
+    },
+    {
+      "bab": "Dinamika Atmosfer",
+      "q": "Suatu daerah rata-rata memiliki 3 bulan kering dan 6 bulan basah setiap tahun. Menurut Schmidt-Ferguson, nilai Q dan tipe iklim daerah tersebut adalah …",
+      "options": ["200%, tipe F (kering)", "50%, tipe C (agak basah)", "50%, tipe D (sedang)", "33,3%, tipe B (basah)"],
+      "answer": 1,
+      "pembahasan": "Q = 3 ÷ 6 × 100% = 50%. Nilai 33,3% ≤ Q < 60% termasuk tipe C (agak basah)."
+    },
+    {
+      "bab": "Dinamika Hidrosfer",
+      "q": "Siklus hidrologi ketika uap air dari laut terbawa angin ke daratan, turun sebagai hujan di daratan, lalu mengalir kembali ke laut melalui sungai disebut siklus …",
+      "options": ["pendek", "sedang", "panjang", "tertutup"],
+      "answer": 1,
+      "pembahasan": "Pada siklus sedang, hujan turun di daratan lalu kembali ke laut lewat aliran permukaan. Siklus pendek turun di laut, sedangkan siklus panjang melalui pembentukan salju atau es."
+    },
+    {
+      "bab": "Dinamika Hidrosfer",
+      "q": "Pola aliran sungai yang menyebar ke segala arah dari puncak, umumnya terdapat di lereng gunung api, disebut …",
+      "options": ["radial sentrifugal", "dendritik", "trellis", "radial sentripetal"],
+      "answer": 0,
+      "pembahasan": "Radial sentrifugal menyebar dari pusat yang tinggi seperti gunung. Radial sentripetal justru memusat ke cekungan, dendritik bercabang seperti pohon, dan trellis sejajar seperti pagar."
+    },
+    {
+      "bab": "Dinamika Hidrosfer",
+      "q": "Laut Jawa terbentuk karena naiknya permukaan air laut yang menggenangi daratan setelah zaman es berakhir. Berdasarkan proses terjadinya, Laut Jawa termasuk laut …",
+      "options": ["ingresi", "regresi", "dalam", "transgresi"],
+      "answer": 3,
+      "pembahasan": "Laut transgresi terbentuk karena daratan tergenang oleh naiknya muka air laut, seperti Laut Jawa. Laut ingresi terbentuk akibat turunnya dasar laut, contohnya Laut Banda."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa saja materi Geografi kelas 10 Kurikulum Merdeka?",
+      "a": "Materi Geografi kelas 10 umumnya meliputi pengetahuan dasar geografi (konsep, prinsip, dan pendekatan), peta, penginderaan jauh, dan Sistem Informasi Geografis, serta dinamika litosfer, atmosfer, dan hidrosfer. Beberapa sekolah juga membahas penelitian geografi sederhana. Urutan bab bisa berbeda, jadi cocokkan dengan buku dan kisi-kisi dari guru."
+    },
+    {
+      "q": "Bagaimana cara cepat mengerjakan soal skala peta?",
+      "a": "Ingat dua rumus utama. Jarak sebenarnya sama dengan jarak di peta dikali penyebut skala, lalu ubah satuannya (100.000 cm = 1 km). Jika peta diperbesar n kali, penyebut skala dibagi n; jika diperkecil n kali, penyebut skala dikali n. Biasakan menulis satuan pada setiap langkah agar tidak salah saat mengubah sentimeter ke kilometer."
+    },
+    {
+      "q": "Bagaimana cara membedakan sepuluh konsep esensial geografi dalam soal kasus?",
+      "a": "Cari kata kunci dalam soal. Waktu tempuh atau kemudahan dicapai mengarah ke keterjangkauan, pengelompokan mengarah ke aglomerasi, bentuk muka bumi ke morfologi, perbedaan antarwilayah ke diferensiasi area, dan saling ketergantungan antarwilayah ke interaksi interdependensi. Latih dengan contoh sehari-hari di sekitarmu agar kamu terbiasa mengenali konsepnya dengan cepat."
+    }
+  ]
+}

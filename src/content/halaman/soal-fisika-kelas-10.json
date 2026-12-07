@@ -1,0 +1,230 @@
+{
+  "slug": "soal-fisika-kelas-10",
+  "mapel": "Fisika",
+  "kelas": 10,
+  "jenjang": "SMA",
+  "title": "Soal Fisika Kelas 10 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Kumpulan 20 soal Fisika kelas 10 SMA Kurikulum Merdeka dengan kunci jawaban, pembahasan lengkap, dan rangkuman materi per bab untuk persiapan PTS dan SAS.",
+  "intro": "Halaman ini membahas materi Fisika kelas 10 SMA Kurikulum Merdeka semester 1 dan 2, mulai dari besaran dan pengukuran, gerak lurus, hukum Newton, energi terbarukan, hingga pemanasan global. Setiap bab berisi rangkuman, poin penting, dan contoh soal. Uji pemahamanmu dengan 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Besaran dan Pengukuran",
+      "semester": 1,
+      "ringkasan": "Besaran adalah sesuatu yang dapat diukur dan dinyatakan dengan angka serta satuan. Besaran pokok terdiri atas tujuh besaran, yaitu panjang (meter), massa (kilogram), waktu (sekon), kuat arus listrik (ampere), suhu (kelvin), intensitas cahaya (kandela), dan jumlah zat (mol). Besaran turunan, seperti kecepatan dan gaya, disusun dari besaran pokok. Dimensi menunjukkan cara suatu besaran tersusun dari besaran pokok. Dalam pengukuran, kita memakai alat seperti jangka sorong (ketelitian 0,01 cm) dan mikrometer sekrup (ketelitian 0,01 mm). Hasil pengukuran ditulis dengan memperhatikan angka penting.",
+      "poin": [
+        "Tujuh besaran pokok SI: panjang, massa, waktu, kuat arus, suhu, intensitas cahaya, jumlah zat",
+        "Dimensi gaya: [M][L][T]⁻², dimensi kecepatan: [L][T]⁻¹",
+        "Hasil jangka sorong = skala utama + (skala nonius × 0,01 cm)",
+        "Hasil perkalian/pembagian mengikuti jumlah angka penting paling sedikit"
+      ],
+      "contoh": "Satuan gaya newton (N) setara dengan kg·m/s², sehingga dimensinya [M][L][T]⁻²."
+    },
+    {
+      "judul": "Gerak Lurus",
+      "semester": 1,
+      "ringkasan": "Gerak lurus adalah gerak benda pada lintasan garis lurus. Pada gerak lurus beraturan (GLB), kecepatan benda tetap sehingga jarak sebanding dengan waktu. Pada gerak lurus berubah beraturan (GLBB), kecepatan berubah secara tetap karena ada percepatan konstan, misalnya mobil yang dipercepat atau direm. Gerak jatuh bebas dan gerak vertikal ke atas merupakan contoh GLBB dengan percepatan gravitasi g. Dalam mengerjakan soal, perhatikan satuan: ubah km/jam menjadi m/s jika diperlukan, dan tentukan tanda percepatan (positif untuk dipercepat, negatif untuk diperlambat).",
+      "poin": [
+        "GLB: s = v × t",
+        "GLBB: vₜ = v₀ + at; s = v₀t + ½at²; vₜ² = v₀² + 2as",
+        "Jatuh bebas: v = √(2gh), t = √(2h/g)",
+        "72 km/jam = 20 m/s (bagi 3,6)"
+      ],
+      "contoh": "Sepeda bergerak 5 m/s selama 60 s menempuh jarak s = 5 × 60 = 300 m."
+    },
+    {
+      "judul": "Hukum Newton tentang Gerak",
+      "semester": 1,
+      "ringkasan": "Hukum Newton menjelaskan hubungan antara gaya dan gerak. Hukum I Newton (kelembaman) menyatakan benda tetap diam atau bergerak lurus beraturan jika resultan gaya nol. Hukum II Newton menyatakan percepatan benda sebanding dengan resultan gaya dan berbanding terbalik dengan massanya. Hukum III Newton menyatakan setiap aksi menimbulkan reaksi yang sama besar dan berlawanan arah, bekerja pada dua benda berbeda. Berat adalah gaya gravitasi pada benda, yaitu w = mg, dengan satuan newton. Untuk sistem beberapa benda, hitung percepatan sistem dulu lalu tinjau tiap benda.",
+      "poin": [
+        "Hukum I: ΣF = 0 → benda diam atau GLB",
+        "Hukum II: ΣF = m × a",
+        "Hukum III: F aksi = −F reaksi, bekerja pada benda berbeda",
+        "Berat: w = m × g (satuan newton)"
+      ],
+      "contoh": "Gaya 30 N bekerja pada benda 6 kg di lantai licin, maka a = 30 / 6 = 5 m/s²."
+    },
+    {
+      "judul": "Energi Terbarukan",
+      "semester": 2,
+      "ringkasan": "Energi terbarukan adalah energi yang sumbernya dapat diperbarui secara alami dan tidak akan habis dalam waktu singkat, misalnya energi matahari, angin, air, panas bumi, dan biomassa. Sebaliknya, energi tak terbarukan seperti batu bara, minyak bumi, dan gas alam berasal dari fosil yang terbentuk jutaan tahun. Pembangkit listrik mengubah satu bentuk energi menjadi energi listrik, misalnya PLTA mengubah energi potensial air. Tidak semua energi dapat diubah, sehingga dikenal efisiensi, yaitu perbandingan energi atau daya keluaran terhadap masukan. Indonesia memiliki potensi besar energi panas bumi dan surya.",
+      "poin": [
+        "Sumber terbarukan: matahari, angin, air, panas bumi, biomassa, gelombang laut",
+        "Daya PLTA: P = η × ρ × Q × g × h",
+        "Daya panel surya: P = η × I × A",
+        "Efisiensi η = (keluaran / masukan) × 100%"
+      ],
+      "contoh": "Generator menerima 500 W dan menghasilkan 400 W listrik, efisiensinya 400/500 × 100% = 80%."
+    },
+    {
+      "judul": "Pemanasan Global",
+      "semester": 2,
+      "ringkasan": "Pemanasan global adalah meningkatnya suhu rata-rata permukaan bumi akibat bertambahnya gas rumah kaca di atmosfer. Gas rumah kaca seperti karbon dioksida (CO₂), metana (CH₄), dan dinitrogen oksida (N₂O) menyerap radiasi inframerah yang dipancarkan permukaan bumi sehingga panas tertahan. Peristiwa ini disebut efek rumah kaca. Sumber utama peningkatan CO₂ adalah pembakaran bahan bakar fosil dan penebangan hutan. Dampaknya antara lain kenaikan permukaan air laut, cuaca ekstrem, dan gangguan ekosistem. Upaya mitigasi meliputi hemat energi, beralih ke energi terbarukan, dan reboisasi.",
+      "poin": [
+        "Gas rumah kaca utama: CO₂, CH₄, N₂O, uap air",
+        "Efek rumah kaca: radiasi inframerah dari bumi diserap gas rumah kaca",
+        "Dampak: es kutub mencair, permukaan laut naik, cuaca ekstrem",
+        "Mitigasi: hemat energi, energi terbarukan, reboisasi, transportasi umum"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Besaran dan Pengukuran",
+      "q": "Satuan Sistem Internasional (SI) untuk besaran suhu adalah …",
+      "options": ["celsius", "kelvin", "fahrenheit", "reamur"],
+      "answer": 1,
+      "pembahasan": "Suhu termasuk besaran pokok dengan satuan SI kelvin (K). Jawaban: kelvin."
+    },
+    {
+      "bab": "Besaran dan Pengukuran",
+      "q": "Dimensi dari besaran gaya adalah …",
+      "options": ["[M][L][T]⁻¹", "[M][L]²[T]⁻²", "[M][L][T]⁻²", "[M][L]⁻¹[T]⁻²"],
+      "answer": 2,
+      "pembahasan": "F = m × a dengan satuan kg·m/s², sehingga dimensinya [M][L][T]⁻². Jawaban: [M][L][T]⁻²."
+    },
+    {
+      "bab": "Besaran dan Pengukuran",
+      "q": "Pada pengukuran dengan jangka sorong, skala utama menunjukkan 2,3 cm dan garis nonius ke-7 berimpit dengan skala utama. Hasil pengukurannya adalah …",
+      "options": ["2,37 cm", "2,307 cm", "2,30 cm", "3,0 cm"],
+      "answer": 0,
+      "pembahasan": "Hasil = skala utama + nonius × 0,01 cm = 2,3 cm + 7 × 0,01 cm = 2,37 cm. Jawaban: 2,37 cm."
+    },
+    {
+      "bab": "Besaran dan Pengukuran",
+      "q": "Sebuah pelat memiliki panjang 2,50 m dan lebar 1,2 m. Luas pelat menurut aturan angka penting adalah …",
+      "options": ["3 m²", "3,00 m²", "3,0 m²", "3,000 m²"],
+      "answer": 2,
+      "pembahasan": "2,50 × 1,2 = 3,000. Angka penting paling sedikit adalah 2 (dari 1,2), sehingga hasil ditulis 3,0 m². Jawaban: 3,0 m²."
+    },
+    {
+      "bab": "Gerak Lurus",
+      "q": "Sebuah mobil bergerak lurus beraturan dengan kecepatan 72 km/jam selama 15 menit. Jarak yang ditempuh mobil adalah …",
+      "options": ["1.080 km", "18 km", "4,8 km", "28,8 km"],
+      "answer": 1,
+      "pembahasan": "15 menit = 0,25 jam. s = v × t = 72 km/jam × 0,25 jam = 18 km. Jawaban: 18 km."
+    },
+    {
+      "bab": "Gerak Lurus",
+      "q": "Sebuah benda bergerak dengan kecepatan awal 10 m/s dan percepatan tetap 2 m/s². Jarak yang ditempuh dalam 5 sekon adalah …",
+      "options": ["50 m", "75 m", "100 m", "25 m"],
+      "answer": 1,
+      "pembahasan": "s = v₀t + ½at² = (10 × 5) + ½ × 2 × 5² = 50 + 25 = 75 m. Jawaban: 75 m."
+    },
+    {
+      "bab": "Gerak Lurus",
+      "q": "Sebuah motor yang melaju 20 m/s direm dengan perlambatan tetap hingga berhenti dalam 4 sekon. Jarak yang ditempuh selama pengereman adalah …",
+      "options": ["80 m", "20 m", "40 m", "60 m"],
+      "answer": 2,
+      "pembahasan": "a = (0 − 20)/4 = −5 m/s². s = v₀t + ½at² = 20 × 4 + ½ × (−5) × 16 = 80 − 40 = 40 m. Jawaban: 40 m."
+    },
+    {
+      "bab": "Gerak Lurus",
+      "q": "Sebuah batu jatuh bebas dari ketinggian 45 m (g = 10 m/s²). Kecepatan batu saat menyentuh tanah adalah …",
+      "options": ["45 m/s", "15 m/s", "90 m/s", "30 m/s"],
+      "answer": 3,
+      "pembahasan": "v = √(2gh) = √(2 × 10 × 45) = √900 = 30 m/s. Jawaban: 30 m/s."
+    },
+    {
+      "bab": "Hukum Newton tentang Gerak",
+      "q": "Gaya sebesar 20 N bekerja pada benda bermassa 4 kg di lantai licin. Percepatan benda adalah …",
+      "options": ["80 m/s²", "0,2 m/s²", "5 m/s²", "16 m/s²"],
+      "answer": 2,
+      "pembahasan": "Hukum II Newton: a = F/m = 20 N / 4 kg = 5 m/s². Jawaban: 5 m/s²."
+    },
+    {
+      "bab": "Hukum Newton tentang Gerak",
+      "q": "Benda bermassa 5 kg berada di tempat dengan percepatan gravitasi 9,8 m/s². Berat benda tersebut adalah …",
+      "options": ["5 N", "49 N", "50 kg", "0,5 N"],
+      "answer": 1,
+      "pembahasan": "w = m × g = 5 kg × 9,8 m/s² = 49 N. Jawaban: 49 N."
+    },
+    {
+      "bab": "Hukum Newton tentang Gerak",
+      "q": "Peristiwa berikut yang merupakan contoh Hukum III Newton adalah …",
+      "options": ["Penumpang terdorong ke depan saat bus direm mendadak", "Bola menggelinding makin cepat di lereng", "Buku diam di atas meja karena tidak ada gaya luar", "Dayung mendorong air ke belakang sehingga perahu bergerak ke depan"],
+      "answer": 3,
+      "pembahasan": "Hukum III adalah pasangan aksi–reaksi pada dua benda: dayung mendorong air (aksi), air mendorong perahu (reaksi). Opsi penumpang dan buku adalah contoh Hukum I. Jawaban: dayung dan perahu."
+    },
+    {
+      "bab": "Hukum Newton tentang Gerak",
+      "q": "Balok A (2 kg) dan balok B (3 kg) dihubungkan tali di lantai licin. Balok B ditarik dengan gaya mendatar 20 N. Besar tegangan tali antara A dan B adalah …",
+      "options": ["8 N", "12 N", "20 N", "4 N"],
+      "answer": 0,
+      "pembahasan": "Percepatan sistem a = 20 / (2 + 3) = 4 m/s². Tali hanya menarik balok A, sehingga T = mA × a = 2 × 4 = 8 N. Jawaban: 8 N."
+    },
+    {
+      "bab": "Energi Terbarukan",
+      "q": "Berikut ini yang termasuk sumber energi terbarukan adalah …",
+      "options": ["batu bara", "minyak bumi", "gas alam", "panas bumi"],
+      "answer": 3,
+      "pembahasan": "Batu bara, minyak bumi, dan gas alam adalah bahan bakar fosil yang tidak terbarukan. Panas bumi terus tersedia dari dalam bumi. Jawaban: panas bumi."
+    },
+    {
+      "bab": "Energi Terbarukan",
+      "q": "Urutan perubahan energi pada Pembangkit Listrik Tenaga Air (PLTA) adalah …",
+      "options": ["energi potensial → energi kinetik → energi listrik", "energi kimia → energi panas → energi listrik", "energi listrik → energi kinetik → energi potensial", "energi cahaya → energi kimia → energi listrik"],
+      "answer": 0,
+      "pembahasan": "Air di bendungan memiliki energi potensial, berubah menjadi energi kinetik saat jatuh dan memutar turbin, lalu generator mengubahnya menjadi energi listrik. Jawaban: potensial → kinetik → listrik."
+    },
+    {
+      "bab": "Energi Terbarukan",
+      "q": "Air terjun setinggi 10 m mengalirkan air dengan debit 2 m³/s untuk memutar generator berefisiensi 50%. Jika ρ air = 1.000 kg/m³ dan g = 10 m/s², daya listrik yang dihasilkan adalah …",
+      "options": ["200 kW", "100 kW", "50 kW", "20 kW"],
+      "answer": 1,
+      "pembahasan": "P = η × ρ × Q × g × h = 0,5 × 1.000 × 2 × 10 × 10 = 100.000 W = 100 kW. Jawaban: 100 kW."
+    },
+    {
+      "bab": "Energi Terbarukan",
+      "q": "Panel surya seluas 2 m² menerima intensitas cahaya matahari 1.000 W/m². Jika efisiensinya 20%, daya listrik yang dihasilkan adalah …",
+      "options": ["2.000 W", "200 W", "400 W", "40 W"],
+      "answer": 2,
+      "pembahasan": "Daya masuk = 1.000 W/m² × 2 m² = 2.000 W. Daya keluar = 20% × 2.000 W = 400 W. Jawaban: 400 W."
+    },
+    {
+      "bab": "Pemanasan Global",
+      "q": "Gas rumah kaca yang paling banyak dihasilkan dari pembakaran bahan bakar fosil adalah …",
+      "options": ["O₂", "N₂", "CO₂", "Ar"],
+      "answer": 2,
+      "pembahasan": "Pembakaran bensin, solar, dan batu bara menghasilkan karbon dioksida (CO₂), gas rumah kaca utama. O₂, N₂, dan Ar bukan gas rumah kaca. Jawaban: CO₂."
+    },
+    {
+      "bab": "Pemanasan Global",
+      "q": "Pernyataan yang tepat tentang efek rumah kaca adalah …",
+      "options": ["Gas rumah kaca memantulkan seluruh cahaya matahari kembali ke angkasa", "Gas rumah kaca menyerap radiasi inframerah dari permukaan bumi sehingga panas tertahan", "Efek rumah kaca hanya terjadi di dalam bangunan kaca", "Lapisan ozon yang menebal menyebabkan suhu bumi naik"],
+      "answer": 1,
+      "pembahasan": "Permukaan bumi memancarkan radiasi inframerah yang kemudian diserap gas rumah kaca, sehingga panas tertahan di atmosfer dan suhu naik. Jawaban: menyerap radiasi inframerah."
+    },
+    {
+      "bab": "Pemanasan Global",
+      "q": "Salah satu dampak pemanasan global yang mengancam wilayah pesisir Indonesia adalah …",
+      "options": ["Kenaikan permukaan air laut", "Bertambahnya luas daratan", "Turunnya suhu air laut", "Berkurangnya curah hujan ekstrem"],
+      "answer": 0,
+      "pembahasan": "Suhu yang naik membuat es di kutub dan gletser mencair serta air laut memuai, sehingga permukaan laut naik dan pesisir terancam tenggelam atau terkena rob. Jawaban: kenaikan permukaan air laut."
+    },
+    {
+      "bab": "Pemanasan Global",
+      "q": "Tindakan berikut yang paling tepat untuk mengurangi pemanasan global adalah …",
+      "options": ["Membakar sampah plastik di halaman rumah", "Membuka lahan dengan menebang hutan", "Menggunakan kendaraan pribadi untuk jarak dekat", "Mengganti lampu pijar dengan lampu LED dan menghemat listrik"],
+      "answer": 3,
+      "pembahasan": "Hemat listrik mengurangi pembakaran bahan bakar di pembangkit sehingga emisi CO₂ berkurang. Tiga pilihan lain justru menambah emisi. Jawaban: lampu LED dan hemat listrik."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Materi apa saja yang keluar di PTS Fisika kelas 10 semester 1?",
+      "a": "PTS semester 1 biasanya mencakup Besaran dan Pengukuran serta Gerak Lurus. Pastikan kamu hafal tujuh besaran pokok beserta satuannya, bisa menentukan dimensi, membaca jangka sorong dan mikrometer sekrup, serta menggunakan rumus GLB dan GLBB. Urutan bab tiap sekolah bisa berbeda, jadi cek juga kisi-kisi dari gurumu."
+    },
+    {
+      "q": "Bagaimana cara cepat membaca jangka sorong dan mikrometer sekrup?",
+      "a": "Untuk jangka sorong, baca skala utama tepat sebelum angka nol nonius, lalu cari garis nonius yang berimpit dan kalikan 0,01 cm. Untuk mikrometer sekrup, baca skala utama dalam milimeter (perhatikan garis setengah milimeter), lalu tambahkan skala putar yang berimpit dikali 0,01 mm. Latihan dengan gambar soal sangat membantu agar tidak salah baca."
+    },
+    {
+      "q": "Kapan harus memakai rumus GLB dan kapan GLBB?",
+      "a": "Gunakan GLB jika kecepatan benda tetap atau soal menyebut bergerak beraturan tanpa percepatan. Gunakan GLBB jika ada percepatan atau perlambatan, misalnya kata dipercepat, direm, jatuh bebas, atau dilempar ke atas. Tulis dulu besaran yang diketahui (v₀, vₜ, a, t, s), lalu pilih rumus GLBB yang memuat besaran tersebut."
+    },
+    {
+      "q": "Apakah materi energi terbarukan dan pemanasan global banyak hitungannya?",
+      "a": "Sebagian besar soal bersifat konsep, misalnya contoh sumber energi terbarukan, penyebab efek rumah kaca, dan upaya mitigasi. Namun, soal hitungan juga muncul, terutama efisiensi, daya PLTA, dan daya panel surya. Pahami rumus efisiensi sebagai perbandingan keluaran dan masukan, maka sebagian besar soal hitungan bab ini akan terasa mudah."
+    }
+  ]
+}

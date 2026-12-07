@@ -1,0 +1,343 @@
+{
+  "slug": "soal-matematika-kelas-8",
+  "mapel": "Matematika",
+  "kelas": 8,
+  "jenjang": "SMP",
+  "title": "Soal Matematika Kelas 8 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Matematika kelas 8 Kurikulum Merdeka dengan kunci jawaban, pembahasan lengkap, dan rangkuman materi dari pangkat hingga statistika.",
+  "intro": "Halaman ini merangkum materi Matematika kelas 8 SMP Kurikulum Merdeka semester 1 dan 2: bilangan berpangkat, teorema Pythagoras, relasi dan fungsi, persamaan garis lurus, SPLDV, dan statistika. Setiap bab dilengkapi ringkasan, rumus penting, dan contoh. Latih kemampuanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasannya.",
+  "bab": [
+    {
+      "judul": "Bilangan Berpangkat",
+      "semester": 1,
+      "ringkasan": "Bilangan berpangkat adalah cara singkat menuliskan perkalian berulang. Bentuk aⁿ berarti a dikalikan dengan dirinya sendiri sebanyak n kali, dengan a sebagai bilangan pokok dan n sebagai pangkat. Bab ini membahas sifat-sifat operasi bilangan berpangkat, pangkat nol, pangkat negatif, serta notasi ilmiah atau bentuk baku. Sifat-sifat tersebut memudahkan kita menyederhanakan bentuk aljabar dan menghitung bilangan yang sangat besar atau sangat kecil. Notasi ilmiah banyak dipakai dalam sains, misalnya untuk menuliskan jarak antarplanet, massa atom, atau ukuran sel, sehingga angka panjang menjadi lebih ringkas dan mudah dibandingkan.",
+      "poin": [
+        "aᵐ × aⁿ = aᵐ⁺ⁿ dan aᵐ : aⁿ = aᵐ⁻ⁿ",
+        "(aᵐ)ⁿ = aᵐˣⁿ dan (ab)ⁿ = aⁿbⁿ",
+        "a⁰ = 1 (a ≠ 0) dan a⁻ⁿ = 1/aⁿ",
+        "Notasi ilmiah: a × 10ⁿ dengan 1 ≤ a < 10"
+      ],
+      "contoh": "3⁴ × 3² : 3³ = 3⁴⁺²⁻³ = 3³ = 27."
+    },
+    {
+      "judul": "Teorema Pythagoras",
+      "semester": 1,
+      "ringkasan": "Teorema Pythagoras menyatakan bahwa pada segitiga siku-siku, kuadrat sisi miring (hipotenusa) sama dengan jumlah kuadrat kedua sisi siku-sikunya. Hipotenusa adalah sisi terpanjang yang terletak di depan sudut siku-siku. Teorema ini dipakai untuk mencari panjang sisi yang belum diketahui, menentukan jenis segitiga, dan menyelesaikan masalah sehari-hari seperti panjang tangga, jarak terpendek, atau diagonal layar. Tiga bilangan asli yang memenuhi teorema ini disebut tripel Pythagoras, misalnya 3, 4, 5 dan 5, 12, 13. Kelipatan tripel Pythagoras juga merupakan tripel Pythagoras, seperti 6, 8, 10.",
+      "poin": [
+        "c² = a² + b² dengan c hipotenusa",
+        "Sisi siku-siku: a = √(c² - b²)",
+        "Tripel Pythagoras: 3-4-5, 5-12-13, 8-15-17, 7-24-25",
+        "Jika c² < a² + b² segitiga lancip; jika c² > a² + b² segitiga tumpul"
+      ],
+      "contoh": "Sisi siku-siku 8 cm dan 15 cm → hipotenusa = √(64 + 225) = √289 = 17 cm."
+    },
+    {
+      "judul": "Relasi dan Fungsi",
+      "semester": 1,
+      "ringkasan": "Relasi adalah aturan yang menghubungkan anggota himpunan A dengan anggota himpunan B. Relasi dapat disajikan dengan diagram panah, himpunan pasangan berurutan, atau diagram Cartesius. Fungsi atau pemetaan adalah relasi khusus yang memasangkan setiap anggota daerah asal (domain) dengan tepat satu anggota daerah kawan (kodomain). Kumpulan hasil pemetaannya disebut daerah hasil (range). Fungsi biasanya ditulis f(x) = ax + b, dan nilai fungsi diperoleh dengan mensubstitusikan nilai x. Bab ini juga membahas korespondensi satu-satu, yaitu fungsi yang memasangkan setiap anggota A dengan tepat satu anggota B dan sebaliknya.",
+      "poin": [
+        "Fungsi: setiap anggota domain punya tepat satu pasangan",
+        "Banyak pemetaan dari A ke B = n(B)ⁿ⁽ᴬ⁾",
+        "Banyak korespondensi satu-satu jika n(A) = n(B) = n adalah n!",
+        "Nilai fungsi: substitusikan x ke rumus f(x)"
+      ],
+      "contoh": "f(x) = 2x + 3, maka f(4) = 2 × 4 + 3 = 11."
+    },
+    {
+      "judul": "Persamaan Garis Lurus",
+      "semester": 2,
+      "ringkasan": "Persamaan garis lurus adalah persamaan yang grafiknya berupa garis lurus pada bidang Cartesius, biasanya ditulis y = mx + c atau ax + by + c = 0. Nilai m disebut gradien, yaitu ukuran kemiringan garis yang dihitung dari perubahan y dibagi perubahan x. Gradien positif berarti garis naik dari kiri ke kanan, sedangkan gradien negatif berarti garis turun. Dua garis sejajar memiliki gradien sama, sedangkan dua garis tegak lurus memiliki hasil kali gradien -1. Bab ini membahas cara menentukan gradien dan menyusun persamaan garis dari satu titik dan gradien atau dari dua titik.",
+      "poin": [
+        "Gradien dua titik: m = (y2 - y1)/(x2 - x1)",
+        "Garis ax + by + c = 0 memiliki m = -a/b",
+        "Sejajar: m1 = m2; tegak lurus: m1 × m2 = -1",
+        "Persamaan garis: y - y1 = m(x - x1)"
+      ],
+      "contoh": "Garis melalui (0, 2) dengan gradien 3: y - 2 = 3(x - 0) → y = 3x + 2."
+    },
+    {
+      "judul": "Sistem Persamaan Linear Dua Variabel",
+      "semester": 2,
+      "ringkasan": "Sistem persamaan linear dua variabel (SPLDV) terdiri atas dua persamaan linear yang memuat dua variabel yang sama, misalnya x dan y. Penyelesaiannya adalah pasangan nilai x dan y yang memenuhi kedua persamaan sekaligus. SPLDV dapat diselesaikan dengan metode grafik, substitusi, eliminasi, atau gabungan eliminasi dan substitusi. Metode gabungan paling sering dipakai karena cepat dan rapi. SPLDV sangat berguna untuk soal cerita, misalnya menentukan harga satuan barang, banyak tiket yang terjual, atau umur dua orang. Langkah pertama dalam soal cerita adalah memisalkan besaran yang dicari dengan variabel, lalu menyusun dua persamaan.",
+      "poin": [
+        "Substitusi: nyatakan satu variabel dari salah satu persamaan, lalu masukkan ke persamaan lain",
+        "Eliminasi: samakan koefisien salah satu variabel, lalu jumlahkan atau kurangkan",
+        "Selalu cek jawaban ke kedua persamaan",
+        "Grafik: penyelesaian adalah titik potong kedua garis"
+      ],
+      "contoh": "x + y = 8 dan x - y = 2 → dijumlahkan 2x = 10, x = 5, maka y = 3."
+    },
+    {
+      "judul": "Statistika",
+      "semester": 2,
+      "ringkasan": "Statistika membahas cara mengumpulkan, mengolah, menyajikan, dan menafsirkan data. Di kelas 8, fokusnya adalah ukuran pemusatan dan ukuran penyebaran data tunggal. Ukuran pemusatan meliputi mean (rata-rata), median (nilai tengah setelah data diurutkan), dan modus (nilai yang paling sering muncul). Ukuran penyebaran meliputi jangkauan, yaitu selisih data terbesar dan terkecil, serta kuartil. Memilih ukuran pemusatan yang tepat itu penting: median lebih tahan terhadap data ekstrem dibandingkan mean. Soal statistika sering muncul dalam bentuk soal cerita, misalnya mencari nilai seorang siswa yang baru bergabung dari perubahan rata-rata kelas.",
+      "poin": [
+        "Mean = jumlah data : banyak data",
+        "Median: urutkan data, ambil nilai tengah (rata-rata dua nilai tengah jika banyak data genap)",
+        "Modus = data dengan frekuensi terbesar",
+        "Jangkauan = data terbesar - data terkecil"
+      ],
+      "contoh": "Data 3, 5, 5, 7, 10: mean = 30 : 5 = 6, median = 5, modus = 5."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Berpangkat",
+      "q": "Hasil dari 2⁵ × 2³ : 2⁴ adalah …",
+      "options": [
+        "8",
+        "32",
+        "64",
+        "16"
+      ],
+      "answer": 3,
+      "pembahasan": "2⁵ × 2³ : 2⁴ = 2⁵⁺³⁻⁴ = 2⁴ = 16."
+    },
+    {
+      "bab": "Bilangan Berpangkat",
+      "q": "Bentuk sederhana dari (3a²b³)² adalah …",
+      "options": [
+        "6a⁴b⁶",
+        "9a⁴b⁵",
+        "9a⁴b⁶",
+        "6a²b⁹"
+      ],
+      "answer": 2,
+      "pembahasan": "(3a²b³)² = 3² × a²ˣ² × b³ˣ² = 9a⁴b⁶."
+    },
+    {
+      "bab": "Bilangan Berpangkat",
+      "q": "Nilai dari 5⁻² + 2⁻³ adalah …",
+      "options": [
+        "1/33",
+        "33/200",
+        "7/200",
+        "1/13"
+      ],
+      "answer": 1,
+      "pembahasan": "5⁻² = 1/25 dan 2⁻³ = 1/8. 1/25 + 1/8 = 8/200 + 25/200 = 33/200."
+    },
+    {
+      "bab": "Bilangan Berpangkat",
+      "q": "Hasil dari (4 × 10⁵) × (6 × 10⁻²) dalam notasi ilmiah adalah …",
+      "options": [
+        "2,4 × 10⁴",
+        "2,4 × 10³",
+        "2,4 × 10⁷",
+        "24 × 10⁻¹⁰"
+      ],
+      "answer": 0,
+      "pembahasan": "4 × 6 = 24 dan 10⁵ × 10⁻² = 10³, jadi 24 × 10³ = 2,4 × 10⁴."
+    },
+    {
+      "bab": "Teorema Pythagoras",
+      "q": "Sebuah segitiga siku-siku memiliki sisi siku-siku 9 cm dan 12 cm. Panjang hipotenusanya adalah …",
+      "options": [
+        "13 cm",
+        "15 cm",
+        "17 cm",
+        "21 cm"
+      ],
+      "answer": 1,
+      "pembahasan": "c² = 9² + 12² = 81 + 144 = 225, sehingga c = √225 = 15 cm."
+    },
+    {
+      "bab": "Teorema Pythagoras",
+      "q": "Kelompok tiga bilangan berikut yang merupakan tripel Pythagoras adalah …",
+      "options": [
+        "6, 8, 12",
+        "7, 24, 25",
+        "5, 12, 14",
+        "8, 15, 18"
+      ],
+      "answer": 1,
+      "pembahasan": "7² + 24² = 49 + 576 = 625 = 25². Pilihan lain tidak memenuhi, misalnya 6² + 8² = 100 ≠ 144."
+    },
+    {
+      "bab": "Teorema Pythagoras",
+      "q": "Sebuah tangga sepanjang 10 m bersandar pada dinding tegak. Ujung bawah tangga berjarak 6 m dari dinding. Jika ujung bawah tangga digeser sehingga jaraknya menjadi 8 m dari dinding, ujung atas tangga turun sejauh …",
+      "options": [
+        "1 m",
+        "2 m",
+        "3 m",
+        "4 m"
+      ],
+      "answer": 1,
+      "pembahasan": "Tinggi awal = √(10² - 6²) = √64 = 8 m. Tinggi baru = √(10² - 8²) = √36 = 6 m. Ujung atas turun 8 - 6 = 2 m."
+    },
+    {
+      "bab": "Relasi dan Fungsi",
+      "q": "Diketahui f(x) = 3x - 5. Nilai f(-2) adalah …",
+      "options": [
+        "-1",
+        "1",
+        "11",
+        "-11"
+      ],
+      "answer": 3,
+      "pembahasan": "f(-2) = 3 × (-2) - 5 = -6 - 5 = -11."
+    },
+    {
+      "bab": "Relasi dan Fungsi",
+      "q": "Fungsi f dirumuskan f(x) = ax + b. Jika f(2) = 7 dan f(5) = 16, nilai f(-1) adalah …",
+      "options": [
+        "-4",
+        "2",
+        "-2",
+        "4"
+      ],
+      "answer": 2,
+      "pembahasan": "f(5) - f(2): 3a = 9 → a = 3. Dari 2a + b = 7 → b = 1. Jadi f(-1) = 3 × (-1) + 1 = -2."
+    },
+    {
+      "bab": "Relasi dan Fungsi",
+      "q": "Diketahui A = {1, 2, 3} dan B = {p, q}. Banyak pemetaan yang mungkin dari A ke B adalah …",
+      "options": [
+        "8",
+        "6",
+        "9",
+        "5"
+      ],
+      "answer": 0,
+      "pembahasan": "Banyak pemetaan dari A ke B = n(B)ⁿ⁽ᴬ⁾ = 2³ = 8."
+    },
+    {
+      "bab": "Persamaan Garis Lurus",
+      "q": "Gradien garis yang melalui titik (2, 3) dan (6, 11) adalah …",
+      "options": [
+        "1/2",
+        "-2",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "pembahasan": "m = (11 - 3)/(6 - 2) = 8/4 = 2."
+    },
+    {
+      "bab": "Persamaan Garis Lurus",
+      "q": "Gradien garis dengan persamaan 3x + 6y - 12 = 0 adalah …",
+      "options": [
+        "2",
+        "-2",
+        "-1/2",
+        "1/2"
+      ],
+      "answer": 2,
+      "pembahasan": "6y = -3x + 12 → y = -1/2 x + 2, sehingga m = -1/2 (atau m = -a/b = -3/6)."
+    },
+    {
+      "bab": "Persamaan Garis Lurus",
+      "q": "Persamaan garis yang melalui titik (1, -2) dan bergradien 3 adalah …",
+      "options": [
+        "y = 3x + 5",
+        "y = 3x - 5",
+        "y = 3x - 1",
+        "y = -3x + 1"
+      ],
+      "answer": 1,
+      "pembahasan": "y - (-2) = 3(x - 1) → y + 2 = 3x - 3 → y = 3x - 5."
+    },
+    {
+      "bab": "Persamaan Garis Lurus",
+      "q": "Persamaan garis yang melalui titik (2, 5) dan tegak lurus garis y = 2x + 1 adalah …",
+      "options": [
+        "x + 2y - 12 = 0",
+        "2x - y + 1 = 0",
+        "x - 2y + 8 = 0",
+        "x + 2y - 8 = 0"
+      ],
+      "answer": 0,
+      "pembahasan": "Gradien garis y = 2x + 1 adalah 2, maka gradien garis tegak lurus = -1/2. y - 5 = -1/2(x - 2) → 2y - 10 = -x + 2 → x + 2y - 12 = 0."
+    },
+    {
+      "bab": "Sistem Persamaan Linear Dua Variabel",
+      "q": "Diketahui x + y = 10 dan x - y = 4. Nilai x × y adalah …",
+      "options": [
+        "24",
+        "10",
+        "21",
+        "28"
+      ],
+      "answer": 2,
+      "pembahasan": "Jumlahkan kedua persamaan: 2x = 14 → x = 7, maka y = 3. Jadi x × y = 7 × 3 = 21."
+    },
+    {
+      "bab": "Sistem Persamaan Linear Dua Variabel",
+      "q": "Penyelesaian sistem persamaan 2x + 3y = 13 dan 3x - y = 3 adalah x dan y. Nilai 2x - y adalah …",
+      "options": [
+        "-1",
+        "7",
+        "1",
+        "4"
+      ],
+      "answer": 2,
+      "pembahasan": "Dari 3x - y = 3 → y = 3x - 3. Substitusi: 2x + 3(3x - 3) = 13 → 11x = 22 → x = 2, y = 3. Jadi 2x - y = 4 - 3 = 1."
+    },
+    {
+      "bab": "Sistem Persamaan Linear Dua Variabel",
+      "q": "Harga 2 kg apel dan 3 kg jeruk Rp85.000, sedangkan harga 3 kg apel dan 1 kg jeruk Rp75.000. Harga 1 kg apel dan 2 kg jeruk adalah …",
+      "options": [
+        "Rp50.000",
+        "Rp45.000",
+        "Rp55.000",
+        "Rp60.000"
+      ],
+      "answer": 0,
+      "pembahasan": "Dari 3a + j = 75.000 → j = 75.000 - 3a. Substitusi: 2a + 3(75.000 - 3a) = 85.000 → -7a = -140.000 → a = 20.000, j = 15.000. Jadi a + 2j = 20.000 + 30.000 = Rp50.000."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Mean dari data 6, 8, 7, 9, 5, 7 adalah …",
+      "options": [
+        "7",
+        "6,5",
+        "7,5",
+        "8"
+      ],
+      "answer": 0,
+      "pembahasan": "Jumlah data = 6 + 8 + 7 + 9 + 5 + 7 = 42. Mean = 42 : 6 = 7."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Median dari data 8, 5, 9, 6, 7, 10, 4, 8 adalah …",
+      "options": [
+        "7",
+        "8",
+        "6,5",
+        "7,5"
+      ],
+      "answer": 3,
+      "pembahasan": "Urutkan: 4, 5, 6, 7, 8, 8, 9, 10. Banyak data genap (8), jadi median = (7 + 8)/2 = 7,5."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Rata-rata nilai ulangan 5 siswa adalah 76. Setelah nilai Dika ditambahkan, rata-ratanya menjadi 78. Nilai Dika adalah …",
+      "options": [
+        "80",
+        "86",
+        "90",
+        "88"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah nilai 5 siswa = 5 × 76 = 380. Jumlah nilai 6 siswa = 6 × 78 = 468. Nilai Dika = 468 - 380 = 88."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang dipelajari di Matematika kelas 8 Kurikulum Merdeka?",
+      "a": "Semester 1 biasanya membahas bilangan berpangkat, teorema Pythagoras, serta relasi dan fungsi. Semester 2 melanjutkan dengan persamaan garis lurus, sistem persamaan linear dua variabel, dan statistika. Urutan bab dapat berbeda sedikit antarsekolah, jadi sesuaikan dengan modul ajar atau buku yang digunakan oleh gurumu di kelas."
+    },
+    {
+      "q": "Rumus apa saja yang wajib dihafal untuk ujian Matematika kelas 8?",
+      "a": "Hafalkan sifat-sifat bilangan berpangkat, rumus Pythagoras c² = a² + b², rumus gradien m = (y2 - y1)/(x2 - x1), serta persamaan garis y - y1 = m(x - x1). Untuk statistika, ingat cara menghitung mean, median, dan modus. Selain menghafal, pahami asal-usul rumusnya agar kamu tetap bisa menyelesaikan soal yang bentuknya tidak biasa."
+    },
+    {
+      "q": "Lebih baik memakai metode substitusi atau eliminasi untuk SPLDV?",
+      "a": "Keduanya sama-sama benar. Substitusi cocok jika salah satu variabel memiliki koefisien 1, misalnya y = 3x - 3. Eliminasi lebih cepat jika koefisiennya sudah sama atau mudah disamakan. Banyak siswa memakai metode gabungan: eliminasi untuk mendapatkan satu nilai, lalu substitusi untuk nilai lainnya. Jangan lupa mengecek hasil ke kedua persamaan."
+    },
+    {
+      "q": "Bagaimana cara cepat mengenali tripel Pythagoras saat ujian?",
+      "a": "Hafalkan beberapa tripel dasar seperti 3-4-5, 5-12-13, 8-15-17, dan 7-24-25. Setiap kelipatannya juga tripel Pythagoras, misalnya 6-8-10 atau 9-12-15. Jika ragu, kuadratkan dua bilangan terkecil, jumlahkan, lalu bandingkan dengan kuadrat bilangan terbesar. Cara ini cepat dan menghemat waktu saat mengerjakan soal pilihan ganda."
+    }
+  ]
+}

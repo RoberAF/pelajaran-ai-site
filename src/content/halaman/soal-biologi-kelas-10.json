@@ -1,0 +1,239 @@
+{
+  "slug": "soal-biologi-kelas-10",
+  "mapel": "Biologi",
+  "kelas": 10,
+  "jenjang": "SMA",
+  "title": "Soal Biologi Kelas 10 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Kerjakan 20 soal Biologi kelas 10 Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan singkat, dan rangkuman materi tiap bab untuk semester 1-2.",
+  "intro": "Halaman ini berisi rangkuman materi Biologi kelas 10 SMA Kurikulum Merdeka untuk semester 1 dan 2: ruang lingkup biologi, keanekaragaman hayati, virus, inovasi teknologi biologi, ekosistem, dan perubahan lingkungan. Setiap bab dilengkapi poin penting dan latihan soal pilihan ganda beserta pembahasannya.",
+  "bab": [
+    {
+      "judul": "Ruang Lingkup Biologi",
+      "semester": 1,
+      "ringkasan": "Biologi adalah ilmu yang mempelajari makhluk hidup dan interaksinya dengan lingkungan. Objek kajiannya tersusun dalam tingkat organisasi kehidupan, mulai dari molekul, sel, jaringan, organ, sistem organ, organisme, populasi, komunitas, ekosistem, hingga bioma dan biosfer. Biologi memiliki banyak cabang ilmu, misalnya zoologi, botani, mikrobiologi, genetika, dan ekologi. Untuk menjawab pertanyaan ilmiah, ilmuwan memakai metode ilmiah yang sistematis, mulai dari merumuskan masalah sampai menarik kesimpulan. Di laboratorium, keselamatan kerja harus selalu diperhatikan.",
+      "poin": [
+        "Tingkat organisasi: molekul → sel → jaringan → organ → sistem organ → organisme → populasi → komunitas → ekosistem → bioma → biosfer",
+        "Langkah metode ilmiah: merumuskan masalah → menyusun hipotesis → melakukan eksperimen → menganalisis data → menarik kesimpulan",
+        "Mikologi = jamur, virologi = virus, fikologi = alga, entomologi = serangga",
+        "Variabel bebas sengaja diubah, variabel terikat diukur, variabel kontrol dibuat sama"
+      ],
+      "contoh": "Pada percobaan pengaruh pupuk terhadap tinggi tanaman, jenis/dosis pupuk adalah variabel bebas dan tinggi tanaman adalah variabel terikat."
+    },
+    {
+      "judul": "Keanekaragaman Hayati",
+      "semester": 1,
+      "ringkasan": "Keanekaragaman hayati adalah variasi makhluk hidup yang dibedakan menjadi tiga tingkat: gen, jenis (spesies), dan ekosistem. Keanekaragaman gen tampak sebagai variasi dalam satu spesies, misalnya warna bunga mawar. Keanekaragaman jenis adalah variasi antarspesies, seperti kucing, harimau, dan singa. Keanekaragaman ekosistem muncul karena perbedaan faktor abiotik dan biotik. Indonesia termasuk negara megabiodiversitas dengan fauna tipe Asiatis di barat, Australis di timur, dan peralihan di Sulawesi serta Nusa Tenggara, yang dibatasi garis Wallace dan garis Weber. Keanekaragaman ini perlu dilestarikan secara in situ maupun ex situ.",
+      "poin": [
+        "Keanekaragaman gen: variasi dalam satu spesies",
+        "Keanekaragaman jenis: variasi antarspesies dalam satu genus atau famili",
+        "Fauna peralihan (Sulawesi, Nusa Tenggara): anoa, babirusa, maleo",
+        "Konservasi in situ: di habitat asli (taman nasional, cagar alam, suaka margasatwa)",
+        "Konservasi ex situ: di luar habitat asli (kebun binatang, kebun raya, penangkaran, bank biji)"
+      ]
+    },
+    {
+      "judul": "Virus dan Peranannya",
+      "semester": 1,
+      "ringkasan": "Virus adalah partikel berukuran sangat kecil yang tersusun atas asam nukleat (DNA atau RNA saja) yang diselubungi kapsid protein. Virus bersifat aseluler karena tidak memiliki sitoplasma, membran sel, dan organel, sehingga hanya dapat bereproduksi di dalam sel inang yang hidup. Reproduksi virus terjadi melalui siklus litik dan siklus lisogenik. Virus banyak menyebabkan penyakit pada manusia, hewan, dan tumbuhan, seperti campak, influenza, COVID-19, HIV/AIDS, dan mosaik tembakau. Di sisi lain, virus juga dimanfaatkan untuk membuat vaksin dan sebagai vektor dalam rekayasa genetika.",
+      "poin": [
+        "Struktur virus: asam nukleat (DNA atau RNA) + kapsid; sebagian memiliki selubung (envelope)",
+        "Siklus litik: adsorpsi → penetrasi → sintesis → perakitan → lisis",
+        "Siklus lisogenik: DNA virus bergabung dengan DNA inang (profag) dan ikut bereplikasi",
+        "Antibiotik tidak efektif untuk infeksi virus; pencegahan utama dengan vaksin"
+      ]
+    },
+    {
+      "judul": "Inovasi Teknologi Biologi",
+      "semester": 2,
+      "ringkasan": "Inovasi teknologi biologi atau bioteknologi adalah pemanfaatan makhluk hidup atau produknya untuk menghasilkan barang dan jasa. Bioteknologi konvensional memanfaatkan mikroorganisme secara langsung tanpa mengubah gennya, misalnya pembuatan tempe, tape, yoghurt, kecap, dan nata de coco. Bioteknologi modern memakai teknik rekayasa genetika, seperti teknologi DNA rekombinan, kultur jaringan, kloning, dan pembuatan antibodi monoklonal. Contohnya adalah produksi insulin oleh bakteri hasil rekayasa dan tanaman Bt yang tahan hama. Bioteknologi membawa manfaat besar, tetapi juga perlu memperhatikan aspek keamanan hayati dan etika.",
+      "poin": [
+        "Tempe: Rhizopus oligosporus; tape dan roti: Saccharomyces cerevisiae",
+        "Yoghurt: Lactobacillus bulgaricus dan Streptococcus thermophilus; nata de coco: Acetobacter xylinum",
+        "DNA rekombinan: gen yang diinginkan disisipkan ke plasmid lalu dimasukkan ke sel bakteri",
+        "Kultur jaringan menghasilkan bibit dalam jumlah banyak, seragam, dan cepat"
+      ]
+    },
+    {
+      "judul": "Ekosistem",
+      "semester": 2,
+      "ringkasan": "Ekosistem adalah kesatuan interaksi antara komponen biotik (makhluk hidup) dan komponen abiotik (cahaya, suhu, air, tanah, udara). Komponen biotik berperan sebagai produsen, konsumen, dan pengurai. Energi mengalir dari produsen ke konsumen melalui rantai makanan dan jaring-jaring makanan, sedangkan materi seperti karbon dan nitrogen berputar dalam daur biogeokimia. Setiap perpindahan tingkat trofik hanya meneruskan sekitar 10% energi, sehingga piramida energi selalu mengecil ke atas. Interaksi antarorganisme dapat berupa kompetisi, predasi, dan simbiosis.",
+      "poin": [
+        "Produsen (tumbuhan hijau) → konsumen I (herbivor) → konsumen II → konsumen III",
+        "Pengurai (bakteri, jamur) menguraikan sisa makhluk hidup menjadi zat anorganik",
+        "Hukum 10%: hanya sekitar 10% energi diteruskan ke tingkat trofik berikutnya",
+        "Simbiosis: mutualisme (+/+), komensalisme (+/0), parasitisme (+/-)"
+      ]
+    },
+    {
+      "judul": "Perubahan Lingkungan",
+      "semester": 2,
+      "ringkasan": "Perubahan lingkungan dapat terjadi secara alami, misalnya akibat letusan gunung api, atau akibat aktivitas manusia seperti penebangan hutan, pembakaran bahan bakar fosil, dan pembuangan limbah. Pencemaran dapat terjadi pada air, tanah, dan udara. Peningkatan gas rumah kaca, terutama CO₂, menyebabkan pemanasan global dan perubahan iklim. Limbah pupuk yang masuk ke perairan memicu eutrofikasi. Untuk mengurangi dampaknya, kita dapat menerapkan prinsip 3R (reduce, reuse, recycle), menghemat energi, menggunakan transportasi umum, melakukan reboisasi, dan mengolah limbah dengan benar.",
+      "poin": [
+        "Gas rumah kaca utama: CO₂, CH₄, N₂O, dan uap air",
+        "CFC (freon) merusak lapisan ozon",
+        "Eutrofikasi: limbah nitrat dan fosfat memicu ledakan populasi alga sehingga oksigen air berkurang",
+        "Upaya pelestarian: 3R, reboisasi, hemat energi, energi terbarukan"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Ruang Lingkup Biologi",
+      "q": "Urutan tingkat organisasi kehidupan dari yang paling sederhana adalah …",
+      "options": ["Sel – organ – jaringan – sistem organ – organisme", "Sel – jaringan – organ – sistem organ – organisme", "Jaringan – sel – organ – organisme – sistem organ", "Sel – jaringan – sistem organ – organ – organisme"],
+      "answer": 1,
+      "pembahasan": "Sel berkumpul membentuk jaringan, jaringan membentuk organ, organ membentuk sistem organ, dan sistem organ menyusun organisme."
+    },
+    {
+      "bab": "Ruang Lingkup Biologi",
+      "q": "Cabang biologi yang khusus mempelajari jamur disebut …",
+      "options": ["Mikologi", "Mikrobiologi", "Virologi", "Fikologi"],
+      "answer": 0,
+      "pembahasan": "Mikologi mempelajari jamur. Mikrobiologi mempelajari mikroorganisme secara umum, virologi mempelajari virus, dan fikologi mempelajari alga."
+    },
+    {
+      "bab": "Ruang Lingkup Biologi",
+      "q": "Seorang siswa bertanya, \"Apakah intensitas cahaya memengaruhi pertumbuhan kecambah kacang hijau?\" Langkah metode ilmiah yang tepat dilakukan berikutnya adalah …",
+      "options": ["Menarik kesimpulan", "Menganalisis data", "Menyusun hipotesis", "Mempublikasikan hasil"],
+      "answer": 2,
+      "pembahasan": "Pertanyaan tersebut adalah rumusan masalah. Langkah berikutnya adalah menyusun hipotesis (dugaan sementara), baru kemudian melakukan eksperimen dan menganalisis data."
+    },
+    {
+      "bab": "Keanekaragaman Hayati",
+      "q": "Bunga mawar ada yang berwarna merah, putih, dan kuning. Variasi ini menunjukkan keanekaragaman tingkat …",
+      "options": ["Gen", "Jenis", "Ekosistem", "Komunitas"],
+      "answer": 0,
+      "pembahasan": "Semua bunga mawar tersebut satu spesies; perbedaan warna disebabkan variasi gen. Jadi termasuk keanekaragaman tingkat gen."
+    },
+    {
+      "bab": "Keanekaragaman Hayati",
+      "q": "Kucing, harimau, dan singa termasuk satu famili (Felidae) tetapi merupakan spesies berbeda. Hal ini menunjukkan keanekaragaman tingkat …",
+      "options": ["Gen", "Jenis", "Ekosistem", "Habitat"],
+      "answer": 1,
+      "pembahasan": "Perbedaan antarspesies yang masih berkerabat dekat merupakan keanekaragaman tingkat jenis (spesies)."
+    },
+    {
+      "bab": "Keanekaragaman Hayati",
+      "q": "Anoa dan babirusa adalah hewan khas Sulawesi. Berdasarkan persebaran fauna Indonesia, keduanya termasuk tipe fauna …",
+      "options": ["Asiatis", "Australis", "Neotropis", "Peralihan"],
+      "answer": 3,
+      "pembahasan": "Sulawesi berada di antara garis Wallace dan garis Weber, sehingga faunanya termasuk tipe peralihan. Anoa dan babirusa adalah contohnya."
+    },
+    {
+      "bab": "Keanekaragaman Hayati",
+      "q": "Berikut ini yang merupakan contoh pelestarian secara ex situ adalah …",
+      "options": ["Perlindungan badak Jawa di Taman Nasional Ujung Kulon", "Perlindungan komodo di Taman Nasional Komodo", "Penangkaran jalak Bali di kebun binatang", "Penetapan kawasan cagar alam"],
+      "answer": 2,
+      "pembahasan": "Ex situ berarti pelestarian di luar habitat asli, seperti di kebun binatang atau penangkaran. Taman nasional dan cagar alam termasuk in situ."
+    },
+    {
+      "bab": "Virus dan Peranannya",
+      "q": "Virus disebut makhluk aseluler karena …",
+      "options": ["Ukurannya sangat kecil", "Tidak memiliki struktur sel seperti membran sel, sitoplasma, dan organel", "Hanya dapat menginfeksi bakteri", "Memiliki DNA dan RNA sekaligus"],
+      "answer": 1,
+      "pembahasan": "Virus hanya tersusun atas asam nukleat dan kapsid protein, tanpa membran sel, sitoplasma, dan organel. Karena itu virus tidak tergolong sel (aseluler)."
+    },
+    {
+      "bab": "Virus dan Peranannya",
+      "q": "Urutan tahapan siklus litik virus yang benar adalah …",
+      "options": ["Penetrasi – adsorpsi – sintesis – lisis – perakitan", "Adsorpsi – sintesis – penetrasi – perakitan – lisis", "Adsorpsi – penetrasi – sintesis – perakitan – lisis", "Adsorpsi – penetrasi – perakitan – sintesis – lisis"],
+      "answer": 2,
+      "pembahasan": "Virus menempel pada sel inang (adsorpsi), memasukkan asam nukleat (penetrasi), menyintesis komponen virus (sintesis), merakit virus baru (perakitan), lalu sel inang pecah (lisis)."
+    },
+    {
+      "bab": "Virus dan Peranannya",
+      "q": "Penyakit berikut yang disebabkan oleh virus adalah …",
+      "options": ["Tuberkulosis", "Malaria", "Panu", "Campak"],
+      "answer": 3,
+      "pembahasan": "Campak disebabkan virus. Tuberkulosis disebabkan bakteri, malaria oleh protozoa Plasmodium, dan panu oleh jamur."
+    },
+    {
+      "bab": "Virus dan Peranannya",
+      "q": "Dokter tidak memberikan antibiotik kepada pasien flu biasa. Alasan yang paling tepat adalah …",
+      "options": ["Flu biasa selalu sembuh tanpa istirahat", "Virus tidak memiliki dinding sel dan metabolisme sendiri yang menjadi sasaran kerja antibiotik", "Ukuran virus terlalu besar untuk dimasuki antibiotik", "Antibiotik hanya bekerja pada tumbuhan"],
+      "answer": 1,
+      "pembahasan": "Antibiotik bekerja dengan merusak struktur atau proses khas sel bakteri, misalnya dinding sel. Virus tidak memiliki struktur dan metabolisme tersebut, sehingga antibiotik tidak efektif."
+    },
+    {
+      "bab": "Inovasi Teknologi Biologi",
+      "q": "Mikroorganisme yang berperan dalam pembuatan tempe adalah …",
+      "options": ["Lactobacillus bulgaricus", "Acetobacter xylinum", "Rhizopus oligosporus", "Saccharomyces cerevisiae"],
+      "answer": 2,
+      "pembahasan": "Tempe dibuat dengan jamur Rhizopus oligosporus. Lactobacillus untuk yoghurt, Acetobacter xylinum untuk nata de coco, dan Saccharomyces untuk tape atau roti."
+    },
+    {
+      "bab": "Inovasi Teknologi Biologi",
+      "q": "Contoh penerapan bioteknologi modern adalah …",
+      "options": ["Pembuatan yoghurt", "Pembuatan kecap", "Pembuatan nata de coco", "Produksi insulin menggunakan bakteri hasil rekayasa genetika"],
+      "answer": 3,
+      "pembahasan": "Produksi insulin oleh bakteri yang disisipi gen insulin manusia memakai teknik DNA rekombinan, ciri bioteknologi modern. Tiga pilihan lain termasuk bioteknologi konvensional."
+    },
+    {
+      "bab": "Inovasi Teknologi Biologi",
+      "q": "Tanaman jagung Bt lebih tahan terhadap serangan ulat. Hal ini karena tanaman tersebut …",
+      "options": ["Disilangkan dengan gulma yang tahan hama", "Disemprot pestisida sejak masih benih", "Ditanam secara hidroponik", "Disisipi gen dari Bacillus thuringiensis yang menghasilkan protein beracun bagi larva serangga"],
+      "answer": 3,
+      "pembahasan": "Tanaman Bt merupakan tanaman transgenik yang membawa gen dari bakteri Bacillus thuringiensis. Gen itu menghasilkan protein yang beracun bagi larva serangga tertentu."
+    },
+    {
+      "bab": "Ekosistem",
+      "q": "Berikut ini yang termasuk komponen abiotik dalam ekosistem adalah …",
+      "options": ["Cacing tanah", "Jamur", "Cahaya matahari", "Rumput"],
+      "answer": 2,
+      "pembahasan": "Komponen abiotik adalah komponen tak hidup, misalnya cahaya, suhu, air, dan tanah. Cacing, jamur, dan rumput adalah komponen biotik."
+    },
+    {
+      "bab": "Ekosistem",
+      "q": "Perhatikan rantai makanan: padi → tikus → ular → elang. Ular berperan sebagai …",
+      "options": ["Konsumen tingkat II", "Produsen", "Konsumen tingkat I", "Konsumen tingkat III"],
+      "answer": 0,
+      "pembahasan": "Padi adalah produsen, tikus konsumen tingkat I, ular konsumen tingkat II, dan elang konsumen tingkat III."
+    },
+    {
+      "bab": "Ekosistem",
+      "q": "Dalam suatu ekosistem, produsen menyimpan energi sebesar 10.000 kJ. Menurut hukum 10%, energi yang diterima konsumen tingkat II adalah …",
+      "options": ["1.000 kJ", "100 kJ", "10 kJ", "1 kJ"],
+      "answer": 1,
+      "pembahasan": "Konsumen I menerima 10% × 10.000 = 1.000 kJ. Konsumen II menerima 10% × 1.000 = 100 kJ."
+    },
+    {
+      "bab": "Perubahan Lingkungan",
+      "q": "Gas rumah kaca yang paling banyak dihasilkan dari pembakaran bahan bakar fosil adalah …",
+      "options": ["N₂", "O₂", "Ar", "CO₂"],
+      "answer": 3,
+      "pembahasan": "Pembakaran bensin, solar, dan batu bara menghasilkan CO₂ dalam jumlah besar. CO₂ menahan panas di atmosfer sehingga memicu pemanasan global."
+    },
+    {
+      "bab": "Perubahan Lingkungan",
+      "q": "Ledakan populasi alga (algae blooming) di danau yang dekat dengan lahan pertanian paling mungkin disebabkan oleh …",
+      "options": ["Limbah pupuk yang kaya nitrat dan fosfat", "Asap kendaraan bermotor", "Sampah plastik", "Suhu udara yang dingin"],
+      "answer": 0,
+      "pembahasan": "Pupuk yang terbawa air menambah nitrat dan fosfat di perairan (eutrofikasi). Alga tumbuh sangat cepat, lalu oksigen terlarut berkurang dan ikan bisa mati."
+    },
+    {
+      "bab": "Perubahan Lingkungan",
+      "q": "Tindakan yang paling tepat untuk ikut mengurangi pemanasan global adalah …",
+      "options": ["Menggunakan transportasi umum dan menanam pohon", "Membuka lahan dengan cara membakar hutan", "Menyalakan AC sepanjang hari", "Menggunakan kulkas berbahan pendingin CFC"],
+      "answer": 0,
+      "pembahasan": "Transportasi umum mengurangi emisi CO₂ per orang, dan pohon menyerap CO₂ melalui fotosintesis. Pilihan lain justru menambah emisi atau merusak lapisan ozon."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa yang paling sering keluar di ujian Biologi kelas 10 semester 1?",
+      "a": "Di semester 1 biasanya diujikan ruang lingkup biologi (tingkat organisasi kehidupan, cabang ilmu, dan metode ilmiah), keanekaragaman hayati, serta virus. Soal tentang tingkat keanekaragaman, tipe fauna Indonesia, dan tahapan siklus litik atau lisogenik sering muncul. Tetap cocokkan dengan kisi-kisi dari guru karena urutan bab bisa berbeda antarsekolah."
+    },
+    {
+      "q": "Bagaimana cara mudah membedakan keanekaragaman gen, jenis, dan ekosistem?",
+      "a": "Lihat apa yang dibandingkan. Jika yang dibandingkan masih satu spesies, misalnya berbagai varietas mangga atau warna mawar, itu tingkat gen. Jika berbeda spesies tetapi masih berkerabat, seperti kelapa, aren, dan pinang, itu tingkat jenis. Jika yang dibandingkan adalah lingkungan beserta penghuninya, seperti hutan hujan dan padang rumput, itu tingkat ekosistem."
+    },
+    {
+      "q": "Apa bedanya siklus litik dan lisogenik?",
+      "a": "Pada siklus litik, virus langsung memperbanyak diri dan sel inang pecah (lisis) sehingga virus baru keluar. Pada siklus lisogenik, DNA virus menyisip ke DNA inang dan ikut tereplikasi setiap kali sel membelah tanpa merusak sel. Dalam kondisi tertentu, siklus lisogenik dapat berubah menjadi siklus litik. Hafalkan urutan tahapannya karena sering ditanyakan dalam soal."
+    },
+    {
+      "q": "Bagaimana cara belajar Biologi kelas 10 agar tidak sekadar menghafal?",
+      "a": "Hubungkan materi dengan contoh nyata di sekitar, misalnya fermentasi tempe untuk bioteknologi atau sawah untuk rantai makanan. Buat peta konsep di setiap bab, lalu uji pemahaman dengan latihan soal yang menuntut alasan, bukan hanya definisi. Ulangi istilah penting dengan kartu hafalan selama 10–15 menit setiap hari agar materi tersimpan lebih lama."
+    }
+  ]
+}

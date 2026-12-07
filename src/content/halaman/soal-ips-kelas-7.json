@@ -1,0 +1,212 @@
+{
+  "slug": "soal-ips-kelas-7",
+  "mapel": "IPS",
+  "kelas": 7,
+  "jenjang": "SMP",
+  "title": "Soal IPS Kelas 7 + Kunci Jawaban & Rangkuman Materi",
+  "description": "20 soal IPS kelas 7 SMP Kurikulum Merdeka dengan kunci jawaban dan pembahasan, plus rangkuman letak Indonesia, interaksi sosial, praaksara, dan ekonomi.",
+  "intro": "Halaman ini berisi rangkuman materi IPS kelas 7 SMP Kurikulum Merdeka untuk semester 1 dan 2: kondisi geografis Indonesia, interaksi sosial, kehidupan masa praaksara, serta kegiatan ekonomi. Setelah membaca rangkuman, uji pemahamanmu dengan 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Kondisi Geografis Indonesia",
+      "semester": 1,
+      "ringkasan": "Secara astronomis Indonesia terletak antara 6° LU – 11° LS dan 95° BT – 141° BT. Letak ini membuat Indonesia beriklim tropis dan memiliki tiga zona waktu: WIB, WITA, dan WIT dengan selisih masing-masing satu jam. Secara geografis Indonesia berada di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik, sehingga dilalui angin muson yang menyebabkan musim hujan dan kemarau. Wilayah Indonesia barat berada di Paparan Sunda, wilayah timur di Paparan Sahul, dan di antaranya terdapat wilayah peralihan (Wallacea). Peta membantu kita memahami ruang, dengan skala sebagai perbandingan jarak di peta dan jarak sebenarnya.",
+      "poin": [
+        "Letak astronomis: 6° LU – 11° LS dan 95° BT – 141° BT → iklim tropis.",
+        "Letak geografis: antara Benua Asia–Australia dan Samudra Hindia–Pasifik → angin muson.",
+        "Zona waktu: WIB, WITA (WIB + 1 jam), WIT (WIB + 2 jam).",
+        "Paparan Sunda: Sumatra, Jawa, Kalimantan; Paparan Sahul: Papua dan Kepulauan Aru."
+      ],
+      "contoh": "Skala 1 : 250.000 berarti 1 cm di peta = 250.000 cm = 2,5 km di lapangan."
+    },
+    {
+      "judul": "Interaksi Sosial",
+      "semester": 1,
+      "ringkasan": "Interaksi sosial adalah hubungan timbal balik antara individu dengan individu, individu dengan kelompok, atau kelompok dengan kelompok. Interaksi sosial terjadi jika memenuhi dua syarat, yaitu kontak sosial dan komunikasi. Bentuk interaksi asosiatif mendorong persatuan, misalnya kerja sama, akomodasi, asimilasi, dan akulturasi. Bentuk disosiatif cenderung memisahkan, misalnya persaingan, kontravensi, dan pertentangan. Akomodasi adalah usaha meredakan pertentangan, antara lain melalui mediasi, arbitrase, kompromi, dan toleransi. Interaksi berlangsung di dalam lembaga sosial seperti keluarga, sekolah, dan lembaga agama yang mengatur perilaku melalui nilai dan norma.",
+      "poin": [
+        "Syarat interaksi sosial: kontak sosial dan komunikasi.",
+        "Asosiatif: kerja sama, akomodasi, asimilasi, akulturasi.",
+        "Disosiatif: persaingan, kontravensi, pertentangan (konflik).",
+        "Mediasi: pihak ketiga hanya penasihat; arbitrase: pihak ketiga memberi keputusan yang mengikat."
+      ]
+    },
+    {
+      "judul": "Kehidupan Masa Praaksara",
+      "semester": 2,
+      "ringkasan": "Masa praaksara adalah masa ketika manusia belum mengenal tulisan. Berdasarkan alat yang digunakan, masa ini dibagi menjadi zaman batu (Paleolitikum, Mesolitikum, Neolitikum, Megalitikum) dan zaman logam. Di Indonesia ditemukan fosil manusia purba seperti Meganthropus paleojavanicus di Sangiran dan Pithecanthropus erectus di Trinil yang ditemukan Eugene Dubois. Pada masa Mesolitikum muncul kjokkenmoddinger, yaitu timbunan sampah kulit kerang. Masa Neolitikum disebut revolusi kebudayaan karena manusia mulai bercocok tanam dan hidup menetap. Masa Megalitikum menghasilkan bangunan batu besar seperti menhir dan dolmen, sedangkan zaman perunggu menghasilkan nekara dan moko.",
+      "poin": [
+        "Pithecanthropus erectus ditemukan Eugene Dubois di Trinil, Ngawi (1891).",
+        "Mesolitikum: kjokkenmoddinger (sampah dapur) dan abris sous roche (gua tempat tinggal).",
+        "Neolitikum: bercocok tanam, menetap, kapak persegi dan kapak lonjong.",
+        "Megalitikum: menhir (tugu batu), dolmen (meja batu), sarkofagus (peti mati batu), punden berundak."
+      ]
+    },
+    {
+      "judul": "Kegiatan Ekonomi",
+      "semester": 2,
+      "ringkasan": "Kegiatan ekonomi muncul karena kebutuhan manusia tidak terbatas, sedangkan alat pemuas kebutuhan terbatas. Keadaan ini disebut kelangkaan. Berdasarkan intensitasnya, kebutuhan dibedakan menjadi primer (pangan, sandang, papan), sekunder, dan tersier. Kegiatan ekonomi pokok terdiri atas produksi, distribusi, dan konsumsi. Produksi membutuhkan faktor produksi berupa sumber daya alam, tenaga kerja, modal, dan kewirausahaan. Dalam bertindak, manusia sebaiknya berpegang pada prinsip ekonomi, yaitu dengan pengorbanan tertentu memperoleh hasil maksimal atau dengan pengorbanan minimal memperoleh hasil tertentu.",
+      "poin": [
+        "Kelangkaan: kebutuhan tidak terbatas, alat pemuas terbatas.",
+        "Kebutuhan primer: pangan, sandang, papan.",
+        "Kegiatan ekonomi: produksi, distribusi, konsumsi.",
+        "Faktor produksi: alam, tenaga kerja, modal, kewirausahaan."
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Kondisi Geografis Indonesia",
+      "q": "Letak astronomis Indonesia adalah …",
+      "options": ["6° LU – 11° LS dan 95° BT – 141° BT", "6° LS – 11° LU dan 95° BT – 141° BT", "11° LU – 6° LS dan 95° BB – 141° BB", "6° LU – 11° LS dan 141° BT – 195° BT"],
+      "answer": 0,
+      "pembahasan": "Indonesia membentang dari 6° LU sampai 11° LS dan dari 95° BT sampai 141° BT."
+    },
+    {
+      "bab": "Kondisi Geografis Indonesia",
+      "q": "Karena berada di sekitar garis khatulistiwa, Indonesia memiliki …",
+      "options": ["empat musim dalam setahun", "iklim subtropis", "iklim tropis", "iklim kutub"],
+      "answer": 2,
+      "pembahasan": "Letak astronomis Indonesia di antara 6° LU – 11° LS (dekat khatulistiwa) membuat Indonesia beriklim tropis dengan penyinaran matahari sepanjang tahun."
+    },
+    {
+      "bab": "Kondisi Geografis Indonesia",
+      "q": "Pada peta berskala 1 : 500.000, jarak dua kota adalah 4 cm. Jarak sebenarnya kedua kota tersebut adalah …",
+      "options": ["2 km", "20 km", "200 km", "5 km"],
+      "answer": 1,
+      "pembahasan": "Jarak sebenarnya = 4 × 500.000 cm = 2.000.000 cm. Karena 1 km = 100.000 cm, maka 2.000.000 cm = 20 km."
+    },
+    {
+      "bab": "Kondisi Geografis Indonesia",
+      "q": "Rapat daring dimulai pukul 08.00 WIB di Jakarta. Peserta di Jayapura mengikuti rapat itu pada pukul … WIT.",
+      "options": ["06.00", "07.00", "09.00", "10.00"],
+      "answer": 3,
+      "pembahasan": "Jayapura berada di zona WIT yang lebih cepat 2 jam dari WIB. Jadi 08.00 WIB = 10.00 WIT."
+    },
+    {
+      "bab": "Kondisi Geografis Indonesia",
+      "q": "Pulau di Indonesia yang termasuk wilayah Paparan Sahul adalah …",
+      "options": ["Sumatra", "Kalimantan", "Papua", "Sulawesi"],
+      "answer": 2,
+      "pembahasan": "Paparan Sahul meliputi Papua dan Kepulauan Aru. Sumatra dan Kalimantan termasuk Paparan Sunda, sedangkan Sulawesi termasuk wilayah peralihan."
+    },
+    {
+      "bab": "Interaksi Sosial",
+      "q": "Dua syarat terjadinya interaksi sosial adalah …",
+      "options": ["kerja sama dan persaingan", "kontak sosial dan komunikasi", "nilai dan norma", "imitasi dan sugesti"],
+      "answer": 1,
+      "pembahasan": "Interaksi sosial terjadi jika ada kontak sosial dan komunikasi. Imitasi dan sugesti adalah faktor pendorong, bukan syarat."
+    },
+    {
+      "bab": "Interaksi Sosial",
+      "q": "Masjid Menara Kudus memiliki menara yang bentuknya mirip candi Hindu-Jawa tanpa menghilangkan fungsinya sebagai masjid. Hal ini merupakan contoh …",
+      "options": ["akulturasi", "asimilasi", "kontravensi", "persaingan"],
+      "answer": 0,
+      "pembahasan": "Akulturasi adalah percampuran dua budaya tanpa menghilangkan ciri budaya asli. Unsur Islam dan Hindu-Jawa sama-sama terlihat. Jawaban: akulturasi."
+    },
+    {
+      "bab": "Interaksi Sosial",
+      "q": "Para siswa berlomba belajar dengan giat agar meraih peringkat pertama di kelas. Bentuk interaksi tersebut adalah …",
+      "options": ["kerja sama", "akomodasi", "pertentangan", "persaingan"],
+      "answer": 3,
+      "pembahasan": "Persaingan adalah usaha individu atau kelompok untuk meraih keunggulan tanpa ancaman atau kekerasan. Jawaban: persaingan."
+    },
+    {
+      "bab": "Interaksi Sosial",
+      "q": "Dua desa berselisih soal batas wilayah. Camat sebagai pihak ketiga kemudian memberi keputusan yang wajib dipatuhi kedua desa. Bentuk akomodasi ini disebut …",
+      "options": ["mediasi", "arbitrase", "kompromi", "toleransi"],
+      "answer": 1,
+      "pembahasan": "Pada arbitrase, pihak ketiga memberikan keputusan yang mengikat. Pada mediasi, pihak ketiga hanya menjadi penasihat. Jawaban: arbitrase."
+    },
+    {
+      "bab": "Interaksi Sosial",
+      "q": "Lembaga sosial yang pertama kali mengenalkan nilai dan norma kepada seorang anak adalah …",
+      "options": ["sekolah", "keluarga", "lembaga ekonomi", "lembaga politik"],
+      "answer": 1,
+      "pembahasan": "Keluarga adalah lingkungan pertama tempat anak belajar nilai dan norma (sosialisasi primer). Jawaban: keluarga."
+    },
+    {
+      "bab": "Kehidupan Masa Praaksara",
+      "q": "Fosil Pithecanthropus erectus ditemukan di Trinil oleh …",
+      "options": ["von Koenigswald", "Eugene Dubois", "van Stein Callenfels", "Weidenreich"],
+      "answer": 1,
+      "pembahasan": "Eugene Dubois menemukan fosil Pithecanthropus erectus di Trinil, Ngawi, Jawa Timur pada 1891."
+    },
+    {
+      "bab": "Kehidupan Masa Praaksara",
+      "q": "Bangunan megalitikum berupa meja batu yang digunakan sebagai tempat meletakkan sesaji disebut …",
+      "options": ["menhir", "sarkofagus", "dolmen", "punden berundak"],
+      "answer": 2,
+      "pembahasan": "Dolmen adalah meja batu untuk sesaji. Menhir adalah tugu batu, sarkofagus peti mati batu, dan punden berundak bangunan bertingkat untuk pemujaan."
+    },
+    {
+      "bab": "Kehidupan Masa Praaksara",
+      "q": "Masa ketika manusia praaksara mulai bercocok tanam dan hidup menetap adalah …",
+      "options": ["Paleolitikum", "Mesolitikum", "Megalitikum", "Neolitikum"],
+      "answer": 3,
+      "pembahasan": "Masa Neolitikum disebut revolusi kebudayaan karena manusia beralih dari mengumpulkan makanan (food gathering) ke menghasilkan makanan (food producing) dan hidup menetap."
+    },
+    {
+      "bab": "Kehidupan Masa Praaksara",
+      "q": "Benda perunggu berbentuk seperti dandang terbalik yang digunakan dalam upacara, misalnya untuk memanggil hujan, disebut …",
+      "options": ["nekara", "kapak corong", "candrasa", "kapak lonjong"],
+      "answer": 0,
+      "pembahasan": "Nekara adalah genderang perunggu berbentuk dandang terbalik yang dipakai dalam upacara. Kapak lonjong terbuat dari batu (Neolitikum). Jawaban: nekara."
+    },
+    {
+      "bab": "Kehidupan Masa Praaksara",
+      "q": "Di pantai timur Sumatra ditemukan timbunan kulit kerang dan siput setinggi beberapa meter. Temuan ini menunjukkan bahwa manusia pada masa itu …",
+      "options": ["sudah mengenal tulisan dan kerajaan", "sudah menetap di kota dan berdagang dengan India", "sudah tinggal agak menetap di tepi pantai dan memakan kerang", "hidup sepenuhnya berpindah tanpa pernah kembali ke tempat yang sama"],
+      "answer": 2,
+      "pembahasan": "Timbunan itu disebut kjokkenmoddinger (Mesolitikum). Sampah kerang yang menumpuk tinggi menunjukkan manusia tinggal cukup lama (semi-menetap) di tepi pantai dan memakan kerang."
+    },
+    {
+      "bab": "Kegiatan Ekonomi",
+      "q": "Kelompok kebutuhan berikut yang termasuk kebutuhan primer adalah …",
+      "options": ["makanan, pakaian, rumah", "televisi, sepeda, ponsel", "mobil mewah, perhiasan, kapal pesiar", "kulkas, kipas angin, rak buku"],
+      "answer": 0,
+      "pembahasan": "Kebutuhan primer adalah kebutuhan pokok untuk bertahan hidup: pangan (makanan), sandang (pakaian), dan papan (rumah)."
+    },
+    {
+      "bab": "Kegiatan Ekonomi",
+      "q": "Pak Darto membeli sayur dari petani lalu mengantarkannya ke pasar-pasar di kota. Kegiatan Pak Darto termasuk kegiatan …",
+      "options": ["produksi", "konsumsi", "distribusi", "investasi"],
+      "answer": 2,
+      "pembahasan": "Distribusi adalah kegiatan menyalurkan barang dari produsen kepada konsumen. Jawaban: distribusi."
+    },
+    {
+      "bab": "Kegiatan Ekonomi",
+      "q": "Masalah kelangkaan terjadi karena …",
+      "options": ["kebutuhan manusia terbatas, alat pemuas tidak terbatas", "kebutuhan manusia tidak terbatas, alat pemuas terbatas", "jumlah uang yang beredar terlalu banyak", "semua barang dijual dengan harga mahal"],
+      "answer": 1,
+      "pembahasan": "Kelangkaan muncul karena kebutuhan manusia terus bertambah dan tidak terbatas, sedangkan sumber daya untuk memenuhinya terbatas."
+    },
+    {
+      "bab": "Kegiatan Ekonomi",
+      "q": "Dalam usaha konfeksi, mesin jahit termasuk faktor produksi …",
+      "options": ["sumber daya alam", "tenaga kerja", "kewirausahaan", "modal"],
+      "answer": 3,
+      "pembahasan": "Mesin dan peralatan yang digunakan untuk menghasilkan barang termasuk modal (barang modal). Jawaban: modal."
+    },
+    {
+      "bab": "Kegiatan Ekonomi",
+      "q": "Rina memiliki uang Rp50.000. Ia membandingkan harga di beberapa toko agar bisa mendapatkan buku tulis sebanyak-banyaknya dengan kualitas yang sama. Tindakan Rina sesuai dengan …",
+      "options": ["motif sosial", "prinsip ekonomi", "kebutuhan tersier", "kegiatan distribusi"],
+      "answer": 1,
+      "pembahasan": "Prinsip ekonomi berarti dengan pengorbanan tertentu (Rp50.000) memperoleh hasil semaksimal mungkin (buku sebanyak-banyaknya). Jawaban: prinsip ekonomi."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Materi IPS kelas 7 semester 1 apa saja yang sering keluar di ujian?",
+      "a": "Di semester 1 biasanya keluar materi letak astronomis dan geografis Indonesia, perhitungan skala peta, zona waktu, serta interaksi sosial. Soal hitungan skala dan selisih waktu WIB, WITA, WIT hampir selalu muncul, jadi latih langkahnya sampai lancar. Untuk interaksi sosial, pahami perbedaan bentuk asosiatif dan disosiatif lewat contoh kejadian sehari-hari."
+    },
+    {
+      "q": "Bagaimana cara mudah menghitung jarak sebenarnya dari skala peta?",
+      "a": "Kalikan jarak di peta dengan angka penyebut skala, lalu ubah satuannya. Ingat bahwa 1 km sama dengan 100.000 cm, jadi hasil dalam sentimeter cukup dibagi 100.000 untuk mendapatkan kilometer. Contohnya 3 cm pada skala 1 : 200.000 sama dengan 600.000 cm atau 6 km. Biasakan menulis satuan di setiap langkah agar tidak keliru."
+    },
+    {
+      "q": "Bagaimana membedakan menhir, dolmen, dan sarkofagus?",
+      "a": "Lihat bentuk dan fungsinya. Menhir berupa tugu batu tegak untuk pemujaan arwah leluhur. Dolmen berupa meja batu untuk meletakkan sesaji. Sarkofagus berbentuk seperti lesung dengan tutup dan berfungsi sebagai peti mati batu. Membuat tabel kecil berisi nama, bentuk, dan fungsi akan membantumu mengingat semua peninggalan megalitikum dengan cepat."
+    }
+  ]
+}

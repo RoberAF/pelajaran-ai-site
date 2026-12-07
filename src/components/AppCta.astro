@@ -1,0 +1,28 @@
+---
+import { APP_STORE_URL } from '../site';
+
+interface Props {
+  heading?: string;
+  text?: string;
+}
+
+const {
+  heading = 'Punya catatan atau buku sendiri?',
+  text = 'Foto halamannya dengan Pelajaran AI dan dapatkan ringkasan, kuis pilihan ganda, dan flashcard dalam hitungan detik.',
+} = Astro.props;
+---
+<aside class="cta card">
+  <img src="/icon.png" alt="" width="56" height="56" loading="lazy" />
+  <div>
+    <p class="cta-h">{heading}</p>
+    <p class="soft">{text}</p>
+    <a class="btn" href={APP_STORE_URL} rel="noopener">Unduh gratis di App Store</a>
+  </div>
+</aside>
+
+<style>
+  .cta { display: flex; gap: 14px; align-items: flex-start; margin: 32px 0; }
+  .cta img { border-radius: 13px; flex: none; }
+  .cta-h { font-weight: 700; margin-bottom: 4px; }
+  .cta .btn { margin-top: 4px; }
+</style>

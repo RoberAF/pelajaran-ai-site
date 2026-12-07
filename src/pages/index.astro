@@ -1,0 +1,102 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { APP_STORE_URL } from '../site';
+
+const pages = (await getCollection('halaman')).map((p) => p.data);
+const popular = [
+  'soal-matematika-kelas-7', 'soal-matematika-kelas-8', 'soal-matematika-kelas-9', 'soal-fisika-kelas-10',
+  'soal-ipa-kelas-7', 'soal-bahasa-inggris-kelas-7', 'soal-matematika-kelas-10', 'soal-kimia-kelas-10',
+].map((slug) => pages.find((p) => p.slug === slug)).filter((p) => p !== undefined);
+
+const title = 'Pelajaran AI: Ringkasan & Kuis Otomatis dari Foto Catatan';
+const description = 'Foto catatan, buku paket, atau PDF, lalu dapatkan ringkasan, kuis pilihan ganda, dan flashcard dalam bahasa Indonesia. Aplikasi belajar untuk siswa SMP & SMA.';
+
+const faq = [
+  { q: 'Apa itu Pelajaran AI?', a: 'Pelajaran AI adalah aplikasi iPhone dan iPad untuk belajar. Kamu memotret catatan, halaman buku paket, atau membuka PDF, lalu aplikasi membuatkan ringkasan, kuis pilihan ganda dengan pembahasan, dan flashcard dalam bahasa Indonesia.' },
+  { q: 'Apakah Pelajaran AI gratis?', a: 'Aplikasinya gratis diunduh dan kamu bisa langsung membuat materi pertamamu. Fitur tambahan seperti membuat kuis baru, menyalin, membagikan, dan mengekspor ke PDF tersedia di Pelajaran AI Pro, dengan uji coba gratis 3 hari untuk paket tahunan.' },
+  { q: 'Mapel apa saja yang bisa dipakai?', a: 'Semua mapel yang berupa teks: Matematika, IPA, IPS, Fisika, Kimia, Biologi, Sejarah, Ekonomi, Sosiologi, Geografi, Bahasa Indonesia, Bahasa Inggris, PPKn, dan lainnya. Cocok untuk SMP, SMA, dan juga persiapan ujian seperti PTS, PAS, dan TKA.' },
+  { q: 'Apakah foto saya dikirim ke server?', a: 'Tidak. Teks dibaca langsung di iPhone kamu. Hanya teks yang terbaca yang dikirim untuk dibuatkan ringkasan dan kuis, dan tidak disimpan di server kami. Materi tersimpan di perangkatmu. Baca selengkapnya di Kebijakan Privasi.' },
+  { q: 'Apakah tersedia untuk Android?', a: 'Saat ini Pelajaran AI hanya tersedia di App Store untuk iPhone dan iPad.' },
+];
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'MobileApplication',
+    name: 'Pelajaran AI: Ringkas & Kuis',
+    operatingSystem: 'iOS',
+    applicationCategory: 'EducationalApplication',
+    inLanguage: 'id',
+    description,
+    url: new URL('/', Astro.site).href,
+    downloadUrl: APP_STORE_URL,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'IDR' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<Base title={title} description={description} schema={schema}>
+  <section class="hero">
+    <img src="/icon.png" alt="Ikon Pelajaran AI" width="88" height="88" />
+    <h1>Foto catatanmu, langsung jadi ringkasan &amp; kuis</h1>
+    <p class="lead">Pelajaran AI mengubah catatan, buku paket, dan PDF menjadi ringkasan, soal latihan pilihan ganda, dan flashcard dalam bahasa Indonesia. Untuk siswa SMP dan SMA.</p>
+    <a class="btn big" href={APP_STORE_URL} rel="noopener">Unduh gratis di App Store</a>
+    <p class="soft small">Untuk iPhone dan iPad</p>
+  </section>
+
+  <h2>Satu foto, tiga cara belajar</h2>
+  <div class="features">
+    <div class="card"><h3>Ringkasan</h3><p>Poin penting, istilah kunci, dan penjelasan singkat dari materi yang kamu foto. Cocok untuk mengulang sebelum ujian.</p></div>
+    <div class="card"><h3>Kuis pilihan ganda</h3><p>Soal latihan dari materimu sendiri, lengkap dengan kunci jawaban dan pembahasan untuk setiap soal.</p></div>
+    <div class="card"><h3>Flashcard</h3><p>Kartu hafalan istilah dan konsep penting supaya materi lebih cepat diingat.</p></div>
+  </div>
+
+  <h2>Cara kerjanya</h2>
+  <ol class="steps">
+    <li><strong>Foto atau pilih PDF.</strong> Catatan tulisan tangan, halaman buku paket, LKS, atau file PDF dari guru.</li>
+    <li><strong>Periksa teksnya.</strong> Teks dibaca langsung di iPhone, dan kamu bisa memperbaikinya kalau perlu.</li>
+    <li><strong>Belajar.</strong> Dalam beberapa detik ringkasan siap, disusul kuis dan flashcard.</li>
+  </ol>
+
+  <h2>Latihan soal gratis</h2>
+  <p>Belum punya materi? Coba latihan soal Kurikulum Merdeka dengan kunci jawaban dan rangkuman per bab.</p>
+  <ul class="popular">
+    {popular.map((p) => <li><a href={`/${p.slug}/`}>Soal {p.mapel} Kelas {p.kelas}</a></li>)}
+  </ul>
+  <p><a href="/latihan-soal/">Lihat semua latihan soal →</a></p>
+
+  <h2>Pertanyaan umum</h2>
+  {faq.map((f) => (
+    <section>
+      <h3>{f.q}</h3>
+      <p>{f.a}</p>
+    </section>
+  ))}
+
+  <section class="final card">
+    <p><strong>Belajar lebih cepat mulai hari ini.</strong></p>
+    <a class="btn" href={APP_STORE_URL} rel="noopener">Unduh Pelajaran AI</a>
+  </section>
+</Base>
+
+<style>
+  .hero { text-align: center; padding: 24px 0 8px; }
+  .hero img { border-radius: 20px; margin-top: 24px; box-shadow: 0 6px 24px rgba(27, 35, 64, 0.15); }
+  .hero h1 { margin-top: 20px; }
+  .lead { font-size: 19px; max-width: 580px; margin: 0 auto 20px; }
+  .btn.big { font-size: 18px; padding: 14px 22px; }
+  .small { font-size: 14px; margin-top: 8px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .features h3 { margin-top: 0; }
+  .features p { margin: 0; font-size: 16px; }
+  .steps { padding-left: 22px; }
+  .steps li { margin-bottom: 8px; }
+  .popular { columns: 2; padding-left: 20px; }
+  .final { text-align: center; margin-top: 40px; }
+  @media (max-width: 480px) { .popular { columns: 1; } }
+</style>

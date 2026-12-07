@@ -1,0 +1,51 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import AppCta from '../components/AppCta.astro';
+
+const pages = (await getCollection('halaman')).map((p) => p.data);
+const kelasList = [...new Set(pages.map((p) => p.kelas))].sort((a, b) => a - b);
+const byKelas = kelasList.map((kelas) => ({
+  kelas,
+  jenjang: kelas <= 9 ? 'SMP' : 'SMA',
+  items: pages.filter((p) => p.kelas === kelas).sort((a, b) => a.mapel.localeCompare(b.mapel, 'id')),
+}));
+
+const title = 'Latihan Soal SMP & SMA + Kunci Jawaban dan Rangkuman';
+const description = `Kumpulan ${pages.length} halaman latihan soal SMP dan SMA Kurikulum Merdeka: soal pilihan ganda dengan kunci jawaban, pembahasan, dan rangkuman materi per bab.`;
+
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: title,
+  description,
+  inLanguage: 'id',
+  hasPart: pages.map((p) => ({ '@type': 'WebPage', name: p.title, url: new URL(`/${p.slug}/`, Astro.site).href })),
+}];
+---
+<Base title={title} description={description} schema={schema}>
+  <h1>Latihan Soal SMP &amp; SMA</h1>
+  <p class="lead">Soal pilihan ganda Kurikulum Merdeka per mapel dan kelas, lengkap dengan kunci jawaban, pembahasan, dan rangkuman materi setiap bab. Jawab langsung di halaman dan lihat hasilnya.</p>
+
+  {byKelas.map((g) => (
+    <section>
+      <h2>Kelas {g.kelas} <span class="soft">{g.jenjang}</span></h2>
+      <ul class="grid">
+        {g.items.map((p) => (
+          <li><a class="card tile" href={`/${p.slug}/`}><strong>{p.mapel}</strong><span class="soft">{p.soal.length} soal · {p.bab.length} bab</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <AppCta />
+</Base>
+
+<style>
+  .lead { font-size: 18px; }
+  h2 span { font-size: 15px; font-weight: 500; margin-left: 6px; }
+  .grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .tile { display: flex; flex-direction: column; gap: 2px; text-decoration: none; color: var(--ink); transition: border-color 0.15s; }
+  .tile:hover { border-color: var(--accent); }
+  .tile span { font-size: 14px; }
+</style>

@@ -1,0 +1,183 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import AppCta from '../components/AppCta.astro';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('halaman');
+  return pages.map((page) => ({ params: { slug: page.data.slug }, props: { page: page.data, all: pages.map((p) => p.data) } }));
+}
+
+const { page, all } = Astro.props;
+const letters = ['A', 'B', 'C', 'D'];
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const babIds = new Map(page.bab.map((b, i) => [b.judul, `bab-${i + 1}`]));
+
+const related = all
+  .filter((p) => p.slug !== page.slug && (p.mapel === page.mapel || (p.kelas === page.kelas)))
+  .sort((a, b) => (a.mapel === page.mapel ? 0 : 1) - (b.mapel === page.mapel ? 0 : 1) || a.kelas - b.kelas)
+  .slice(0, 8);
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Pelajaran AI', item: new URL('/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'Latihan Soal', item: new URL('/latihan-soal/', Astro.site).href },
+      { '@type': 'ListItem', position: 3, name: `${page.mapel} Kelas ${page.kelas}`, item: url },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Quiz',
+    name: `Soal ${page.mapel} Kelas ${page.kelas}`,
+    about: { '@type': 'Thing', name: page.mapel },
+    educationalLevel: `${page.jenjang} Kelas ${page.kelas}`,
+    inLanguage: 'id',
+    hasPart: page.soal.map((s) => ({
+      '@type': 'Question',
+      eduQuestionType: 'Multiple choice',
+      text: s.q,
+      learningResourceType: 'Practice problem',
+      suggestedAnswer: s.options.filter((_, i) => i !== s.answer).map((o) => ({ '@type': 'Answer', text: o })),
+      acceptedAnswer: { '@type': 'Answer', text: s.options[s.answer], answerExplanation: { '@type': 'Comment', text: s.pembahasan } },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: page.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<Base title={page.title} description={page.description} schema={schema}>
+  <nav class="crumbs soft"><a href="/latihan-soal/">Latihan Soal</a> › {page.jenjang} › Kelas {page.kelas}</nav>
+  <h1>Soal {page.mapel} Kelas {page.kelas} + Kunci Jawaban &amp; Rangkuman</h1>
+  <p class="lead">{page.intro}</p>
+  <p class="soft meta">{page.soal.length} soal pilihan ganda · {page.bab.length} bab · Kurikulum Merdeka</p>
+
+  <nav class="toc card" aria-label="Daftar isi">
+    <p class="toc-h">Daftar isi</p>
+    <ol>
+      <li><a href="#rangkuman">Rangkuman materi</a>
+        <ol>{page.bab.map((b, i) => <li><a href={`#bab-${i + 1}`}>{b.judul}</a></li>)}</ol>
+      </li>
+      <li><a href="#soal">{page.soal.length} latihan soal + pembahasan</a></li>
+      <li><a href="#faq">Pertanyaan umum</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="rangkuman">Rangkuman Materi {page.mapel} Kelas {page.kelas}</h2>
+  {page.bab.map((b, i) => (
+    <section class="bab" id={`bab-${i + 1}`}>
+      <h3>{i + 1}. {b.judul} <span class="sem soft">Semester {b.semester}</span></h3>
+      <p>{b.ringkasan}</p>
+      <ul>{b.poin.map((p) => <li>{p}</li>)}</ul>
+      {b.contoh && <p class="contoh card"><strong>Contoh:</strong> {b.contoh}</p>}
+    </section>
+  ))}
+
+  <AppCta />
+
+  <h2 id="soal">Latihan Soal {page.mapel} Kelas {page.kelas} dan Pembahasan</h2>
+  <p class="soft">Pilih jawabanmu untuk langsung melihat benar atau salah, lalu baca pembahasannya.</p>
+  <ol class="soal">
+    {page.soal.map((s, i) => (
+      <li class="item card" data-answer={s.answer}>
+        <p class="q"><span class="no">{i + 1}.</span> <span class="qt">{s.q}</span></p>
+        <div class="opts">
+          {s.options.map((o, j) => (
+            <button type="button" class="opt" data-i={j}><span class="l">{letters[j]}</span><span>{o}</span></button>
+          ))}
+        </div>
+        <details>
+          <summary>Kunci jawaban &amp; pembahasan</summary>
+          <p><strong>Jawaban: {letters[s.answer]}. {s.options[s.answer]}</strong></p>
+          <p>{s.pembahasan}</p>
+          <p class="soft small">Materi: <a href={`#${babIds.get(s.bab) ?? 'rangkuman'}`}>{s.bab}</a></p>
+        </details>
+      </li>
+    ))}
+  </ol>
+
+  <AppCta
+    heading="Mau soal latihan dari materimu sendiri?"
+    text="Foto catatan atau buku paket, dan Pelajaran AI langsung membuatkan kuis pilihan ganda lengkap dengan pembahasan."
+  />
+
+  <h2 id="faq">Pertanyaan Umum</h2>
+  {page.faq.map((f) => (
+    <section class="faq">
+      <h3>{f.q}</h3>
+      <p>{f.a}</p>
+    </section>
+  ))}
+
+  {related.length > 0 && (
+    <>
+      <h2>Latihan Soal Lainnya</h2>
+      <ul class="related">
+        {related.map((r) => <li><a href={`/${r.slug}/`}>Soal {r.mapel} Kelas {r.kelas}</a></li>)}
+      </ul>
+    </>
+  )}
+</Base>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.soal .item').forEach((item) => {
+    const answer = Number(item.dataset.answer);
+    item.querySelectorAll<HTMLButtonElement>('.opt').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (item.classList.contains('done')) return;
+        item.classList.add('done');
+        const picked = Number(btn.dataset.i);
+        item.querySelectorAll<HTMLButtonElement>('.opt').forEach((b) => {
+          const i = Number(b.dataset.i);
+          if (i === answer) b.classList.add('right');
+          else if (i === picked) b.classList.add('wrong');
+          b.disabled = true;
+        });
+        const details = item.querySelector('details');
+        if (details) details.open = true;
+      });
+    });
+  });
+</script>
+
+<style>
+  .crumbs { font-size: 14px; margin-top: 20px; }
+  .crumbs a { color: var(--soft); }
+  .crumbs + h1 { margin-top: 8px; }
+  .lead { font-size: 18px; }
+  .meta { font-size: 14px; }
+  .toc { margin: 20px 0 8px; }
+  .toc-h { font-weight: 700; margin-bottom: 4px; }
+  .toc ol { margin: 0; padding-left: 20px; }
+  .toc ol ol { list-style: lower-alpha; }
+  .bab ul { padding-left: 20px; margin: 0 0 12px; }
+  .sem { font-size: 13px; font-weight: 500; margin-left: 6px; }
+  .contoh { font-size: 16px; }
+  .soal { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .q { font-weight: 600; }
+  .qt { white-space: pre-line; }
+  .no { color: var(--soft); font-variant-numeric: tabular-nums; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; }
+  .opt {
+    display: flex; gap: 10px; align-items: flex-start; text-align: left; width: 100%;
+    font: inherit; color: var(--ink); background: transparent; border: 1px solid var(--hairline);
+    border-radius: 10px; padding: 10px 12px; cursor: pointer; transition: border-color 0.15s, background-color 0.15s;
+  }
+  .opt:hover:not(:disabled) { border-color: var(--accent); }
+  .opt:disabled { cursor: default; }
+  .opt .l { font-weight: 700; color: var(--soft); flex: none; width: 1.2em; }
+  .opt.right { border-color: var(--good); background: var(--good-bg); }
+  .opt.right .l { color: var(--good); }
+  .opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
+  .opt.wrong .l { color: var(--bad); }
+  details summary { cursor: pointer; color: var(--accent); font-size: 15px; }
+  details[open] summary { margin-bottom: 8px; }
+  .small { font-size: 14px; }
+  .related { columns: 2; padding-left: 20px; }
+  @media (max-width: 480px) { .related { columns: 1; } h1 { font-size: 26px; } }
+</style>

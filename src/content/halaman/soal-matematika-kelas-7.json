@@ -1,0 +1,344 @@
+{
+  "slug": "soal-matematika-kelas-7",
+  "mapel": "Matematika",
+  "kelas": 7,
+  "jenjang": "SMP",
+  "title": "Soal Matematika Kelas 7 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Matematika kelas 7 Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum materi Matematika kelas 7 SMP Kurikulum Merdeka untuk semester 1 dan 2, mulai dari bilangan bulat, bilangan rasional, rasio, persamaan linear, bangun datar, hingga data dan diagram. Setiap bab dilengkapi ringkasan, poin penting, dan contoh soal. Uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasannya.",
+  "bab": [
+    {
+      "judul": "Bilangan Bulat",
+      "semester": 1,
+      "ringkasan": "Bilangan bulat terdiri atas bilangan bulat negatif, nol, dan bilangan bulat positif. Pada garis bilangan, bilangan yang letaknya lebih ke kanan selalu lebih besar. Bab ini membahas cara membandingkan dan mengurutkan bilangan bulat serta operasi penjumlahan, pengurangan, perkalian, dan pembagian. Mengurangi suatu bilangan sama artinya dengan menjumlahkan lawannya. Hasil kali atau hasil bagi dua bilangan bertanda sama selalu positif, sedangkan dua bilangan berbeda tanda menghasilkan bilangan negatif. Bilangan bulat banyak dipakai dalam kehidupan sehari-hari, misalnya untuk suhu di bawah nol, ketinggian di bawah permukaan laut, atau sistem skor dalam lomba.",
+      "poin": [
+        "a - b = a + (-b), contoh 5 - (-3) = 5 + 3 = 8",
+        "Positif × positif = positif; negatif × negatif = positif",
+        "Positif × negatif = negatif (berlaku juga untuk pembagian)",
+        "Urutan operasi: kurung, lalu kali dan bagi dari kiri, lalu tambah dan kurang dari kiri"
+      ],
+      "contoh": "(-8) + 3 × (-2) = (-8) + (-6) = -14."
+    },
+    {
+      "judul": "Bilangan Rasional",
+      "semester": 1,
+      "ringkasan": "Bilangan rasional adalah bilangan yang dapat ditulis dalam bentuk a/b dengan a dan b bilangan bulat dan b tidak sama dengan nol. Pecahan biasa, pecahan campuran, desimal, dan persen termasuk bilangan rasional dan bisa saling diubah bentuknya. Untuk menjumlahkan atau mengurangkan pecahan, samakan dulu penyebutnya dengan KPK. Perkalian pecahan dilakukan dengan mengalikan pembilang dengan pembilang dan penyebut dengan penyebut, sedangkan pembagian dilakukan dengan mengalikan kebalikan pecahan pembagi. Pecahan campuran sebaiknya diubah menjadi pecahan biasa sebelum dikalikan atau dibagi agar perhitungan lebih mudah dan tidak keliru.",
+      "poin": [
+        "a/b + c/d = (ad + bc)/bd",
+        "a/b × c/d = ac/bd",
+        "a/b : c/d = a/b × d/c",
+        "Persen berarti per seratus: 35% = 35/100 = 0,35"
+      ],
+      "contoh": "1 1/4 + 2/3 = 5/4 + 2/3 = 15/12 + 8/12 = 23/12 = 1 11/12."
+    },
+    {
+      "judul": "Rasio dan Perbandingan",
+      "semester": 1,
+      "ringkasan": "Rasio adalah cara membandingkan dua besaran yang sejenis, ditulis a : b atau a/b. Rasio dapat disederhanakan dengan membagi kedua bilangan dengan FPB-nya. Bab ini juga membahas perbandingan senilai dan perbandingan berbalik nilai. Pada perbandingan senilai, jika satu besaran bertambah maka besaran lain ikut bertambah dengan faktor yang sama, misalnya banyak barang dan harga total. Pada perbandingan berbalik nilai, jika satu besaran bertambah maka besaran lain berkurang, misalnya banyak pekerja dan lama waktu pengerjaan. Rasio juga dipakai untuk skala peta, resep masakan, dan pembagian uang secara adil.",
+      "poin": [
+        "Senilai: a1/b1 = a2/b2",
+        "Berbalik nilai: a1 × b1 = a2 × b2",
+        "Bagian dari jumlah dengan rasio a : b adalah a/(a + b) × jumlah",
+        "Skala = jarak pada peta : jarak sebenarnya"
+      ],
+      "contoh": "Uang dibagi dengan rasio 2 : 3 dan jumlahnya Rp50.000, maka bagian pertama = 2/5 × 50.000 = Rp20.000."
+    },
+    {
+      "judul": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "semester": 2,
+      "ringkasan": "Persamaan linear satu variabel (PLSV) adalah kalimat terbuka dengan tanda sama dengan yang memuat satu variabel berpangkat satu, misalnya 2x + 5 = 13. Untuk menyelesaikannya, kedua ruas boleh ditambah, dikurangi, dikali, atau dibagi dengan bilangan yang sama sehingga variabel tersisa sendirian. Pertidaksamaan linear satu variabel (PtLSV) memakai tanda <, >, ≤, atau ≥. Cara menyelesaikannya hampir sama, tetapi jika kedua ruas dikali atau dibagi bilangan negatif, arah tanda pertidaksamaan harus dibalik. Materi ini sangat berguna untuk memodelkan soal cerita, misalnya mencari umur, harga barang, atau ukuran bangun.",
+      "poin": [
+        "Lakukan operasi yang sama pada kedua ruas",
+        "Kali atau bagi dengan bilangan negatif: tanda pertidaksamaan dibalik",
+        "Himpunan penyelesaian ditulis sesuai semesta (misalnya bilangan bulat)",
+        "Soal cerita: misalkan yang ditanya dengan variabel, lalu susun persamaannya"
+      ],
+      "contoh": "5x - 3 = 2x + 9 → 3x = 12 → x = 4."
+    },
+    {
+      "judul": "Bangun Datar",
+      "semester": 2,
+      "ringkasan": "Bangun datar adalah bangun dua dimensi yang memiliki panjang dan lebar, seperti persegi, persegi panjang, segitiga, jajargenjang, trapesium, belah ketupat, dan layang-layang. Bab ini membahas sifat-sifat setiap bangun serta cara menghitung keliling dan luasnya. Keliling adalah jumlah panjang semua sisi, sedangkan luas adalah besar daerah yang dibatasi sisi-sisinya dan dinyatakan dalam satuan persegi. Banyak soal kontekstual meminta luas gabungan atau luas daerah yang tersisa, misalnya taman yang di tengahnya ada kolam. Kuncinya adalah memecah bangun menjadi bagian yang rumusnya sudah diketahui, lalu menjumlahkan atau mengurangkan luasnya.",
+      "poin": [
+        "Persegi panjang: L = p × l, K = 2(p + l)",
+        "Segitiga: L = 1/2 × a × t",
+        "Trapesium: L = 1/2 × (a + b) × t",
+        "Belah ketupat dan layang-layang: L = 1/2 × d1 × d2",
+        "Jajargenjang: L = a × t"
+      ],
+      "contoh": "Layang-layang dengan diagonal 10 cm dan 18 cm memiliki luas 1/2 × 10 × 18 = 90 cm²."
+    },
+    {
+      "judul": "Data dan Diagram",
+      "semester": 2,
+      "ringkasan": "Data adalah kumpulan keterangan atau fakta yang diperoleh dari pengamatan. Data kualitatif berupa kategori, seperti warna favorit, sedangkan data kuantitatif berupa angka hasil membilang atau mengukur. Data kuantitatif dibagi menjadi data diskrit (hasil membilang) dan data kontinu (hasil mengukur). Data dapat disajikan dalam tabel, diagram batang, diagram garis, atau diagram lingkaran. Diagram garis cocok untuk data yang berubah dari waktu ke waktu, sedangkan diagram lingkaran cocok untuk menunjukkan bagian dari keseluruhan. Pada diagram lingkaran, besar sudut atau persentase setiap sektor sebanding dengan frekuensinya dibandingkan jumlah seluruh data.",
+      "poin": [
+        "Sudut sektor = (frekuensi / total) × 360°",
+        "Persentase sektor = (frekuensi / total) × 100%",
+        "Diskrit = hasil membilang; kontinu = hasil mengukur",
+        "Diagram garis untuk data berkala, diagram lingkaran untuk perbandingan bagian"
+      ],
+      "contoh": "Jika 15 dari 60 siswa memilih voli, sudut sektornya 15/60 × 360° = 90°."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Hasil dari -15 + 8 - (-4) adalah …",
+      "options": [
+        "-11",
+        "-3",
+        "3",
+        "-27"
+      ],
+      "answer": 1,
+      "pembahasan": "-15 + 8 = -7, lalu -7 - (-4) = -7 + 4 = -3."
+    },
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Suhu di puncak gunung pada pagi hari -4°C. Siang hari suhu naik 9°C, kemudian pada malam hari turun 7°C. Suhu pada malam hari adalah …",
+      "options": [
+        "2°C",
+        "-12°C",
+        "6°C",
+        "-2°C"
+      ],
+      "answer": 3,
+      "pembahasan": "-4 + 9 = 5°C saat siang, lalu 5 - 7 = -2°C saat malam."
+    },
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Hasil dari (-6) × 4 : (-3) + (-2) adalah …",
+      "options": [
+        "-10",
+        "10",
+        "-6",
+        "6"
+      ],
+      "answer": 3,
+      "pembahasan": "Kerjakan kali dan bagi dari kiri: (-6) × 4 = -24, lalu -24 : (-3) = 8. Kemudian 8 + (-2) = 6."
+    },
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Dalam lomba cerdas cermat, jawaban benar diberi skor 4, jawaban salah -2, dan soal tidak dijawab -1. Dari 30 soal, Rina menjawab 22 soal dengan benar dan 5 soal salah. Skor Rina adalah …",
+      "options": [
+        "78",
+        "85",
+        "75",
+        "72"
+      ],
+      "answer": 2,
+      "pembahasan": "Soal tidak dijawab = 30 - 22 - 5 = 3. Skor = 22 × 4 + 5 × (-2) + 3 × (-1) = 88 - 10 - 3 = 75."
+    },
+    {
+      "bab": "Bilangan Rasional",
+      "q": "Hasil dari 2/3 + 3/4 adalah …",
+      "options": [
+        "5/7",
+        "1 1/12",
+        "5/12",
+        "1 5/12"
+      ],
+      "answer": 3,
+      "pembahasan": "Samakan penyebut (KPK 12): 8/12 + 9/12 = 17/12 = 1 5/12."
+    },
+    {
+      "bab": "Bilangan Rasional",
+      "q": "Hasil dari 1 1/2 × 2 2/3 : 4/5 adalah …",
+      "options": [
+        "3 1/5",
+        "4",
+        "5",
+        "6 2/5"
+      ],
+      "answer": 2,
+      "pembahasan": "1 1/2 × 2 2/3 = 3/2 × 8/3 = 4. Lalu 4 : 4/5 = 4 × 5/4 = 5."
+    },
+    {
+      "bab": "Bilangan Rasional",
+      "q": "Ibu membeli 3 1/2 kg gula. Sebanyak 1 3/4 kg dipakai untuk membuat kue dan 2/3 kg untuk membuat minuman. Sisa gula ibu adalah …",
+      "options": [
+        "1 3/4 kg",
+        "1 1/3 kg",
+        "11/12 kg",
+        "1 1/12 kg"
+      ],
+      "answer": 3,
+      "pembahasan": "3 1/2 - 1 3/4 - 2/3 = 42/12 - 21/12 - 8/12 = 13/12 = 1 1/12 kg."
+    },
+    {
+      "bab": "Rasio dan Perbandingan",
+      "q": "Perbandingan uang Andi dan Budi adalah 3 : 5. Jika jumlah uang mereka Rp240.000, uang Budi adalah …",
+      "options": [
+        "Rp90.000",
+        "Rp144.000",
+        "Rp160.000",
+        "Rp150.000"
+      ],
+      "answer": 3,
+      "pembahasan": "Uang Budi = 5/(3 + 5) × Rp240.000 = 5/8 × Rp240.000 = Rp150.000."
+    },
+    {
+      "bab": "Rasio dan Perbandingan",
+      "q": "Harga 6 buku tulis Rp27.000. Harga 10 buku tulis yang sama adalah …",
+      "options": [
+        "Rp42.000",
+        "Rp48.000",
+        "Rp45.000",
+        "Rp54.000"
+      ],
+      "answer": 2,
+      "pembahasan": "Perbandingan senilai: harga 1 buku = 27.000 : 6 = Rp4.500, sehingga 10 buku = 10 × 4.500 = Rp45.000."
+    },
+    {
+      "bab": "Rasio dan Perbandingan",
+      "q": "Sebuah pekerjaan dapat diselesaikan oleh 12 pekerja dalam 15 hari. Agar pekerjaan selesai dalam 9 hari, banyak pekerja tambahan yang diperlukan adalah …",
+      "options": [
+        "8 orang",
+        "20 orang",
+        "6 orang",
+        "10 orang"
+      ],
+      "answer": 0,
+      "pembahasan": "Perbandingan berbalik nilai: 12 × 15 = n × 9, jadi n = 180 : 9 = 20 pekerja. Tambahan = 20 - 12 = 8 orang."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Nilai x yang memenuhi persamaan 3x - 7 = 11 adalah …",
+      "options": [
+        "4/3",
+        "6",
+        "18",
+        "-6"
+      ],
+      "answer": 1,
+      "pembahasan": "3x - 7 = 11 → 3x = 18 → x = 6."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Penyelesaian dari persamaan 2(x + 3) = 5x - 9 adalah …",
+      "options": [
+        "x = 1",
+        "x = 5",
+        "x = 3",
+        "x = -5"
+      ],
+      "answer": 1,
+      "pembahasan": "2x + 6 = 5x - 9 → 6 + 9 = 5x - 2x → 15 = 3x → x = 5."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Himpunan penyelesaian dari 4x - 5 > 2x + 7 untuk x bilangan bulat adalah …",
+      "options": [
+        "{7, 8, 9, …}",
+        "{6, 7, 8, …}",
+        "{…, 4, 5, 6}",
+        "{1, 2, 3, 4, 5, 6}"
+      ],
+      "answer": 0,
+      "pembahasan": "4x - 2x > 7 + 5 → 2x > 12 → x > 6. Bilangan bulat yang lebih dari 6 adalah 7, 8, 9, …"
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Keliling sebuah persegi panjang 46 cm. Panjangnya 5 cm lebih dari lebarnya. Luas persegi panjang tersebut adalah …",
+      "options": [
+        "126 cm²",
+        "117 cm²",
+        "140 cm²",
+        "104 cm²"
+      ],
+      "answer": 0,
+      "pembahasan": "Misal lebar = l, panjang = l + 5. 2(l + 5 + l) = 46 → 2l + 5 = 23 → l = 9 cm, panjang 14 cm. Luas = 14 × 9 = 126 cm²."
+    },
+    {
+      "bab": "Bangun Datar",
+      "q": "Luas trapesium dengan panjang sisi sejajar 8 cm dan 14 cm serta tinggi 6 cm adalah …",
+      "options": [
+        "84 cm²",
+        "66 cm²",
+        "132 cm²",
+        "48 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "L = 1/2 × (8 + 14) × 6 = 1/2 × 22 × 6 = 66 cm²."
+    },
+    {
+      "bab": "Bangun Datar",
+      "q": "Sebuah layang-layang memiliki luas 120 cm² dan salah satu diagonalnya 15 cm. Panjang diagonal yang lain adalah …",
+      "options": [
+        "8 cm",
+        "18 cm",
+        "16 cm",
+        "24 cm"
+      ],
+      "answer": 2,
+      "pembahasan": "L = 1/2 × d1 × d2 → 120 = 1/2 × 15 × d2 → d2 = 240 : 15 = 16 cm."
+    },
+    {
+      "bab": "Bangun Datar",
+      "q": "Sebuah taman berbentuk persegi panjang berukuran 20 m × 15 m. Di tengahnya dibuat kolam berbentuk persegi dengan sisi 6 m. Sisa taman ditanami rumput dengan biaya Rp25.000 per m². Biaya penanaman rumput seluruhnya adalah …",
+      "options": [
+        "Rp7.500.000",
+        "Rp6.600.000",
+        "Rp900.000",
+        "Rp6.900.000"
+      ],
+      "answer": 1,
+      "pembahasan": "Luas taman = 20 × 15 = 300 m², luas kolam = 6 × 6 = 36 m². Luas rumput = 300 - 36 = 264 m². Biaya = 264 × Rp25.000 = Rp6.600.000."
+    },
+    {
+      "bab": "Data dan Diagram",
+      "q": "Data banyak saudara kandung setiap siswa di suatu kelas termasuk jenis data …",
+      "options": [
+        "kuantitatif diskrit",
+        "kualitatif nominal",
+        "kuantitatif kontinu",
+        "kualitatif ordinal"
+      ],
+      "answer": 0,
+      "pembahasan": "Banyak saudara berupa angka yang diperoleh dengan membilang (0, 1, 2, …), sehingga termasuk data kuantitatif diskrit."
+    },
+    {
+      "bab": "Data dan Diagram",
+      "q": "Data kendaraan siswa ke sekolah: motor 18 siswa, mobil 9 siswa, sepeda 6 siswa, dan angkot 3 siswa. Jika disajikan dalam diagram lingkaran, besar sudut sektor mobil adalah …",
+      "options": [
+        "90°",
+        "60°",
+        "45°",
+        "120°"
+      ],
+      "answer": 0,
+      "pembahasan": "Total siswa = 18 + 9 + 6 + 3 = 36. Sudut mobil = 9/36 × 360° = 90°."
+    },
+    {
+      "bab": "Data dan Diagram",
+      "q": "Diagram lingkaran pilihan ekstrakurikuler menunjukkan futsal 35%, basket 25%, voli 15%, dan sisanya pramuka. Jika banyak siswa seluruhnya 240 orang, selisih banyak siswa yang memilih futsal dan pramuka adalah …",
+      "options": [
+        "12 orang",
+        "36 orang",
+        "24 orang",
+        "60 orang"
+      ],
+      "answer": 2,
+      "pembahasan": "Pramuka = 100% - 35% - 25% - 15% = 25%. Futsal = 35% × 240 = 84, pramuka = 25% × 240 = 60. Selisih = 84 - 60 = 24 orang."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang dipelajari di Matematika kelas 7 Kurikulum Merdeka?",
+      "a": "Pada semester 1 umumnya dipelajari bilangan bulat, bilangan rasional, serta rasio dan perbandingan. Semester 2 berisi persamaan dan pertidaksamaan linear satu variabel, bangun datar, dan data serta diagram. Urutan bab bisa sedikit berbeda di setiap sekolah, jadi cocokkan dengan buku atau modul ajar yang dipakai gurumu."
+    },
+    {
+      "q": "Bagaimana cara belajar yang efektif untuk menghadapi ulangan Matematika kelas 7?",
+      "a": "Pahami dulu konsep di setiap bab, lalu hafalkan rumus penting seperti luas bangun datar dan aturan tanda bilangan bulat. Setelah itu kerjakan latihan soal secara bertahap dari yang mudah ke yang sulit. Cocokkan jawaban dengan pembahasan dan catat kesalahan yang sering muncul agar tidak terulang saat ujian."
+    },
+    {
+      "q": "Materi apa yang biasanya keluar saat PTS semester 1 kelas 7?",
+      "a": "Penilaian tengah semester 1 biasanya mencakup bab-bab awal, yaitu bilangan bulat dan bilangan rasional. Kadang rasio juga ikut diujikan jika sudah diajarkan sebelum PTS. Fokuskan latihan pada operasi hitung campuran, pecahan, dan soal cerita karena jenis soal ini hampir selalu muncul dalam penilaian."
+    },
+    {
+      "q": "Mengapa tanda pertidaksamaan harus dibalik saat dikali bilangan negatif?",
+      "a": "Mengalikan dengan bilangan negatif membalik urutan bilangan pada garis bilangan. Contohnya 2 < 5, tetapi setelah dikali -1 menjadi -2 dan -5, dan ternyata -2 > -5. Karena itu, setiap kali kedua ruas pertidaksamaan dikali atau dibagi bilangan negatif, arah tandanya harus dibalik agar pernyataannya tetap benar."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "slug": "soal-fisika-kelas-12",
+  "mapel": "Fisika",
+  "kelas": 12,
+  "jenjang": "SMA",
+  "title": "Soal Fisika Kelas 12 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Kumpulan 20 soal Fisika kelas 12 SMA Kurikulum Merdeka dengan kunci jawaban, pembahasan lengkap, dan rangkuman materi listrik, magnet, kuantum, dan inti atom.",
+  "intro": "Halaman ini merangkum materi Fisika kelas 12 SMA Kurikulum Merdeka semester 1 dan 2: listrik statis, rangkaian arus searah, kemagnetan dan induksi elektromagnetik, gejala kuantum, serta fisika inti dan radioaktivitas. Setiap bab berisi rangkuman, rumus utama, dan contoh soal, lalu ditutup dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Listrik Statis",
+      "semester": 1,
+      "ringkasan": "Listrik statis mempelajari muatan listrik yang diam. Muatan sejenis tolak-menolak dan muatan berlawanan jenis tarik-menarik. Besar gaya antara dua muatan titik dijelaskan oleh Hukum Coulomb, yang sebanding dengan hasil kali muatan dan berbanding terbalik dengan kuadrat jarak. Daerah di sekitar muatan yang masih merasakan gaya listrik disebut medan listrik. Bab ini juga membahas potensial listrik serta kapasitor, yaitu komponen penyimpan muatan dan energi. Kapasitor dapat dirangkai seri atau paralel, dengan aturan yang berkebalikan dari rangkaian resistor.",
+      "poin": [
+        "Hukum Coulomb: F = k q₁q₂ / r², k = 9 × 10⁹ N·m²/C²",
+        "Kuat medan listrik: E = k q / r²",
+        "Kapasitor seri: 1/Cs = 1/C₁ + 1/C₂; paralel: Cp = C₁ + C₂",
+        "Energi kapasitor: W = ½CV² = ½QV"
+      ],
+      "contoh": "Kapasitor 2 μF dan 3 μF dirangkai paralel menghasilkan kapasitas total 5 μF."
+    },
+    {
+      "judul": "Rangkaian Arus Searah",
+      "semester": 1,
+      "ringkasan": "Arus searah (DC) adalah arus listrik yang mengalir dalam satu arah, misalnya dari baterai atau aki. Hukum Ohm menyatakan tegangan sebanding dengan kuat arus, dengan hambatan sebagai konstantanya. Resistor dapat dirangkai seri untuk memperbesar hambatan total atau paralel untuk memperkecilnya. Hukum I Kirchhoff menyatakan jumlah arus masuk titik cabang sama dengan jumlah arus keluar, sedangkan Hukum II Kirchhoff menyatakan jumlah tegangan dalam satu loop tertutup sama dengan nol. Bab ini juga membahas daya dan energi listrik, serta pengaruh hambatan dalam baterai.",
+      "poin": [
+        "Hukum Ohm: V = I × R",
+        "Seri: Rs = R₁ + R₂; paralel: 1/Rp = 1/R₁ + 1/R₂",
+        "Daya listrik: P = VI = I²R = V²/R",
+        "Arus dengan hambatan dalam: I = ε / (R + r); tegangan jepit V = IR"
+      ],
+      "contoh": "Lampu 60 W menyala 5 jam memakai energi 60 × 5 = 300 Wh = 0,3 kWh."
+    },
+    {
+      "judul": "Kemagnetan dan Induksi Elektromagnetik",
+      "semester": 1,
+      "ringkasan": "Arus listrik menghasilkan medan magnet di sekitarnya, seperti ditemukan oleh Oersted. Besar medan magnet di sekitar kawat lurus panjang berbanding lurus dengan arus dan berbanding terbalik dengan jarak. Kawat berarus dalam medan magnet mengalami gaya Lorentz, prinsip yang dipakai pada motor listrik. Sebaliknya, perubahan fluks magnetik dapat menimbulkan ggl induksi menurut Hukum Faraday, prinsip kerja generator dan transformator. Transformator mengubah tegangan bolak-balik: trafo step-up menaikkan tegangan, sedangkan step-down menurunkan tegangan.",
+      "poin": [
+        "Kawat lurus panjang: B = μ₀I / (2πa), μ₀ = 4π × 10⁻⁷ Wb/A·m",
+        "Gaya Lorentz pada kawat: F = BIL sin θ",
+        "Hukum Faraday: ε = −N ΔΦ/Δt",
+        "Transformator ideal: Vp/Vs = Np/Ns = Is/Ip"
+      ],
+      "contoh": "Trafo dengan Np = 500 dan Ns = 100 menurunkan tegangan 220 V menjadi 220 × 100/500 = 44 V."
+    },
+    {
+      "judul": "Gejala Kuantum",
+      "semester": 2,
+      "ringkasan": "Gejala kuantum menunjukkan bahwa energi cahaya tidak kontinu, melainkan terbagi dalam paket-paket yang disebut foton. Max Planck menjelaskan radiasi benda hitam dengan konsep kuantum energi, sedangkan Hukum Pergeseran Wien menyatakan panjang gelombang dengan intensitas maksimum makin pendek ketika suhu benda makin tinggi. Einstein menjelaskan efek fotolistrik: elektron lepas dari logam hanya jika frekuensi cahaya melebihi frekuensi ambang. Intensitas cahaya hanya memengaruhi jumlah elektron, bukan energi kinetiknya. Konsep ini juga menjadi dasar dualisme gelombang-partikel.",
+      "poin": [
+        "Energi foton: E = hf = hc/λ, h = 6,6 × 10⁻³⁴ J·s",
+        "Efek fotolistrik: Ek maks = hf − W₀",
+        "Pergeseran Wien: λmaks × T = 2,9 × 10⁻³ m·K",
+        "Intensitas cahaya memengaruhi jumlah elektron, frekuensi memengaruhi energinya"
+      ],
+      "contoh": "Foton berenergi 4 eV mengenai logam dengan fungsi kerja 2,5 eV, maka Ek maks = 4 − 2,5 = 1,5 eV."
+    },
+    {
+      "judul": "Fisika Inti dan Radioaktivitas",
+      "semester": 2,
+      "ringkasan": "Inti atom tersusun atas proton dan neutron yang disebut nukleon. Notasi inti ditulis ᴬ_Z X, dengan A nomor massa dan Z nomor atom, sehingga jumlah neutron adalah A − Z. Massa inti selalu lebih kecil daripada jumlah massa nukleon penyusunnya; selisih ini disebut defek massa dan setara dengan energi ikat inti. Inti yang tidak stabil meluruh dengan memancarkan sinar alfa, beta, atau gamma. Laju peluruhan dinyatakan dengan waktu paruh. Dalam reaksi inti, jumlah nomor massa dan jumlah nomor atom sebelum dan sesudah reaksi selalu sama.",
+      "poin": [
+        "Jumlah neutron = A − Z",
+        "Peluruhan: N = N₀ × (½)^(t/T½)",
+        "Energi ikat: E = Δm × 931 MeV (Δm dalam sma)",
+        "Reaksi inti: jumlah A dan jumlah Z kekal"
+      ],
+      "contoh": "Zat 40 g dengan waktu paruh 2 hari tersisa 40 × (½)² = 10 g setelah 4 hari."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Listrik Statis",
+      "q": "Dua muatan titik q₁ = 2 μC dan q₂ = 4 μC terpisah sejauh 0,2 m (k = 9 × 10⁹ N·m²/C²). Besar gaya Coulomb antara keduanya adalah …",
+      "options": ["1,8 N", "0,36 N", "18 N", "3,6 N"],
+      "answer": 0,
+      "pembahasan": "F = kq₁q₂/r² = 9 × 10⁹ × (2 × 10⁻⁶)(4 × 10⁻⁶) / 0,04 = 0,072 / 0,04 = 1,8 N. Jawaban: 1,8 N."
+    },
+    {
+      "bab": "Listrik Statis",
+      "q": "Gaya Coulomb antara dua muatan adalah F. Jika jarak kedua muatan dijadikan 2 kali semula, gayanya menjadi …",
+      "options": ["2F", "F/2", "F/4", "4F"],
+      "answer": 2,
+      "pembahasan": "F sebanding dengan 1/r². Jika r menjadi 2r, maka F' = F/2² = F/4. Jawaban: F/4."
+    },
+    {
+      "bab": "Listrik Statis",
+      "q": "Kuat medan listrik pada titik yang berjarak 0,3 m dari muatan 4 μC adalah … (k = 9 × 10⁹ N·m²/C²)",
+      "options": ["1,2 × 10⁵ N/C", "4 × 10⁵ N/C", "4 × 10⁴ N/C", "3,6 × 10⁴ N/C"],
+      "answer": 1,
+      "pembahasan": "E = kq/r² = 9 × 10⁹ × 4 × 10⁻⁶ / 0,09 = 3,6 × 10⁴ / 0,09 = 4 × 10⁵ N/C. Jawaban: 4 × 10⁵ N/C."
+    },
+    {
+      "bab": "Listrik Statis",
+      "q": "Kapasitor 4 μF dan 12 μF dirangkai seri lalu dihubungkan ke sumber tegangan 10 V. Energi total yang tersimpan pada rangkaian adalah …",
+      "options": ["3 × 10⁻⁴ J", "8 × 10⁻⁴ J", "1,6 × 10⁻⁴ J", "1,5 × 10⁻⁴ J"],
+      "answer": 3,
+      "pembahasan": "1/Cs = 1/4 + 1/12 = 4/12 → Cs = 3 μF. W = ½CV² = ½ × 3 × 10⁻⁶ × 10² = 1,5 × 10⁻⁴ J. Jawaban: 1,5 × 10⁻⁴ J."
+    },
+    {
+      "bab": "Rangkaian Arus Searah",
+      "q": "Sebuah resistor 4 Ω dihubungkan dengan sumber tegangan 12 V. Kuat arus yang mengalir adalah …",
+      "options": ["48 A", "3 A", "0,33 A", "16 A"],
+      "answer": 1,
+      "pembahasan": "Hukum Ohm: I = V/R = 12 V / 4 Ω = 3 A. Jawaban: 3 A."
+    },
+    {
+      "bab": "Rangkaian Arus Searah",
+      "q": "Hambatan pengganti dari resistor 6 Ω dan 3 Ω yang dirangkai paralel adalah …",
+      "options": ["9 Ω", "4,5 Ω", "2 Ω", "18 Ω"],
+      "answer": 2,
+      "pembahasan": "1/Rp = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, sehingga Rp = 2 Ω. Jawaban: 2 Ω."
+    },
+    {
+      "bab": "Rangkaian Arus Searah",
+      "q": "Lampu bertuliskan 100 W/220 V dipasang pada tegangan 110 V. Daya yang digunakan lampu adalah …",
+      "options": ["50 W", "25 W", "100 W", "12,5 W"],
+      "answer": 1,
+      "pembahasan": "Hambatan lampu tetap: R = V²/P = 220²/100 = 484 Ω. Pada 110 V: P = 110²/484 = 12.100/484 = 25 W (atau P = (110/220)² × 100 W). Jawaban: 25 W."
+    },
+    {
+      "bab": "Rangkaian Arus Searah",
+      "q": "Baterai dengan ggl 12 V dan hambatan dalam 1 Ω dihubungkan ke resistor 5 Ω. Tegangan jepit baterai adalah …",
+      "options": ["10 V", "12 V", "2 V", "11 V"],
+      "answer": 0,
+      "pembahasan": "I = ε/(R + r) = 12/(5 + 1) = 2 A. Tegangan jepit V = I × R = 2 × 5 = 10 V. Jawaban: 10 V."
+    },
+    {
+      "bab": "Kemagnetan dan Induksi Elektromagnetik",
+      "q": "Kawat lurus panjang dialiri arus 10 A. Besar induksi magnetik pada titik yang berjarak 2 cm dari kawat adalah … (μ₀ = 4π × 10⁻⁷ Wb/A·m)",
+      "options": ["2 × 10⁻⁴ T", "1 × 10⁻⁵ T", "5 × 10⁻⁵ T", "1 × 10⁻⁴ T"],
+      "answer": 3,
+      "pembahasan": "B = μ₀I/(2πa) = 4π × 10⁻⁷ × 10 / (2π × 0,02) = 2 × 10⁻⁶ / 0,02 = 1 × 10⁻⁴ T. Jawaban: 1 × 10⁻⁴ T."
+    },
+    {
+      "bab": "Kemagnetan dan Induksi Elektromagnetik",
+      "q": "Kawat sepanjang 0,5 m dialiri arus 4 A dan berada tegak lurus dalam medan magnet 0,5 T. Gaya Lorentz yang dialami kawat adalah …",
+      "options": ["1 N", "4 N", "0,25 N", "2 N"],
+      "answer": 0,
+      "pembahasan": "F = BIL sin 90° = 0,5 × 4 × 0,5 × 1 = 1 N. Jawaban: 1 N."
+    },
+    {
+      "bab": "Kemagnetan dan Induksi Elektromagnetik",
+      "q": "Kumparan 100 lilitan mengalami perubahan fluks magnetik dari 0,05 Wb menjadi 0,01 Wb dalam waktu 0,2 s. Besar ggl induksi yang timbul adalah …",
+      "options": ["2 V", "20 V", "25 V", "200 V"],
+      "answer": 1,
+      "pembahasan": "ΔΦ = 0,01 − 0,05 = −0,04 Wb. |ε| = N |ΔΦ|/Δt = 100 × 0,04 / 0,2 = 20 V. Jawaban: 20 V."
+    },
+    {
+      "bab": "Kemagnetan dan Induksi Elektromagnetik",
+      "q": "Transformator ideal memiliki 1.000 lilitan primer dan 200 lilitan sekunder. Tegangan primer 220 V dan arus primer 0,5 A. Tegangan dan arus sekundernya adalah …",
+      "options": ["44 V dan 0,1 A", "1.100 V dan 0,1 A", "44 V dan 2,5 A", "1.100 V dan 2,5 A"],
+      "answer": 2,
+      "pembahasan": "Vs = Vp × Ns/Np = 220 × 200/1.000 = 44 V. Trafo ideal: Is = Ip × Np/Ns = 0,5 × 1.000/200 = 2,5 A. Jawaban: 44 V dan 2,5 A."
+    },
+    {
+      "bab": "Gejala Kuantum",
+      "q": "Energi sebuah foton cahaya dengan frekuensi 5 × 10¹⁴ Hz adalah … (h = 6,6 × 10⁻³⁴ J·s)",
+      "options": ["3,3 × 10⁻¹⁹ J", "1,32 × 10⁻⁴⁸ J", "3,3 × 10⁻²⁰ J", "6,6 × 10⁻¹⁹ J"],
+      "answer": 0,
+      "pembahasan": "E = hf = 6,6 × 10⁻³⁴ × 5 × 10¹⁴ = 33 × 10⁻²⁰ = 3,3 × 10⁻¹⁹ J. Jawaban: 3,3 × 10⁻¹⁹ J."
+    },
+    {
+      "bab": "Gejala Kuantum",
+      "q": "Foton berenergi 5 eV menyinari logam yang memiliki fungsi kerja 2 eV. Energi kinetik maksimum elektron yang terlepas adalah …",
+      "options": ["7 eV", "2,5 eV", "3 eV", "10 eV"],
+      "answer": 2,
+      "pembahasan": "Ek maks = E foton − W₀ = 5 eV − 2 eV = 3 eV. Jawaban: 3 eV."
+    },
+    {
+      "bab": "Gejala Kuantum",
+      "q": "Sebuah bintang memiliki suhu permukaan 5.800 K. Panjang gelombang dengan intensitas radiasi maksimum adalah … (konstanta Wien 2,9 × 10⁻³ m·K)",
+      "options": ["50 nm", "5.000 nm", "1.682 nm", "500 nm"],
+      "answer": 3,
+      "pembahasan": "λmaks = 2,9 × 10⁻³ / 5.800 = 5 × 10⁻⁷ m = 500 nm. Jawaban: 500 nm."
+    },
+    {
+      "bab": "Gejala Kuantum",
+      "q": "Pada efek fotolistrik, jika intensitas cahaya diperbesar sedangkan frekuensinya tetap (di atas frekuensi ambang), maka …",
+      "options": ["energi kinetik elektron bertambah besar", "jumlah elektron yang terlepas bertambah", "frekuensi ambang logam berubah", "elektron berhenti terlepas"],
+      "answer": 1,
+      "pembahasan": "Intensitas menentukan jumlah foton sehingga jumlah elektron yang lepas bertambah. Energi kinetik hanya bergantung pada frekuensi (Ek = hf − W₀), dan frekuensi ambang adalah sifat logam. Jawaban: jumlah elektron bertambah."
+    },
+    {
+      "bab": "Fisika Inti dan Radioaktivitas",
+      "q": "Jumlah neutron dalam inti ²³⁵₉₂U adalah …",
+      "options": ["92", "235", "143", "327"],
+      "answer": 2,
+      "pembahasan": "Neutron = A − Z = 235 − 92 = 143. Jawaban: 143."
+    },
+    {
+      "bab": "Fisika Inti dan Radioaktivitas",
+      "q": "Sebanyak 80 g zat radioaktif memiliki waktu paruh 5 hari. Massa zat yang tersisa setelah 20 hari adalah …",
+      "options": ["5 g", "10 g", "20 g", "2,5 g"],
+      "answer": 0,
+      "pembahasan": "t/T½ = 20/5 = 4. N = 80 × (½)⁴ = 80/16 = 5 g. Jawaban: 5 g."
+    },
+    {
+      "bab": "Fisika Inti dan Radioaktivitas",
+      "q": "Suatu inti memiliki defek massa 0,03 sma. Jika 1 sma setara dengan 931 MeV, energi ikat inti tersebut adalah …",
+      "options": ["2,79 MeV", "27,93 MeV", "31,03 MeV", "279,3 MeV"],
+      "answer": 1,
+      "pembahasan": "E = Δm × 931 MeV = 0,03 × 931 = 27,93 MeV. Jawaban: 27,93 MeV."
+    },
+    {
+      "bab": "Fisika Inti dan Radioaktivitas",
+      "q": "Perhatikan reaksi inti ¹⁴₇N + ⁴₂He → ¹⁷₈O + X. Partikel X adalah …",
+      "options": ["neutron", "proton", "elektron", "sinar gamma"],
+      "answer": 1,
+      "pembahasan": "Nomor massa: 14 + 4 = 17 + A → A = 1. Nomor atom: 7 + 2 = 8 + Z → Z = 1. Partikel ¹₁X adalah proton. Jawaban: proton."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang keluar di SAS Fisika kelas 12 semester 1?",
+      "a": "Umumnya SAS semester 1 mencakup Listrik Statis, Rangkaian Arus Searah, serta Kemagnetan dan Induksi Elektromagnetik. Soal hitungan paling sering muncul pada hukum Coulomb, kapasitor, hukum Ohm dan Kirchhoff, medan magnet kawat, serta transformator. Urutan dan cakupan bisa berbeda antarsekolah, jadi sesuaikan dengan kisi-kisi dari gurumu."
+    },
+    {
+      "q": "Kenapa aturan kapasitor seri dan paralel kebalikan dari resistor?",
+      "a": "Pada resistor seri, hambatan dijumlahkan langsung karena arus harus melewati semua hambatan. Pada kapasitor, rangkaian paralel memperluas pelat penyimpan muatan sehingga kapasitasnya dijumlahkan langsung. Sebaliknya, kapasitor seri memakai rumus kebalikan seperti resistor paralel. Cara mudah mengingatnya: kapasitor paralel dijumlah, kapasitor seri dibalik."
+    },
+    {
+      "q": "Bagaimana cara cepat mengerjakan soal waktu paruh?",
+      "a": "Hitung dulu berapa kali waktu paruh terlewati, yaitu t dibagi T½. Lalu bagi massa awal dengan 2 sebanyak jumlah tersebut. Misalnya 4 kali waktu paruh berarti massa dibagi 2⁴ = 16. Jika hasil t/T½ bukan bilangan bulat, gunakan rumus N = N₀ × (½)^(t/T½) dengan bantuan sifat eksponen."
+    },
+    {
+      "q": "Apakah materi fisika kuantum sulit untuk siswa SMA?",
+      "a": "Konsepnya memang baru, tetapi soal-soal di tingkat SMA biasanya hanya memakai beberapa rumus inti: energi foton E = hf, efek fotolistrik Ek = hf − W₀, dan pergeseran Wien. Kuncinya memahami konsep, misalnya intensitas memengaruhi jumlah elektron sedangkan frekuensi memengaruhi energi. Perhatikan juga konversi satuan eV ke joule (1 eV = 1,6 × 10⁻¹⁹ J)."
+    }
+  ]
+}

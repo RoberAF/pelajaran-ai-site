@@ -1,0 +1,343 @@
+{
+  "slug": "soal-matematika-kelas-10",
+  "mapel": "Matematika",
+  "kelas": 10,
+  "jenjang": "SMA",
+  "title": "Soal Matematika Kelas 10 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Matematika kelas 10 Kurikulum Merdeka dengan kunci jawaban, pembahasan lengkap, dan rangkuman materi dari logaritma sampai statistika.",
+  "intro": "Halaman ini merangkum materi Matematika kelas 10 SMA Kurikulum Merdeka semester 1 dan 2: eksponen dan logaritma, barisan dan deret, vektor, trigonometri, sistem persamaan dan pertidaksamaan linear, serta statistika. Pelajari ringkasan dan rumus penting setiap bab, lalu uji pemahamanmu dengan 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Eksponen dan Logaritma",
+      "semester": 1,
+      "ringkasan": "Eksponen atau bilangan berpangkat menyatakan perkalian berulang, sedangkan logaritma adalah kebalikan dari eksponen. Jika aᶜ = b, maka ᵃlog b = c, dengan a > 0, a ≠ 1, dan b > 0. Bab ini membahas sifat-sifat eksponen, persamaan eksponen sederhana, serta sifat-sifat logaritma untuk menyederhanakan perhitungan. Eksponen digunakan untuk memodelkan pertumbuhan dan peluruhan, seperti perkembangbiakan bakteri, bunga majemuk, dan peluruhan zat radioaktif. Logaritma dipakai untuk mencari waktu atau pangkat yang tidak diketahui, serta muncul pada skala pH, skala Richter, dan intensitas bunyi dalam desibel.",
+      "poin": [
+        "aᶜ = b ⇔ ᵃlog b = c",
+        "ᵃlog (bc) = ᵃlog b + ᵃlog c dan ᵃlog (b/c) = ᵃlog b - ᵃlog c",
+        "ᵃlog bⁿ = n × ᵃlog b",
+        "Pertumbuhan: Mₜ = M₀(1 + r)ᵗ; pembelahan: M₀ × 2ⁿ"
+      ],
+      "contoh": "³log 81 = 4 karena 3⁴ = 81."
+    },
+    {
+      "judul": "Barisan dan Deret",
+      "semester": 1,
+      "ringkasan": "Barisan adalah urutan bilangan yang mengikuti pola tertentu, sedangkan deret adalah jumlah suku-suku barisan. Barisan aritmetika memiliki selisih tetap antarsuku yang disebut beda (b). Barisan geometri memiliki perbandingan tetap antarsuku yang disebut rasio (r). Bab ini membahas rumus suku ke-n dan jumlah n suku pertama untuk kedua jenis barisan, serta deret geometri tak hingga. Barisan dan deret banyak dipakai dalam masalah sehari-hari, misalnya tabungan yang bertambah tetap setiap bulan, susunan kursi di gedung pertunjukan, pertumbuhan penduduk, dan penyusutan nilai barang dari tahun ke tahun.",
+      "poin": [
+        "Aritmetika: Uₙ = a + (n - 1)b",
+        "Sₙ aritmetika = n/2 × (2a + (n - 1)b)",
+        "Geometri: Uₙ = a × rⁿ⁻¹",
+        "Sₙ geometri = a(rⁿ - 1)/(r - 1); deret tak hingga S∞ = a/(1 - r) untuk |r| < 1"
+      ],
+      "contoh": "Barisan 5, 9, 13, … memiliki a = 5 dan b = 4, sehingga U₁₀ = 5 + 9 × 4 = 41."
+    },
+    {
+      "judul": "Vektor dan Operasinya",
+      "semester": 1,
+      "ringkasan": "Vektor adalah besaran yang memiliki nilai (panjang) dan arah, berbeda dengan skalar yang hanya memiliki nilai. Contoh vektor adalah perpindahan, kecepatan, dan gaya. Vektor digambarkan sebagai ruas garis berarah dan dapat ditulis dalam bentuk kolom, pasangan berurutan, atau kombinasi vektor satuan i dan j. Bab ini membahas vektor posisi, panjang vektor, vektor satuan, serta operasi penjumlahan, pengurangan, dan perkalian vektor dengan skalar. Vektor dari titik A ke titik B diperoleh dengan mengurangkan vektor posisi B dengan vektor posisi A. Vektor satuan adalah vektor yang panjangnya satu dan searah vektor semula.",
+      "poin": [
+        "AB = b - a (posisi akhir dikurangi posisi awal)",
+        "Panjang vektor u = (x, y): |u| = √(x² + y²)",
+        "Vektor satuan: û = u / |u|",
+        "ku = (kx, ky); u + v = (x1 + x2, y1 + y2)"
+      ],
+      "contoh": "Jika a = (1, 3) dan b = (2, -1), maka a + b = (3, 2)."
+    },
+    {
+      "judul": "Trigonometri",
+      "semester": 2,
+      "ringkasan": "Trigonometri mempelajari hubungan antara sudut dan sisi pada segitiga. Pada segitiga siku-siku, perbandingan trigonometri didefinisikan sebagai sinus (sisi depan dibagi sisi miring), cosinus (sisi samping dibagi sisi miring), dan tangen (sisi depan dibagi sisi samping). Bab ini membahas nilai perbandingan trigonometri untuk sudut istimewa 0°, 30°, 45°, 60°, dan 90°, serta penerapannya dalam soal sudut elevasi dan depresi. Sudut elevasi adalah sudut yang dibentuk garis pandang ke atas dengan garis horizontal. Dengan trigonometri, kita dapat menghitung tinggi gedung, pohon, atau menara tanpa harus mengukurnya secara langsung.",
+      "poin": [
+        "sin = depan/miring, cos = samping/miring, tan = depan/samping",
+        "sin 30° = 1/2, sin 45° = ½√2, sin 60° = ½√3",
+        "cos 60° = 1/2, tan 45° = 1, tan 60° = √3",
+        "Identitas: sin²α + cos²α = 1"
+      ],
+      "contoh": "Jika sisi miring 10 dan sudutnya 30°, sisi depan = 10 × sin 30° = 5."
+    },
+    {
+      "judul": "Sistem Persamaan dan Pertidaksamaan Linear",
+      "semester": 2,
+      "ringkasan": "Sistem persamaan linear tiga variabel (SPLTV) terdiri atas tiga persamaan linear dengan tiga variabel, biasanya x, y, dan z. Penyelesaiannya diperoleh dengan metode eliminasi dan substitusi: eliminasi satu variabel dari dua pasang persamaan hingga diperoleh SPLDV, lalu selesaikan. Bab ini juga membahas sistem pertidaksamaan linear dua variabel, yang penyelesaiannya berupa daerah pada bidang Cartesius. Daerah penyelesaian ditentukan dengan menggambar garis batas, lalu menguji satu titik, misalnya (0, 0). Materi ini dipakai untuk memodelkan masalah seperti harga paket barang, penjualan tiket, dan pembatasan bahan produksi.",
+      "poin": [
+        "SPLTV: eliminasi satu variabel sampai tersisa SPLDV",
+        "Uji titik untuk menentukan daerah penyelesaian pertidaksamaan",
+        "Garis batas putus-putus untuk < atau >, garis penuh untuk ≤ atau ≥",
+        "Selalu cek hasil ke semua persamaan awal"
+      ],
+      "contoh": "Titik (1, 1) memenuhi 2x + y ≤ 5 karena 2 + 1 = 3 ≤ 5."
+    },
+    {
+      "judul": "Statistika",
+      "semester": 2,
+      "ringkasan": "Statistika kelas 10 membahas penyajian data dan pengolahan data tunggal maupun data berkelompok. Ukuran pemusatan meliputi mean, median, dan modus, sedangkan ukuran letak meliputi kuartil dan persentil. Ukuran penyebaran meliputi jangkauan, jangkauan antarkuartil, ragam (varians), dan simpangan baku. Pada data berkelompok yang disajikan dalam tabel distribusi frekuensi, modus dan median dihitung dengan rumus yang memakai tepi bawah kelas dan panjang kelas. Rata-rata gabungan dua kelompok dihitung dari jumlah seluruh nilai dibagi jumlah seluruh data, bukan dengan merata-ratakan kedua rata-rata begitu saja.",
+      "poin": [
+        "Rata-rata gabungan = (n₁x̄₁ + n₂x̄₂)/(n₁ + n₂)",
+        "Jangkauan antarkuartil = Q₃ - Q₁",
+        "Modus data kelompok: Mo = Tb + (d₁/(d₁ + d₂)) × p",
+        "Simpangan baku = akar dari ragam"
+      ],
+      "contoh": "Data 2, 4, 6, 8: Q₁ = 3, Q₃ = 7, sehingga jangkauan antarkuartil = 4."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Eksponen dan Logaritma",
+      "q": "Nilai dari ²log 32 + ²log 8 - ²log 16 adalah …",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "pembahasan": "²log 32 = 5, ²log 8 = 3, ²log 16 = 4. Jadi 5 + 3 - 4 = 4."
+    },
+    {
+      "bab": "Eksponen dan Logaritma",
+      "q": "Nilai x yang memenuhi persamaan 3^(2x - 1) = 27 adalah …",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "pembahasan": "27 = 3³, sehingga 2x - 1 = 3 → 2x = 4 → x = 2."
+    },
+    {
+      "bab": "Eksponen dan Logaritma",
+      "q": "Jika log 2 = 0,301 dan log 3 = 0,477, nilai log 72 adalah …",
+      "options": [
+        "1,778",
+        "1,857",
+        "1,954",
+        "2,079"
+      ],
+      "answer": 1,
+      "pembahasan": "72 = 2³ × 3². log 72 = 3 log 2 + 2 log 3 = 0,903 + 0,954 = 1,857."
+    },
+    {
+      "bab": "Eksponen dan Logaritma",
+      "q": "Suatu bakteri membelah diri menjadi dua setiap 20 menit. Jika mula-mula terdapat 500 bakteri, banyak bakteri setelah 2 jam adalah …",
+      "options": [
+        "6.000",
+        "16.000",
+        "32.000",
+        "64.000"
+      ],
+      "answer": 2,
+      "pembahasan": "2 jam = 120 menit = 6 kali pembelahan. Banyak bakteri = 500 × 2⁶ = 500 × 64 = 32.000."
+    },
+    {
+      "bab": "Barisan dan Deret",
+      "q": "Suku ke-15 dari barisan aritmetika 4, 7, 10, 13, … adalah …",
+      "options": [
+        "43",
+        "49",
+        "52",
+        "46"
+      ],
+      "answer": 3,
+      "pembahasan": "a = 4, b = 3. U₁₅ = 4 + 14 × 3 = 4 + 42 = 46."
+    },
+    {
+      "bab": "Barisan dan Deret",
+      "q": "Suku ke-8 dari barisan geometri 3, 6, 12, … adalah …",
+      "options": [
+        "384",
+        "192",
+        "768",
+        "256"
+      ],
+      "answer": 0,
+      "pembahasan": "a = 3, r = 2. U₈ = 3 × 2⁷ = 3 × 128 = 384."
+    },
+    {
+      "bab": "Barisan dan Deret",
+      "q": "Jumlah 20 suku pertama deret 2 + 5 + 8 + … adalah …",
+      "options": [
+        "590",
+        "610",
+        "620",
+        "1.220"
+      ],
+      "answer": 1,
+      "pembahasan": "a = 2, b = 3. S₂₀ = 20/2 × (2 × 2 + 19 × 3) = 10 × (4 + 57) = 610."
+    },
+    {
+      "bab": "Barisan dan Deret",
+      "q": "Pada suatu barisan aritmetika, suku ke-3 adalah 11 dan suku ke-7 adalah 23. Jumlah 10 suku pertama barisan tersebut adalah …",
+      "options": [
+        "185",
+        "155",
+        "200",
+        "215"
+      ],
+      "answer": 0,
+      "pembahasan": "U₇ - U₃ = 4b = 12 → b = 3. a = 11 - 2 × 3 = 5. S₁₀ = 10/2 × (2 × 5 + 9 × 3) = 5 × 37 = 185."
+    },
+    {
+      "bab": "Vektor dan Operasinya",
+      "q": "Diketahui vektor a = (2, -3) dan b = (-1, 4). Hasil dari 2a + b adalah …",
+      "options": [
+        "(3, -2)",
+        "(1, 1)",
+        "(3, 2)",
+        "(5, -10)"
+      ],
+      "answer": 0,
+      "pembahasan": "2a = (4, -6). 2a + b = (4 + (-1), -6 + 4) = (3, -2)."
+    },
+    {
+      "bab": "Vektor dan Operasinya",
+      "q": "Panjang vektor u = (6, -8) adalah …",
+      "options": [
+        "2",
+        "14",
+        "10",
+        "100"
+      ],
+      "answer": 2,
+      "pembahasan": "|u| = √(6² + (-8)²) = √(36 + 64) = √100 = 10."
+    },
+    {
+      "bab": "Vektor dan Operasinya",
+      "q": "Diketahui titik A(1, 2) dan B(4, 6). Vektor satuan yang searah dengan vektor AB adalah …",
+      "options": [
+        "(3, 4)",
+        "(4/5, 3/5)",
+        "(3/5, 4/5)",
+        "(-3/5, -4/5)"
+      ],
+      "answer": 2,
+      "pembahasan": "AB = (4 - 1, 6 - 2) = (3, 4), |AB| = √(9 + 16) = 5. Vektor satuan = (3/5, 4/5)."
+    },
+    {
+      "bab": "Trigonometri",
+      "q": "Pada segitiga siku-siku, diketahui sin A = 5/13 dengan A sudut lancip. Nilai tan A adalah …",
+      "options": [
+        "5/12",
+        "12/5",
+        "12/13",
+        "13/12"
+      ],
+      "answer": 0,
+      "pembahasan": "Sisi depan 5, sisi miring 13, sisi samping = √(13² - 5²) = √144 = 12. tan A = depan/samping = 5/12."
+    },
+    {
+      "bab": "Trigonometri",
+      "q": "Nilai dari sin 30° + cos 60° - tan 45° adalah …",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "1/2"
+      ],
+      "answer": 1,
+      "pembahasan": "sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1. Jadi 1/2 + 1/2 - 1 = 0."
+    },
+    {
+      "bab": "Trigonometri",
+      "q": "Seorang anak melihat puncak menara dengan sudut elevasi 60°. Jarak anak ke kaki menara 20 m dan tinggi mata anak dari tanah 1,5 m. Tinggi menara adalah …",
+      "options": [
+        "20√3 m",
+        "(10√3 + 1,5) m",
+        "(20√3/3 + 1,5) m",
+        "(20√3 + 1,5) m"
+      ],
+      "answer": 3,
+      "pembahasan": "Tinggi dari mata ke puncak = 20 × tan 60° = 20√3 m. Ditambah tinggi mata: tinggi menara = (20√3 + 1,5) m."
+    },
+    {
+      "bab": "Sistem Persamaan dan Pertidaksamaan Linear",
+      "q": "Diketahui sistem persamaan x + y + z = 6, x - y + z = 2, dan x + 2y - z = 2. Nilai z adalah …",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "pembahasan": "Persamaan (1) - (2): 2y = 4 → y = 2. Maka x + z = 4 dan dari (3) x - z = 2 - 4 = -2. Dijumlahkan 2x = 2 → x = 1, sehingga z = 3."
+    },
+    {
+      "bab": "Sistem Persamaan dan Pertidaksamaan Linear",
+      "q": "Titik berikut yang termasuk daerah penyelesaian sistem 2x + 3y ≤ 12, x ≥ 0, y ≥ 0 adalah …",
+      "options": [
+        "(2, 2)",
+        "(3, 3)",
+        "(6, 1)",
+        "(0, 5)"
+      ],
+      "answer": 0,
+      "pembahasan": "Uji (2, 2): 2(2) + 3(2) = 10 ≤ 12, memenuhi. Titik lain menghasilkan 15 > 12 sehingga tidak memenuhi."
+    },
+    {
+      "bab": "Sistem Persamaan dan Pertidaksamaan Linear",
+      "q": "Harga tiket konser untuk dewasa Rp50.000 dan anak-anak Rp30.000. Terjual 200 tiket dengan pendapatan Rp8.400.000. Banyak tiket dewasa yang terjual adalah …",
+      "options": [
+        "80",
+        "100",
+        "140",
+        "120"
+      ],
+      "answer": 3,
+      "pembahasan": "Misal d dewasa dan a anak: d + a = 200 dan 50.000d + 30.000a = 8.400.000. Substitusi a = 200 - d: 20.000d + 6.000.000 = 8.400.000 → d = 120."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Jangkauan antarkuartil dari data 4, 7, 5, 9, 8, 6, 7, 10 adalah …",
+      "options": [
+        "6",
+        "3",
+        "2,5",
+        "4"
+      ],
+      "answer": 1,
+      "pembahasan": "Urutkan: 4, 5, 6, 7, 7, 8, 9, 10. Q₁ = (5 + 6)/2 = 5,5 dan Q₃ = (8 + 9)/2 = 8,5. Jangkauan antarkuartil = 8,5 - 5,5 = 3."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Rata-rata nilai 30 siswa kelas A adalah 72, sedangkan rata-rata nilai 20 siswa kelas B adalah 80. Rata-rata nilai gabungan kedua kelas adalah …",
+      "options": [
+        "76",
+        "75,2",
+        "74",
+        "75,8"
+      ],
+      "answer": 1,
+      "pembahasan": "Rata-rata gabungan = (30 × 72 + 20 × 80)/(30 + 20) = (2.160 + 1.600)/50 = 3.760/50 = 75,2."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Data berkelompok: 41–50 (frekuensi 3), 51–60 (7), 61–70 (12), 71–80 (8), 81–90 (5). Modus data tersebut adalah …",
+      "options": [
+        "64,94",
+        "65,50",
+        "66,06",
+        "68,83"
+      ],
+      "answer": 2,
+      "pembahasan": "Kelas modus 61–70, Tb = 60,5, d₁ = 12 - 7 = 5, d₂ = 12 - 8 = 4, p = 10. Mo = 60,5 + 5/9 × 10 = 60,5 + 5,56 = 66,06."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang dipelajari di Matematika kelas 10 Kurikulum Merdeka?",
+      "a": "Pada semester 1 biasanya dipelajari eksponen dan logaritma, barisan dan deret, serta vektor. Semester 2 berisi trigonometri, sistem persamaan dan pertidaksamaan linear, serta statistika. Beberapa sekolah juga memasukkan fungsi kuadrat dan peluang di kelas 10, jadi sesuaikan dengan modul ajar yang dipakai gurumu."
+    },
+    {
+      "q": "Bagaimana cara mudah menghafal nilai trigonometri sudut istimewa?",
+      "a": "Tuliskan sudut 0°, 30°, 45°, 60°, dan 90°, lalu isi nilai sinus dengan pola ½√0, ½√1, ½√2, ½√3, dan ½√4. Nilai cosinus adalah kebalikan urutannya, dan tangen diperoleh dari sinus dibagi cosinus. Dengan pola ini kamu cukup mengingat satu baris, lalu semua nilai lain dapat diturunkan dengan cepat."
+    },
+    {
+      "q": "Materi apa yang paling sering keluar di ujian Matematika kelas 10?",
+      "a": "Sifat-sifat eksponen dan logaritma, rumus suku ke-n dan jumlah deret, serta perbandingan trigonometri hampir selalu muncul. Soal cerita SPLTV dan pengolahan data statistika juga sering diujikan. Latih soal-soal tersebut sampai lancar, terutama soal yang membutuhkan pemodelan, karena tipe soal ini biasanya menjadi soal HOTS."
+    },
+    {
+      "q": "Apa bedanya barisan aritmetika dan barisan geometri?",
+      "a": "Barisan aritmetika memiliki selisih tetap antara dua suku berurutan, misalnya 3, 7, 11 dengan beda 4. Barisan geometri memiliki perbandingan tetap, misalnya 3, 6, 12 dengan rasio 2. Cara mengeceknya mudah: kurangkan dua suku berurutan untuk melihat beda, atau bagi dua suku berurutan untuk melihat rasio."
+    }
+  ]
+}

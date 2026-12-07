@@ -1,0 +1,315 @@
+{
+  "slug": "soal-bahasa-inggris-kelas-7",
+  "mapel": "Bahasa Inggris",
+  "kelas": 7,
+  "jenjang": "SMP",
+  "title": "Soal Bahasa Inggris Kelas 7 + Kunci Jawaban & Rangkuman Materi",
+  "description": "20 soal Bahasa Inggris kelas 7 SMP Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan, dan rangkuman materi semester 1 dan 2. Cocok untuk latihan.",
+  "intro": "Halaman ini merangkum materi Bahasa Inggris kelas 7 SMP Kurikulum Merdeka, mulai dari About Me dan Culinary and Me di semester 1 sampai Home Sweet Home dan My School Activities di semester 2. Setiap bab dilengkapi poin penting, contoh, dan latihan soal pilihan ganda beserta pembahasan.",
+  "bab": [
+    {
+      "judul": "About Me",
+      "semester": 1,
+      "ringkasan": "Bab ini melatih kemampuan memperkenalkan diri dan orang lain dalam bahasa Inggris. Siswa belajar menyapa (greetings), menanggapi perkenalan, serta menyebutkan nama, umur, asal, dan anggota keluarga. Tata bahasa utamanya adalah to be (am, is, are) yang dipasangkan dengan kata ganti orang (I, you, we, they, he, she, it), serta kata kerja have/has untuk menyatakan kepemilikan. Kesalahan yang paling sering muncul adalah memakai 'is' untuk subjek jamak atau 'have' untuk subjek orang ketiga tunggal. Biasakan memeriksa subjek kalimat terlebih dahulu sebelum memilih to be atau kata kerja.",
+      "poin": [
+        "I + am; he/she/it + is; you/we/they + are.",
+        "He/she/it + has; I/you/we/they + have.",
+        "Respons 'Nice to meet you' adalah 'Nice to meet you too'.",
+        "Subjek gabungan seperti 'Andi and I' dianggap jamak dan diganti dengan 'we'."
+      ],
+      "contoh": "My name is Bima. I am thirteen years old. I have two sisters. They are twins."
+    },
+    {
+      "judul": "Culinary and Me",
+      "semester": 1,
+      "ringkasan": "Bab Culinary and Me membahas makanan dan minuman, terutama kuliner khas Indonesia. Siswa belajar menyebutkan nama makanan, bahan, dan rasanya (sweet, salty, spicy, sour, savory), serta menyatakan suka atau tidak suka. Tata bahasa yang dipakai adalah simple present tense: subjek he/she/it mendapat akhiran -s/-es pada kata kerja. Siswa juga mengenal benda yang dapat dihitung (countable) seperti eggs dan benda yang tidak dapat dihitung (uncountable) seperti rice, sugar, dan water. Untuk benda uncountable digunakan 'much', 'some', atau 'a little', dan selalu memakai to be tunggal 'is'.",
+      "poin": [
+        "Simple present: I/you/we/they + V1; he/she/it + V1-s/es.",
+        "Kalimat negatif: don't (I/you/we/they) dan doesn't (he/she/it).",
+        "Uncountable noun (rice, sugar, salt, water) memakai 'is' dan 'much'.",
+        "Kata sifat rasa: sweet, salty, sour, spicy, bitter, savory."
+      ],
+      "contoh": "My mother cooks rendang every Eid. It tastes spicy and savory. There is some rice in the kitchen."
+    },
+    {
+      "judul": "Home Sweet Home",
+      "semester": 2,
+      "ringkasan": "Bab ini mengajak siswa mendeskripsikan rumah dan ruangan di dalamnya, seperti living room, bedroom, kitchen, bathroom, dan garage. Siswa belajar menyebutkan benda-benda di setiap ruangan serta letaknya menggunakan preposition of place: in, on, under, next to, behind, in front of, dan between. Struktur 'there is' dipakai untuk benda tunggal atau uncountable, sedangkan 'there are' untuk benda jamak. Selain itu, siswa membaca teks deskriptif pendek tentang rumah dan berlatih menemukan informasi rinci serta menarik kesimpulan dari isi teks.",
+      "poin": [
+        "There is + benda tunggal; there are + benda jamak.",
+        "Preposisi tempat: in, on, under, next to, behind, in front of, between.",
+        "Fungsi ruangan: kitchen untuk memasak, bedroom untuk tidur, garage untuk kendaraan.",
+        "Informasi tersirat dapat disimpulkan dari benda yang disebutkan dalam teks."
+      ],
+      "contoh": "There are two chairs in the living room. The lamp is on the table, and the cat is under the chair."
+    },
+    {
+      "judul": "My School Activities",
+      "semester": 2,
+      "ringkasan": "Bab My School Activities membahas kegiatan sehari-hari di sekolah, jadwal pelajaran, dan ekstrakurikuler. Siswa menggunakan simple present tense untuk kebiasaan, dilengkapi adverb of frequency seperti always, usually, often, sometimes, dan never yang diletakkan sebelum kata kerja utama. Siswa juga belajar menyatakan waktu dalam bahasa Inggris, misalnya 'a quarter past seven' untuk 07.15 dan 'half past eight' untuk 08.30, serta menyebutkan frekuensi seperti once, twice, dan three times a week. Latihan membaca jadwal dan teks pendek membantu siswa mencari informasi spesifik.",
+      "poin": [
+        "Adverb of frequency diletakkan sebelum kata kerja: She always walks to school.",
+        "07.15 = a quarter past seven; 07.45 = a quarter to eight; 07.30 = half past seven.",
+        "Once = sekali, twice = dua kali, three times = tiga kali.",
+        "Subjek he/she/it: go menjadi goes, have menjadi has."
+      ],
+      "contoh": "Lia usually goes to the library twice a week, on Tuesday and Thursday."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "About Me",
+      "q": "Rina: \"Hi, I'm Rina. Nice to meet you.\"\nDoni: \"…\"",
+      "options": [
+        "Nice to meet you too, Rina.",
+        "Goodbye, Rina.",
+        "I'm fine, thank you.",
+        "You're welcome."
+      ],
+      "answer": 0,
+      "pembahasan": "Ungkapan 'Nice to meet you' dibalas dengan 'Nice to meet you too'. 'I'm fine, thank you' adalah jawaban untuk 'How are you?'."
+    },
+    {
+      "bab": "About Me",
+      "q": "My sister ___ a student at SMP Harapan.",
+      "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+      ],
+      "answer": 3,
+      "pembahasan": "Subjek 'my sister' adalah orang ketiga tunggal (she), sehingga to be yang tepat adalah 'is'."
+    },
+    {
+      "bab": "About Me",
+      "q": "Read the text.\n\"Hello, my name is Kadek Ayu. I am from Bali. I am twelve years old. I live with my parents and my younger brother, Komang. Komang is eight years old.\"\n\nHow old is Kadek's brother?",
+      "options": [
+        "Twelve years old",
+        "Ten years old",
+        "Eight years old",
+        "Seven years old"
+      ],
+      "answer": 2,
+      "pembahasan": "Teks menyebutkan 'Komang is eight years old', dan Komang adalah adik laki-laki Kadek. Dua belas tahun adalah umur Kadek sendiri."
+    },
+    {
+      "bab": "About Me",
+      "q": "Andi and I ___ classmates. ___ sit next to each other.",
+      "options": [
+        "are – We",
+        "is – They",
+        "are – They",
+        "am – We"
+      ],
+      "answer": 0,
+      "pembahasan": "'Andi and I' adalah subjek jamak yang melibatkan pembicara, sehingga memakai 'are' dan diganti dengan kata ganti 'we'."
+    },
+    {
+      "bab": "About Me",
+      "q": "Which sentence is grammatically correct?",
+      "options": [
+        "She have two brothers.",
+        "They has a cat.",
+        "He has a big family.",
+        "I has a new friend."
+      ],
+      "answer": 2,
+      "pembahasan": "He/she/it memakai 'has', sedangkan I/you/we/they memakai 'have'. Kalimat yang benar adalah 'He has a big family.'"
+    },
+    {
+      "bab": "Culinary and Me",
+      "q": "Nasi goreng, rendang, and sate are kinds of …",
+      "options": [
+        "drinks",
+        "food",
+        "fruits",
+        "vegetables"
+      ],
+      "answer": 1,
+      "pembahasan": "Nasi goreng, rendang, dan sate adalah makanan (food), bukan minuman, buah, atau sayuran."
+    },
+    {
+      "bab": "Culinary and Me",
+      "q": "My father ___ coffee every morning.",
+      "options": [
+        "drink",
+        "drinks",
+        "drinking",
+        "is drink"
+      ],
+      "answer": 1,
+      "pembahasan": "Kebiasaan (every morning) memakai simple present. Subjek 'my father' (he) membuat kata kerja mendapat akhiran -s: drinks."
+    },
+    {
+      "bab": "Culinary and Me",
+      "q": "We need some ___ to make a cup of sweet tea.",
+      "options": [
+        "sugar",
+        "salt",
+        "chili",
+        "pepper"
+      ],
+      "answer": 0,
+      "pembahasan": "Teh manis (sweet tea) membutuhkan gula (sugar). Salt, chili, dan pepper tidak membuat rasa manis."
+    },
+    {
+      "bab": "Culinary and Me",
+      "q": "There ___ much rice in the jar. We must buy some.",
+      "options": [
+        "isn't",
+        "aren't",
+        "don't",
+        "doesn't"
+      ],
+      "answer": 0,
+      "pembahasan": "'Rice' adalah uncountable noun sehingga memakai to be tunggal. Bentuk negatifnya 'There isn't much rice'."
+    },
+    {
+      "bab": "Culinary and Me",
+      "q": "Read the text.\n\"Soto ayam is a traditional soup from Indonesia. It is yellow because it has turmeric. People usually eat it with rice, boiled egg, and fried shallots. It tastes savory and a little bit spicy.\"\n\nWhy is soto ayam yellow?",
+      "options": [
+        "Because of the boiled egg",
+        "Because of the turmeric",
+        "Because of the fried shallots",
+        "Because of the rice"
+      ],
+      "answer": 1,
+      "pembahasan": "Kalimat kedua menyebutkan 'It is yellow because it has turmeric'. Turmeric adalah kunyit yang memberi warna kuning."
+    },
+    {
+      "bab": "Home Sweet Home",
+      "q": "The cat is below the table, on the floor. So, the cat is ___ the table.",
+      "options": [
+        "on",
+        "above",
+        "under",
+        "in"
+      ],
+      "answer": 2,
+      "pembahasan": "'Below the table' berarti di bawah meja, dan preposisi yang tepat adalah 'under'. 'On' berarti di atas permukaan meja."
+    },
+    {
+      "bab": "Home Sweet Home",
+      "q": "There ___ three bedrooms in my house.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "answer": 3,
+      "pembahasan": "'Three bedrooms' adalah benda jamak, sehingga memakai 'there are'."
+    },
+    {
+      "bab": "Home Sweet Home",
+      "q": "We usually cook food in the …",
+      "options": [
+        "kitchen",
+        "garage",
+        "bedroom",
+        "bathroom"
+      ],
+      "answer": 0,
+      "pembahasan": "Ruangan untuk memasak adalah dapur, dalam bahasa Inggris 'kitchen'."
+    },
+    {
+      "bab": "Home Sweet Home",
+      "q": "Read the text.\n\"My house is not very big, but it is comfortable. It has two bedrooms, a living room, a kitchen, and a bathroom. My favorite room is my bedroom. There is a bookshelf next to my bed and a study desk in front of the window.\"\n\nWhere is the study desk?",
+      "options": [
+        "Next to the bed",
+        "In front of the window",
+        "Behind the bookshelf",
+        "In the living room"
+      ],
+      "answer": 1,
+      "pembahasan": "Teks menyebutkan 'a study desk in front of the window'. Yang berada di sebelah tempat tidur adalah rak buku (bookshelf)."
+    },
+    {
+      "bab": "Home Sweet Home",
+      "q": "Based on the same text about the house, we can conclude that the writer …",
+      "options": [
+        "lives in a very big house",
+        "does not like the bedroom",
+        "probably likes reading and studying",
+        "has three bedrooms"
+      ],
+      "answer": 2,
+      "pembahasan": "Kamar favorit penulis berisi rak buku dan meja belajar, sehingga kemungkinan ia suka membaca dan belajar. Pilihan lain bertentangan dengan teks (rumah tidak besar, kamar tidur favorit, dua kamar tidur)."
+    },
+    {
+      "bab": "My School Activities",
+      "q": "I always ___ breakfast before I go to school.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "to have"
+      ],
+      "answer": 0,
+      "pembahasan": "Subjek 'I' dalam simple present memakai kata kerja bentuk dasar: 'I always have breakfast'."
+    },
+    {
+      "bab": "My School Activities",
+      "q": "It is 07.15. In English, we say it is …",
+      "options": [
+        "half past seven",
+        "a quarter to seven",
+        "seven to fifteen",
+        "a quarter past seven"
+      ],
+      "answer": 3,
+      "pembahasan": "Lima belas menit setelah jam tujuh disebut 'a quarter past seven'. 'A quarter to seven' berarti 06.45."
+    },
+    {
+      "bab": "My School Activities",
+      "q": "Dimas goes to the library on Monday, Wednesday, and Friday. He goes to the library ___ a week.",
+      "options": [
+        "once",
+        "twice",
+        "three times",
+        "four times"
+      ],
+      "answer": 2,
+      "pembahasan": "Dimas ke perpustakaan pada tiga hari (Senin, Rabu, Jumat), jadi 'three times a week'."
+    },
+    {
+      "bab": "My School Activities",
+      "q": "Siti ___ to school by bike. She never takes the bus.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "is go"
+      ],
+      "answer": 1,
+      "pembahasan": "Subjek 'Siti' (she) dalam simple present membuat 'go' menjadi 'goes'."
+    },
+    {
+      "bab": "My School Activities",
+      "q": "Read the text.\n\"Every Saturday, students at SMP Nusantara have extracurricular activities. Lia joins the English club at 8 a.m. After that, she practises basketball at 10 a.m. She goes home at noon.\"\n\nWhich statement is TRUE according to the text?",
+      "options": [
+        "Lia goes home before the English club.",
+        "Lia has extracurricular activities every Saturday.",
+        "The basketball practice starts at 8 a.m.",
+        "Lia joins the music club."
+      ],
+      "answer": 1,
+      "pembahasan": "Teks menyebutkan kegiatan ekstrakurikuler diadakan setiap Sabtu dan Lia mengikutinya. Basket dimulai pukul 10, bukan 8, dan Lia pulang siang setelah semua kegiatan."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Materi Bahasa Inggris kelas 7 apa saja yang biasanya keluar di asesmen semester 1?",
+      "a": "Untuk semester 1, soal biasanya berasal dari bab About Me dan Culinary and Me. Fokuskan latihan pada to be (am, is, are), have dan has, kata ganti orang, ungkapan perkenalan, simple present tense, serta kosakata makanan dan rasa. Soal bacaan pendek tentang perkenalan diri atau makanan khas daerah juga sering muncul, jadi biasakan mencari informasi rinci dalam teks."
+    },
+    {
+      "q": "Bagaimana cara cepat membedakan penggunaan is, am, dan are?",
+      "a": "Lihat subjeknya terlebih dahulu. 'I' selalu memakai 'am'. Subjek tunggal selain I dan you, seperti he, she, it, nama satu orang, atau satu benda, memakai 'is'. Subjek 'you' dan subjek jamak, termasuk gabungan seperti 'Andi and I', memakai 'are'. Setelah terbiasa, coba ubah setiap subjek menjadi kata ganti agar pilihannya lebih mudah."
+    },
+    {
+      "q": "Bagaimana cara mengerjakan soal reading dengan cepat dan tepat?",
+      "a": "Baca pertanyaannya lebih dulu, lalu cari kata kunci seperti nama, angka, waktu, atau tempat di dalam teks. Jawaban soal detail biasanya tertulis langsung, sedangkan soal kesimpulan memerlukan bukti dari beberapa kalimat. Coret pilihan yang jelas bertentangan dengan teks. Jangan menjawab berdasarkan pengetahuan pribadi jika teks menyebutkan informasi yang berbeda."
+    }
+  ]
+}

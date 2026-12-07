@@ -1,0 +1,226 @@
+{
+  "slug": "soal-ipa-kelas-9",
+  "mapel": "IPA",
+  "kelas": 9,
+  "jenjang": "SMP",
+  "title": "Soal IPA Kelas 9 + Kunci Jawaban & Rangkuman Materi",
+  "description": "20 soal IPA kelas 9 SMP Kurikulum Merdeka lengkap dengan kunci jawaban dan pembahasan, plus rangkuman materi reproduksi, pewarisan sifat, listrik, dan magnet.",
+  "intro": "Halaman ini merangkum materi IPA kelas 9 SMP Kurikulum Merdeka untuk semester 1 dan 2, mulai dari sistem reproduksi, pewarisan sifat, teknologi ramah lingkungan, listrik, hingga kemagnetan. Setiap bab dilengkapi poin penting dan contoh, lalu diuji lewat 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Sistem Reproduksi",
+      "semester": 1,
+      "ringkasan": "Reproduksi adalah kemampuan makhluk hidup menghasilkan keturunan. Pada manusia, organ reproduksi laki-laki meliputi testis yang menghasilkan sperma dan hormon testosteron, sedangkan organ reproduksi perempuan meliputi ovarium yang menghasilkan sel telur, tuba falopi, rahim (uterus), dan vagina. Pembuahan atau fertilisasi terjadi di tuba falopi, lalu zigot menempel di dinding rahim. Siklus menstruasi rata-rata 28 hari dengan ovulasi sekitar hari ke-14. Hewan dan tumbuhan dapat bereproduksi secara generatif (melibatkan sel kelamin) maupun vegetatif (tanpa sel kelamin), misalnya membelah diri, tunas, fragmentasi, umbi, rizom, dan geragih.",
+      "poin": [
+        "Sperma dibentuk di tubulus seminiferus testis; sel telur dihasilkan ovarium.",
+        "Fertilisasi pada manusia terjadi di tuba falopi (oviduk).",
+        "Reproduksi vegetatif hewan: membelah diri (Amoeba), tunas (Hydra), fragmentasi (Planaria).",
+        "Reproduksi vegetatif alami tumbuhan: umbi lapis (bawang merah), rizom (jahe), geragih (stroberi), tunas adventif (cocor bebek)."
+      ],
+      "contoh": "Jika menstruasi dimulai tanggal 1 dan siklusnya 28 hari, ovulasi diperkirakan sekitar tanggal 14 pada bulan yang sama."
+    },
+    {
+      "judul": "Pewarisan Sifat",
+      "semester": 1,
+      "ringkasan": "Pewarisan sifat adalah penurunan sifat dari induk kepada keturunannya melalui gen yang terdapat pada kromosom. Sel tubuh manusia memiliki 46 kromosom (23 pasang), terdiri atas 22 pasang autosom dan 1 pasang kromosom kelamin. Genotipe adalah susunan gen yang tidak tampak, sedangkan fenotipe adalah sifat yang tampak. Gregor Mendel menemukan bahwa persilangan monohibrid dominan penuh menghasilkan perbandingan fenotipe F2 3 : 1, sedangkan persilangan dihibrid menghasilkan 9 : 3 : 3 : 1. Pada sifat intermediet, alel tidak saling menutupi sehingga muncul sifat di antara kedua induk.",
+      "poin": [
+        "Kromosom manusia: 46 (23 pasang) = 22 pasang autosom + 1 pasang gonosom.",
+        "Monohibrid dominan penuh: fenotipe F2 3 : 1, genotipe 1 : 2 : 1.",
+        "Dihibrid dominan penuh: fenotipe F2 9 : 3 : 3 : 1.",
+        "Intermediet: fenotipe F2 1 : 2 : 1 (misalnya merah : merah muda : putih)."
+      ],
+      "contoh": "Tt × Tt menghasilkan TT, Tt, Tt, tt. Jika T (tinggi) dominan, perbandingan tinggi : pendek = 3 : 1."
+    },
+    {
+      "judul": "Teknologi Ramah Lingkungan",
+      "semester": 1,
+      "ringkasan": "Teknologi ramah lingkungan adalah teknologi yang hemat energi, mengurangi pencemaran, dan memanfaatkan sumber daya secara berkelanjutan. Sumber energi dibedakan menjadi energi tidak terbarukan, seperti batu bara, minyak bumi, dan gas alam, serta energi terbarukan, seperti cahaya matahari, angin, air, panas bumi, dan biomassa. Panel surya mengubah energi cahaya menjadi energi listrik, sedangkan pembangkit listrik tenaga air memanfaatkan energi potensial air. Biogas dihasilkan dari penguraian kotoran ternak atau sampah organik tanpa oksigen dan komponen utamanya adalah gas metana. Indonesia memiliki potensi panas bumi yang besar karena dilalui jalur gunung api.",
+      "poin": [
+        "Energi terbarukan: matahari, angin, air, panas bumi, biomassa.",
+        "Energi tidak terbarukan: batu bara, minyak bumi, gas alam.",
+        "Panel surya: energi cahaya → energi listrik.",
+        "Komponen utama biogas adalah metana (CH₄)."
+      ]
+    },
+    {
+      "judul": "Listrik",
+      "semester": 2,
+      "ringkasan": "Listrik statis berkaitan dengan muatan yang diam: muatan sejenis tolak-menolak, muatan berlawanan jenis tarik-menarik. Listrik dinamis membahas muatan yang mengalir. Kuat arus adalah banyaknya muatan yang mengalir per satuan waktu (I = Q/t). Hukum Ohm menyatakan V = I × R. Pada rangkaian seri hambatan total dijumlahkan, sedangkan pada rangkaian paralel kebalikan hambatan totalnya sama dengan jumlah kebalikan tiap hambatan. Energi listrik dihitung dengan W = P × t, dan tagihan listrik rumah dihitung dari energi dalam kWh dikali tarif per kWh.",
+      "poin": [
+        "Kuat arus: I = Q / t (ampere = coulomb per sekon).",
+        "Hukum Ohm: V = I × R.",
+        "Seri: Rtotal = R1 + R2 + …; paralel: 1/Rtotal = 1/R1 + 1/R2 + …",
+        "Energi listrik: W = P × t; 1 kWh = 1.000 W selama 1 jam."
+      ],
+      "contoh": "Lampu 50 W menyala 10 jam: W = 0,05 kW × 10 jam = 0,5 kWh."
+    },
+    {
+      "judul": "Kemagnetan",
+      "semester": 2,
+      "ringkasan": "Magnet memiliki dua kutub, yaitu kutub utara dan kutub selatan. Kutub sejenis tolak-menolak, kutub berlainan tarik-menarik. Bahan feromagnetik seperti besi, nikel, dan kobalt ditarik kuat oleh magnet. Magnet dapat dibuat dengan cara menggosok, induksi, dan mengalirkan arus listrik (elektromagnet). Kekuatan elektromagnet bertambah jika jumlah lilitan ditambah, arus diperbesar, atau diberi inti besi lunak. Perubahan medan magnet dalam kumparan menimbulkan GGL induksi; prinsip ini digunakan pada generator dan transformator. Transformator step-up menaikkan tegangan, sedangkan step-down menurunkan tegangan.",
+      "poin": [
+        "Feromagnetik: besi, nikel, kobalt.",
+        "Elektromagnet makin kuat jika lilitan ditambah, arus diperbesar, dan memakai inti besi lunak.",
+        "Transformator: Vp / Vs = Np / Ns.",
+        "Efisiensi transformator: η = (Ps / Pp) × 100%."
+      ],
+      "contoh": "Np = 100, Ns = 50, Vp = 220 V → Vs = 220 × 50/100 = 110 V (step-down)."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Sistem Reproduksi",
+      "q": "Pada manusia, pertemuan sel sperma dan sel telur (fertilisasi) normalnya terjadi di …",
+      "options": ["ovarium", "rahim (uterus)", "tuba falopi (oviduk)", "vagina"],
+      "answer": 2,
+      "pembahasan": "Sel telur yang dilepaskan ovarium bergerak ke tuba falopi, dan di sanalah pembuahan oleh sperma terjadi. Zigot kemudian menuju rahim untuk menempel. Jawaban: tuba falopi."
+    },
+    {
+      "bab": "Sistem Reproduksi",
+      "q": "Tanaman cocor bebek dapat tumbuh menjadi tanaman baru dari bagian tepi daunnya. Cara perkembangbiakan ini disebut …",
+      "options": ["umbi lapis", "tunas adventif", "geragih", "rizom"],
+      "answer": 1,
+      "pembahasan": "Tunas yang tumbuh bukan dari ketiak daun atau ujung batang, misalnya dari tepi daun cocor bebek, disebut tunas adventif. Jawaban: tunas adventif."
+    },
+    {
+      "bab": "Sistem Reproduksi",
+      "q": "Hydra berkembang biak secara vegetatif dengan cara …",
+      "options": ["fragmentasi", "membelah diri", "partenogenesis", "pembentukan tunas"],
+      "answer": 3,
+      "pembahasan": "Pada tubuh Hydra tumbuh tonjolan (tunas) yang membesar lalu lepas menjadi individu baru. Jawaban: pembentukan tunas."
+    },
+    {
+      "bab": "Sistem Reproduksi",
+      "q": "Siklus menstruasi Rani 28 hari dan hari pertama menstruasinya jatuh pada 1 Maret. Perkiraan waktu ovulasi Rani adalah sekitar tanggal …",
+      "options": ["7 Maret", "14 Maret", "21 Maret", "28 Maret"],
+      "answer": 1,
+      "pembahasan": "Pada siklus 28 hari, ovulasi terjadi sekitar hari ke-14 dihitung dari hari pertama menstruasi. Hari ke-1 = 1 Maret, maka hari ke-14 = 14 Maret."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Jumlah kromosom pada sel tubuh (sel somatis) manusia normal adalah …",
+      "options": ["23 buah", "44 buah", "46 buah", "48 buah"],
+      "answer": 2,
+      "pembahasan": "Sel tubuh manusia bersifat diploid dengan 23 pasang kromosom, yaitu 46 buah (22 pasang autosom + 1 pasang kromosom kelamin)."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Sifat yang tampak dari luar, seperti warna bunga atau tinggi batang, disebut …",
+      "options": ["genotipe", "alel", "gamet", "fenotipe"],
+      "answer": 3,
+      "pembahasan": "Fenotipe adalah sifat yang tampak, sedangkan genotipe adalah susunan gen yang tidak tampak. Jawaban: fenotipe."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Kacang ercis batang tinggi (T) dominan terhadap batang pendek (t). Jika Tt disilangkan dengan Tt, persentase keturunan berbatang pendek adalah …",
+      "options": ["25%", "50%", "75%", "100%"],
+      "answer": 0,
+      "pembahasan": "Tt × Tt menghasilkan TT : Tt : tt = 1 : 2 : 1. Batang pendek hanya tt, yaitu 1 dari 4 = 25%."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Persilangan dihibrid BbKk × BbKk (dominan penuh) menghasilkan 160 tanaman F2. Jumlah tanaman yang berfenotipe resesif untuk kedua sifat adalah …",
+      "options": ["90", "30", "10", "60"],
+      "answer": 2,
+      "pembahasan": "Perbandingan fenotipe F2 dihibrid adalah 9 : 3 : 3 : 1 (total 16). Resesif ganda = 1/16 × 160 = 10 tanaman."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Bunga merah (MM) disilangkan dengan bunga putih (mm) dan menghasilkan F1 berwarna merah muda (intermediet). Jika F1 disilangkan sesamanya, perbandingan fenotipe F2 merah : merah muda : putih adalah …",
+      "options": ["3 : 0 : 1", "1 : 2 : 1", "9 : 6 : 1", "1 : 1 : 0"],
+      "answer": 1,
+      "pembahasan": "Mm × Mm menghasilkan MM : Mm : mm = 1 : 2 : 1. Karena intermediet, Mm tampak merah muda, sehingga merah : merah muda : putih = 1 : 2 : 1."
+    },
+    {
+      "bab": "Teknologi Ramah Lingkungan",
+      "q": "Gas yang menjadi komponen utama biogas dari kotoran ternak adalah …",
+      "options": ["karbon dioksida", "metana", "nitrogen", "oksigen"],
+      "answer": 1,
+      "pembahasan": "Penguraian bahan organik tanpa oksigen oleh bakteri menghasilkan biogas yang sebagian besar berupa metana (CH₄) dan dapat dibakar. Jawaban: metana."
+    },
+    {
+      "bab": "Teknologi Ramah Lingkungan",
+      "q": "Perubahan energi yang terjadi pada panel surya adalah …",
+      "options": ["energi listrik → energi cahaya", "energi kimia → energi listrik", "energi cahaya → energi listrik", "energi gerak → energi listrik"],
+      "answer": 2,
+      "pembahasan": "Sel surya menyerap cahaya matahari dan mengubahnya langsung menjadi energi listrik. Jawaban: energi cahaya → energi listrik."
+    },
+    {
+      "bab": "Teknologi Ramah Lingkungan",
+      "q": "Sebuah desa di daerah pegunungan vulkanik ingin membangun pembangkit listrik yang terbarukan dan dapat beroperasi siang-malam tanpa bergantung cuaca. Pilihan yang paling tepat adalah …",
+      "options": ["PLTU batu bara", "PLTS (tenaga surya)", "PLTB (tenaga angin)", "PLTP (panas bumi)"],
+      "answer": 3,
+      "pembahasan": "Daerah vulkanik memiliki sumber panas bumi yang tersedia terus-menerus. PLTS dan PLTB bergantung pada cuaca, sedangkan PLTU batu bara tidak terbarukan. Jawaban: PLTP."
+    },
+    {
+      "bab": "Listrik",
+      "q": "Sebuah hambatan 4 Ω dihubungkan dengan sumber tegangan 12 V. Kuat arus yang mengalir adalah …",
+      "options": ["48 A", "3 A", "8 A", "0,33 A"],
+      "answer": 1,
+      "pembahasan": "I = V / R = 12 V / 4 Ω = 3 A."
+    },
+    {
+      "bab": "Listrik",
+      "q": "Muatan listrik sebesar 120 C mengalir melalui kawat selama 1 menit. Kuat arus listriknya adalah …",
+      "options": ["2 A", "0,5 A", "120 A", "7.200 A"],
+      "answer": 0,
+      "pembahasan": "t = 1 menit = 60 s. I = Q / t = 120 C / 60 s = 2 A."
+    },
+    {
+      "bab": "Listrik",
+      "q": "Dua hambatan 6 Ω dan 3 Ω disusun paralel. Hambatan penggantinya adalah …",
+      "options": ["9 Ω", "4,5 Ω", "0,5 Ω", "2 Ω"],
+      "answer": 3,
+      "pembahasan": "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, sehingga R = 6/3 = 2 Ω."
+    },
+    {
+      "bab": "Listrik",
+      "q": "Sebuah TV 100 W menyala 5 jam setiap hari. Jika tarif listrik Rp1.500 per kWh, biaya pemakaian TV selama 30 hari adalah …",
+      "options": ["Rp15.000", "Rp45.000", "Rp22.500", "Rp225.000"],
+      "answer": 2,
+      "pembahasan": "W = 0,1 kW × 5 jam × 30 hari = 15 kWh. Biaya = 15 × Rp1.500 = Rp22.500."
+    },
+    {
+      "bab": "Kemagnetan",
+      "q": "Bahan berikut yang dapat ditarik kuat oleh magnet (feromagnetik) adalah …",
+      "options": ["aluminium", "tembaga", "nikel", "kayu"],
+      "answer": 2,
+      "pembahasan": "Bahan feromagnetik adalah besi, nikel, dan kobalt. Aluminium hanya sangat lemah tertarik, tembaga dan kayu tidak tertarik. Jawaban: nikel."
+    },
+    {
+      "bab": "Kemagnetan",
+      "q": "Cara yang tepat untuk memperbesar kekuatan sebuah elektromagnet adalah …",
+      "options": ["mengurangi jumlah lilitan", "menambah jumlah lilitan kumparan", "memperkecil kuat arus", "mengganti inti besi dengan kayu"],
+      "answer": 1,
+      "pembahasan": "Kekuatan elektromagnet bertambah jika lilitan ditambah, arus diperbesar, atau memakai inti besi lunak. Jawaban: menambah jumlah lilitan kumparan."
+    },
+    {
+      "bab": "Kemagnetan",
+      "q": "Sebuah transformator memiliki 200 lilitan primer dan 1.000 lilitan sekunder. Jika tegangan primernya 220 V, tegangan sekundernya adalah …",
+      "options": ["1.100 V", "44 V", "220 V", "2.200 V"],
+      "answer": 0,
+      "pembahasan": "Vs = Vp × Ns / Np = 220 × 1.000 / 200 = 1.100 V. Karena tegangan naik, trafo ini jenis step-up."
+    },
+    {
+      "bab": "Kemagnetan",
+      "q": "Sebuah transformator menerima daya primer 200 W dan menghasilkan daya sekunder 160 W. Efisiensi transformator tersebut adalah …",
+      "options": ["20%", "125%", "160%", "80%"],
+      "answer": 3,
+      "pembahasan": "η = (Ps / Pp) × 100% = (160 / 200) × 100% = 80%. Sisa 40 W hilang, misalnya menjadi panas."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang biasanya keluar di Sumatif Akhir Semester (SAS) IPA kelas 9 semester 1?",
+      "a": "Umumnya SAS semester 1 mencakup sistem reproduksi, pewarisan sifat, dan teknologi ramah lingkungan. Urutan dan cakupan bisa sedikit berbeda antarsekolah karena guru menyusun alur tujuan pembelajaran sendiri, jadi cek kisi-kisi dari gurumu. Perbanyak latihan soal persilangan Mendel karena materi ini sering muncul dalam bentuk hitungan perbandingan."
+    },
+    {
+      "q": "Bagaimana cara cepat mengerjakan soal persilangan dihibrid?",
+      "a": "Hafalkan pola fenotipe F2 dihibrid dominan penuh, yaitu 9 : 3 : 3 : 1 dengan total 16. Untuk mencari jumlah keturunan tertentu, kalikan pecahannya dengan jumlah total keturunan. Contohnya resesif ganda = 1/16 dari total. Jika soal meminta genotipe tertentu, buat papan catur (diagram Punnett) 4 × 4 agar tidak ada kombinasi yang terlewat."
+    },
+    {
+      "q": "Rumus listrik apa saja yang wajib dihafal untuk kelas 9?",
+      "a": "Rumus inti yang paling sering keluar adalah I = Q/t, hukum Ohm V = I × R, hambatan seri dan paralel, energi W = P × t, serta biaya listrik = kWh × tarif. Untuk bab kemagnetan, tambahkan rumus transformator Vp/Vs = Np/Ns dan efisiensi η = Ps/Pp × 100%. Selalu perhatikan satuan, misalnya ubah menit ke sekon dan watt ke kilowatt."
+    }
+  ]
+}

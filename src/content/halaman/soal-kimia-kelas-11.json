@@ -1,0 +1,248 @@
+{
+  "slug": "soal-kimia-kelas-11",
+  "mapel": "Kimia",
+  "kelas": 11,
+  "jenjang": "SMA",
+  "title": "Soal Kimia Kelas 11 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Kimia kelas 11 Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum materi Kimia kelas 11 SMA Kurikulum Merdeka untuk semester 1 dan 2, mulai dari struktur atom, ikatan kimia, dan stoikiometri hingga termokimia, laju reaksi, dan kesetimbangan kimia. Setiap bab dilengkapi poin penting, contoh soal, dan latihan pilihan ganda beserta pembahasannya.",
+  "bab": [
+    {
+      "judul": "Struktur Atom dan Sistem Periodik Unsur",
+      "semester": 1,
+      "ringkasan": "Model atom mekanika kuantum menggambarkan elektron berada dalam orbital, yaitu daerah dengan peluang terbesar menemukan elektron. Posisi elektron dijelaskan dengan empat bilangan kuantum: utama (n), azimut (l), magnetik (m), dan spin (s). Pengisian elektron ke orbital mengikuti aturan Aufbau (dari energi terendah), larangan Pauli (tidak ada dua elektron dengan keempat bilangan kuantum sama), dan kaidah Hund (orbital setingkat diisi satu per satu dulu). Dari konfigurasi elektron kita dapat menentukan periode dan golongan unsur dalam sistem periodik, serta memperkirakan sifat periodik seperti jari-jari atom, energi ionisasi, afinitas elektron, dan keelektronegatifan.",
+      "poin": [
+        "Urutan Aufbau: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p …",
+        "Nilai l: s = 0, p = 1, d = 2, f = 3; m bernilai dari -l sampai +l",
+        "Periode = nilai n terbesar; golongan A ditentukan oleh jumlah elektron valensi di subkulit s dan p",
+        "Dalam satu periode (kiri ke kanan) jari-jari atom mengecil, energi ionisasi dan keelektronegatifan cenderung naik",
+        "Dalam satu golongan (atas ke bawah) jari-jari atom membesar, energi ionisasi mengecil"
+      ],
+      "contoh": "Konfigurasi ₂₀Ca = [Ar] 4s². Nilai n terbesar 4 dan elektron valensi 2 di subkulit s, jadi Ca berada di periode 4, golongan IIA."
+    },
+    {
+      "judul": "Ikatan Kimia dan Bentuk Molekul",
+      "semester": 1,
+      "ringkasan": "Atom-atom berikatan agar lebih stabil, misalnya melalui ikatan ion (serah terima elektron), ikatan kovalen (pemakaian bersama pasangan elektron), atau ikatan logam. Bentuk molekul kovalen dapat diramalkan dengan teori VSEPR: pasangan elektron di sekitar atom pusat, baik pasangan elektron ikatan (PEI) maupun pasangan elektron bebas (PEB), saling tolak sehingga mengambil posisi sejauh mungkin. Notasi AXₙEₘ membantu menentukan bentuk molekul. Selain ikatan di dalam molekul, ada gaya antarmolekul seperti gaya London, gaya dipol-dipol, dan ikatan hidrogen yang memengaruhi titik didih serta kelarutan zat.",
+      "poin": [
+        "AX₄ = tetrahedral, AX₃E = piramida trigonal, AX₂E₂ = bentuk V",
+        "AX₆ = oktahedral, AX₄E₂ = segi empat datar",
+        "PEB menolak lebih kuat daripada PEI sehingga sudut ikatan mengecil",
+        "Ikatan hidrogen terjadi antara H dengan atom F, O, atau N dari molekul lain",
+        "Urutan kekuatan: ikatan hidrogen > dipol-dipol > gaya London (untuk molekul berukuran mirip)"
+      ],
+      "contoh": "H₂O: atom pusat O punya 2 PEI dan 2 PEB (AX₂E₂), sehingga bentuk molekulnya bentuk V dengan sudut sekitar 104,5°."
+    },
+    {
+      "judul": "Stoikiometri",
+      "semester": 1,
+      "ringkasan": "Stoikiometri mempelajari hubungan kuantitatif zat-zat dalam reaksi kimia. Satuan jumlah zat adalah mol, yang menghubungkan massa, jumlah partikel, dan volume gas. Satu mol berisi 6,02 × 10²³ partikel (bilangan Avogadro). Massa satu mol zat sama dengan Ar atau Mr dalam gram, dan pada keadaan STP (0 °C, 1 atm) satu mol gas bervolume 22,4 liter. Koefisien reaksi yang setara menunjukkan perbandingan mol zat yang bereaksi. Jika jumlah pereaksi tidak sebanding, pereaksi yang habis lebih dulu disebut pereaksi pembatas dan menentukan jumlah produk.",
+      "poin": [
+        "n = massa / Mr",
+        "Jumlah partikel = n × 6,02 × 10²³",
+        "Volume gas STP = n × 22,4 L",
+        "Perbandingan koefisien = perbandingan mol",
+        "Pereaksi pembatas: bandingkan mol ÷ koefisien, nilai terkecil yang habis lebih dulu"
+      ],
+      "contoh": "Massa 0,5 mol NaOH (Mr = 40) adalah 0,5 × 40 = 20 gram."
+    },
+    {
+      "judul": "Termokimia",
+      "semester": 2,
+      "ringkasan": "Termokimia mempelajari perubahan kalor yang menyertai reaksi kimia. Perubahan entalpi (ΔH) adalah kalor yang diserap atau dilepas sistem pada tekanan tetap. Reaksi eksoterm melepas kalor ke lingkungan sehingga ΔH bernilai negatif, sedangkan reaksi endoterm menyerap kalor dari lingkungan sehingga ΔH positif. Nilai ΔH dapat ditentukan melalui percobaan kalorimeter, hukum Hess (penjumlahan reaksi bertahap), data entalpi pembentukan standar, atau data energi ikatan rata-rata. Konsep ini penting untuk memahami bahan bakar, makanan, dan proses industri.",
+      "poin": [
+        "Kalorimeter: q = m × c × ΔT, lalu ΔH = -q / n",
+        "Eksoterm: ΔH < 0; endoterm: ΔH > 0",
+        "Hukum Hess: ΔH reaksi tidak bergantung pada jalannya reaksi",
+        "ΔH = Σ energi ikatan pereaksi - Σ energi ikatan produk",
+        "ΔH = Σ ΔHf° produk - Σ ΔHf° pereaksi"
+      ],
+      "contoh": "Jika reaksi dibalik, tanda ΔH ikut dibalik; jika koefisien dikali 2, nilai ΔH juga dikali 2."
+    },
+    {
+      "judul": "Laju Reaksi",
+      "semester": 2,
+      "ringkasan": "Laju reaksi adalah perubahan konsentrasi pereaksi atau produk per satuan waktu. Menurut teori tumbukan, reaksi terjadi jika partikel bertumbukan dengan arah yang tepat dan energi yang cukup untuk melampaui energi aktivasi. Faktor yang memengaruhi laju reaksi adalah konsentrasi, luas permukaan sentuh, suhu, dan katalis. Hubungan laju dengan konsentrasi dinyatakan dalam persamaan laju v = k[A]ˣ[B]ʸ, dengan x dan y adalah orde reaksi yang ditentukan dari data percobaan, bukan dari koefisien reaksi.",
+      "poin": [
+        "v = k[A]ˣ[B]ʸ; orde total = x + y",
+        "Orde ditentukan dengan membandingkan dua percobaan yang salah satu konsentrasinya tetap",
+        "Katalis mempercepat reaksi dengan menurunkan energi aktivasi dan tidak mengubah ΔH",
+        "Jika laju naik 2 kali tiap kenaikan 10 °C, maka v₂ = v₁ × 2^(ΔT/10)"
+      ],
+      "contoh": "Jika [A] dinaikkan 3 kali dan laju naik 9 kali, maka 3ˣ = 9 sehingga orde terhadap A adalah 2."
+    },
+    {
+      "judul": "Kesetimbangan Kimia",
+      "semester": 2,
+      "ringkasan": "Kesetimbangan kimia terjadi pada reaksi bolak-balik ketika laju reaksi maju sama dengan laju reaksi balik, sehingga konsentrasi zat tidak lagi berubah meskipun reaksi tetap berlangsung (kesetimbangan dinamis). Keadaan ini dinyatakan dengan tetapan kesetimbangan Kc (berdasarkan konsentrasi) atau Kp (berdasarkan tekanan parsial gas). Zat padat dan cairan murni tidak dimasukkan ke dalam rumus K. Menurut asas Le Chatelier, jika sistem kesetimbangan diberi gangguan berupa perubahan konsentrasi, suhu, tekanan, atau volume, sistem akan bergeser untuk mengurangi pengaruh gangguan tersebut.",
+      "poin": [
+        "Untuk aA + bB ⇌ cC + dD: Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)",
+        "Tekanan diperbesar → bergeser ke jumlah koefisien gas yang lebih kecil",
+        "Suhu dinaikkan → bergeser ke arah reaksi endoterm",
+        "Konsentrasi suatu zat ditambah → bergeser menjauhi zat tersebut",
+        "Katalis tidak menggeser kesetimbangan, hanya mempercepat tercapainya"
+      ],
+      "contoh": "Pada 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), memperbesar tekanan menggeser kesetimbangan ke kanan karena jumlah koefisien gas di kanan (2) lebih kecil daripada di kiri (3)."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Struktur Atom dan Sistem Periodik Unsur",
+      "q": "Konfigurasi elektron yang tepat untuk atom ₁₉K adalah …",
+      "options": ["[Ar] 4s¹", "[Ar] 3d¹", "[Ne] 3s² 3p⁶ 3d¹", "[Ar] 4s²"],
+      "answer": 0,
+      "pembahasan": "K memiliki 19 elektron. Setelah [Ar] (18 elektron), elektron ke-19 mengisi 4s karena energinya lebih rendah daripada 3d. Jawaban: [Ar] 4s¹."
+    },
+    {
+      "bab": "Struktur Atom dan Sistem Periodik Unsur",
+      "q": "Unsur ₃₅Br dalam sistem periodik terletak pada …",
+      "options": ["Periode 3, golongan VIIA", "Periode 4, golongan VA", "Periode 4, golongan VIIA", "Periode 5, golongan VIIA"],
+      "answer": 2,
+      "pembahasan": "₃₅Br = [Ar] 3d¹⁰ 4s² 4p⁵. Nilai n terbesar 4 (periode 4) dan elektron valensi 4s² 4p⁵ = 7 (golongan VIIA)."
+    },
+    {
+      "bab": "Struktur Atom dan Sistem Periodik Unsur",
+      "q": "Harga keempat bilangan kuantum elektron terakhir atom ₁₇Cl adalah …",
+      "options": ["n = 3, l = 1, m = +1, s = +½", "n = 3, l = 1, m = 0, s = -½", "n = 3, l = 2, m = 0, s = -½", "n = 3, l = 0, m = 0, s = +½"],
+      "answer": 1,
+      "pembahasan": "₁₇Cl = [Ne] 3s² 3p⁵. Pada 3p (m = -1, 0, +1) tiga elektron pertama terisi spin ke atas, lalu elektron ke-4 di m = -1 dan elektron ke-5 di m = 0 dengan spin ke bawah. Jadi n = 3, l = 1, m = 0, s = -½."
+    },
+    {
+      "bab": "Struktur Atom dan Sistem Periodik Unsur",
+      "q": "Dalam satu golongan, dari atas ke bawah, energi ionisasi unsur cenderung …",
+      "options": ["semakin besar", "tetap", "semakin kecil", "naik lalu turun secara teratur"],
+      "answer": 2,
+      "pembahasan": "Dari atas ke bawah jumlah kulit bertambah sehingga elektron terluar makin jauh dari inti dan makin mudah dilepas. Akibatnya energi ionisasi semakin kecil."
+    },
+    {
+      "bab": "Ikatan Kimia dan Bentuk Molekul",
+      "q": "Titik didih H₂O (100 °C) jauh lebih tinggi daripada H₂S (sekitar -60 °C), padahal Mr H₂O lebih kecil. Penyebab utamanya adalah …",
+      "options": ["Gaya London pada H₂O lebih kuat", "Terdapat ikatan hidrogen antarmolekul H₂O", "H₂O merupakan senyawa ion", "Molekul H₂O berbentuk linear"],
+      "answer": 1,
+      "pembahasan": "Atom O sangat elektronegatif sehingga antarmolekul H₂O terbentuk ikatan hidrogen yang kuat. Pada H₂S ikatan hidrogen tidak signifikan, jadi titik didihnya jauh lebih rendah."
+    },
+    {
+      "bab": "Ikatan Kimia dan Bentuk Molekul",
+      "q": "Bentuk molekul NH₃ (nomor atom N = 7, H = 1) adalah …",
+      "options": ["Segitiga datar", "Tetrahedral", "Bentuk V", "Piramida trigonal"],
+      "answer": 3,
+      "pembahasan": "N punya 5 elektron valensi: 3 dipakai untuk berikatan dengan H dan 2 sisanya membentuk 1 PEB. Notasi AX₃E memberi bentuk piramida trigonal."
+    },
+    {
+      "bab": "Ikatan Kimia dan Bentuk Molekul",
+      "q": "Atom Xe (golongan VIIIA, 8 elektron valensi) membentuk senyawa XeF₄. Bentuk molekul XeF₄ adalah …",
+      "options": ["Tetrahedral", "Jungkat-jungkit", "Segi empat datar", "Oktahedral"],
+      "answer": 2,
+      "pembahasan": "Dari 8 elektron valensi Xe, 4 dipakai untuk 4 ikatan Xe–F, sisanya 4 elektron = 2 PEB. Total 6 pasang elektron dengan notasi AX₄E₂, sehingga bentuknya segi empat datar."
+    },
+    {
+      "bab": "Stoikiometri",
+      "q": "Jumlah mol dari 11 gram gas CO₂ (Ar C = 12, O = 16) adalah …",
+      "options": ["0,25 mol", "0,5 mol", "2,5 mol", "4 mol"],
+      "answer": 0,
+      "pembahasan": "Mr CO₂ = 12 + 2(16) = 44. n = 11 / 44 = 0,25 mol."
+    },
+    {
+      "bab": "Stoikiometri",
+      "q": "Volume 0,5 mol gas oksigen pada keadaan standar (STP) adalah …",
+      "options": ["5,6 L", "22,4 L", "11,2 L", "44,8 L"],
+      "answer": 2,
+      "pembahasan": "Pada STP, 1 mol gas = 22,4 L. V = 0,5 × 22,4 = 11,2 L."
+    },
+    {
+      "bab": "Stoikiometri",
+      "q": "Sebanyak 4 gram gas H₂ direaksikan dengan 16 gram gas O₂ menurut reaksi 2H₂ + O₂ → 2H₂O (Ar H = 1, O = 16). Massa air maksimum yang terbentuk adalah …",
+      "options": ["9 gram", "18 gram", "36 gram", "20 gram"],
+      "answer": 1,
+      "pembahasan": "n H₂ = 4/2 = 2 mol, n O₂ = 16/32 = 0,5 mol. Mol ÷ koefisien: H₂ = 1, O₂ = 0,5, jadi O₂ pereaksi pembatas. H₂O = 2 × 0,5 = 1 mol = 1 × 18 = 18 gram."
+    },
+    {
+      "bab": "Termokimia",
+      "q": "Ciri reaksi eksoterm adalah …",
+      "options": ["Sistem menyerap kalor dan ΔH > 0", "Sistem melepas kalor dan ΔH < 0", "Suhu lingkungan menjadi turun", "Entalpi produk lebih besar daripada entalpi pereaksi"],
+      "answer": 1,
+      "pembahasan": "Pada reaksi eksoterm, sistem melepas kalor ke lingkungan sehingga suhu lingkungan naik dan entalpi produk lebih kecil daripada pereaksi, maka ΔH < 0."
+    },
+    {
+      "bab": "Termokimia",
+      "q": "Dalam sebuah kalorimeter, 100 gram air mengalami kenaikan suhu sebesar 5 °C. Jika kalor jenis air 4,2 J/g °C, kalor yang diserap air adalah …",
+      "options": ["21 kJ", "0,21 kJ", "210 kJ", "2,1 kJ"],
+      "answer": 3,
+      "pembahasan": "q = m × c × ΔT = 100 × 4,2 × 5 = 2.100 J = 2,1 kJ."
+    },
+    {
+      "bab": "Termokimia",
+      "q": "Diketahui: C(s) + O₂(g) → CO₂(g) ΔH = -394 kJ dan CO(g) + ½O₂(g) → CO₂(g) ΔH = -283 kJ. Nilai ΔH untuk reaksi C(s) + ½O₂(g) → CO(g) adalah …",
+      "options": ["+111 kJ", "-677 kJ", "-111 kJ", "-283 kJ"],
+      "answer": 2,
+      "pembahasan": "Reaksi pertama tetap, reaksi kedua dibalik (ΔH = +283 kJ). Jumlahkan: C + ½O₂ → CO dengan ΔH = -394 + 283 = -111 kJ."
+    },
+    {
+      "bab": "Termokimia",
+      "q": "Diketahui energi ikatan rata-rata H–H = 436 kJ/mol, Cl–Cl = 243 kJ/mol, dan H–Cl = 432 kJ/mol. Nilai ΔH reaksi H₂(g) + Cl₂(g) → 2HCl(g) adalah …",
+      "options": ["-185 kJ", "+185 kJ", "-247 kJ", "-864 kJ"],
+      "answer": 0,
+      "pembahasan": "ΔH = (energi ikatan yang diputus) - (energi ikatan yang dibentuk) = (436 + 243) - (2 × 432) = 679 - 864 = -185 kJ."
+    },
+    {
+      "bab": "Laju Reaksi",
+      "q": "Katalis dapat mempercepat laju reaksi karena …",
+      "options": ["Menambah konsentrasi pereaksi", "Mengubah nilai ΔH reaksi", "Menaikkan energi aktivasi", "Menurunkan energi aktivasi"],
+      "answer": 3,
+      "pembahasan": "Katalis menyediakan jalur reaksi lain dengan energi aktivasi lebih rendah sehingga lebih banyak tumbukan yang efektif. Katalis tidak mengubah ΔH."
+    },
+    {
+      "bab": "Laju Reaksi",
+      "q": "Laju suatu reaksi menjadi 2 kali lebih cepat setiap kenaikan suhu 10 °C. Jika suhu dinaikkan dari 20 °C menjadi 50 °C, laju reaksinya menjadi …",
+      "options": ["8 kali semula", "3 kali semula", "6 kali semula", "16 kali semula"],
+      "answer": 0,
+      "pembahasan": "Kenaikan suhu 30 °C = 3 kali kenaikan 10 °C. Laju = 2³ = 8 kali semula."
+    },
+    {
+      "bab": "Laju Reaksi",
+      "q": "Data percobaan reaksi A + B → C: (1) [A] = 0,1 M, [B] = 0,1 M, v = 2 M/s; (2) [A] = 0,2 M, [B] = 0,1 M, v = 8 M/s; (3) [A] = 0,1 M, [B] = 0,2 M, v = 4 M/s. Orde reaksi total adalah …",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2,
+      "pembahasan": "Percobaan 1 dan 2 ([B] tetap): [A] naik 2 kali, v naik 4 kali → 2ˣ = 4, x = 2. Percobaan 1 dan 3 ([A] tetap): [B] naik 2 kali, v naik 2 kali → y = 1. Orde total = 2 + 1 = 3."
+    },
+    {
+      "bab": "Kesetimbangan Kimia",
+      "q": "Rumus tetapan kesetimbangan Kc untuk reaksi N₂(g) + 3H₂(g) ⇌ 2NH₃(g) adalah …",
+      "options": ["[N₂][H₂]³ / [NH₃]²", "[NH₃]² / ([N₂][H₂]³)", "[NH₃] / ([N₂][H₂])", "2[NH₃] / ([N₂] × 3[H₂])"],
+      "answer": 1,
+      "pembahasan": "Kc = konsentrasi produk dipangkatkan koefisiennya dibagi konsentrasi pereaksi dipangkatkan koefisiennya: Kc = [NH₃]² / ([N₂][H₂]³)."
+    },
+    {
+      "bab": "Kesetimbangan Kimia",
+      "q": "Pada reaksi N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = -92 kJ, cara yang tepat untuk memperbanyak hasil NH₃ adalah …",
+      "options": ["Memperbesar tekanan", "Menaikkan suhu", "Menurunkan tekanan", "Mengurangi konsentrasi N₂"],
+      "answer": 0,
+      "pembahasan": "Jumlah koefisien gas kiri 4 dan kanan 2. Tekanan diperbesar menggeser kesetimbangan ke jumlah koefisien yang lebih kecil, yaitu ke kanan (NH₃). Menaikkan suhu justru menggeser ke arah endoterm (kiri)."
+    },
+    {
+      "bab": "Kesetimbangan Kimia",
+      "q": "Dalam wadah 2 liter, pada keadaan setimbang reaksi H₂(g) + I₂(g) ⇌ 2HI(g) terdapat 0,2 mol H₂, 0,2 mol I₂, dan 1,6 mol HI. Nilai Kc reaksi tersebut adalah …",
+      "options": ["16", "32", "40", "64"],
+      "answer": 3,
+      "pembahasan": "[H₂] = [I₂] = 0,2/2 = 0,1 M; [HI] = 1,6/2 = 0,8 M. Kc = (0,8)² / (0,1 × 0,1) = 0,64 / 0,01 = 64."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang biasanya keluar di ujian semester 1 Kimia kelas 11?",
+      "a": "Pada semester 1 umumnya diujikan struktur atom (bilangan kuantum dan konfigurasi elektron), letak unsur dalam sistem periodik, ikatan kimia, bentuk molekul dengan teori VSEPR, gaya antarmolekul, serta stoikiometri. Urutan dan cakupan bisa sedikit berbeda antarsekolah, jadi cocokkan dengan kisi-kisi dari guru. Fokuskan latihan pada konfigurasi elektron dan perhitungan mol karena keduanya menjadi dasar bab-bab berikutnya."
+    },
+    {
+      "q": "Bagaimana cara cepat menentukan bentuk molekul?",
+      "a": "Tentukan atom pusat, hitung elektron valensinya, lalu kurangi dengan elektron yang dipakai untuk berikatan. Sisa elektron dibagi dua untuk mendapatkan jumlah pasangan elektron bebas (PEB). Tulis notasi AXₙEₘ, dengan n jumlah atom yang terikat dan m jumlah PEB. Setelah itu cocokkan dengan tabel VSEPR, misalnya AX₃E piramida trigonal dan AX₂E₂ bentuk V. Hafalkan sekitar sepuluh notasi yang paling sering muncul."
+    },
+    {
+      "q": "Apa bedanya menghitung ΔH dengan hukum Hess dan dengan energi ikatan?",
+      "a": "Hukum Hess dipakai jika soal memberi beberapa reaksi beserta ΔH-nya; reaksi-reaksi itu dibalik atau dikalikan lalu dijumlahkan hingga menjadi reaksi yang ditanyakan. Energi ikatan dipakai jika soal memberi data energi ikatan rata-rata; rumusnya energi ikatan yang diputus dikurangi energi ikatan yang dibentuk. Perhatikan tanda: dengan energi ikatan, reaksi eksoterm akan menghasilkan nilai ΔH negatif."
+    },
+    {
+      "q": "Bagaimana cara belajar Kimia kelas 11 supaya tidak tertinggal?",
+      "a": "Pahami konsep mol terlebih dahulu karena hampir semua hitungan termokimia, laju reaksi, dan kesetimbangan memakainya. Buat ringkasan rumus per bab, lalu kerjakan soal bertahap dari yang mudah ke HOTS. Setiap kali salah, baca pembahasannya dan catat letak kesalahan, misalnya lupa membalik tanda ΔH atau salah memangkatkan koefisien di Kc. Latihan rutin 20–30 menit sehari lebih efektif daripada belajar semalaman sebelum ujian."
+    }
+  ]
+}

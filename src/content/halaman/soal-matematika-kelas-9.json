@@ -1,0 +1,343 @@
+{
+  "slug": "soal-matematika-kelas-9",
+  "mapel": "Matematika",
+  "kelas": 9,
+  "jenjang": "SMP",
+  "title": "Soal Matematika Kelas 9 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Matematika kelas 9 Kurikulum Merdeka dengan kunci jawaban, pembahasan lengkap, dan rangkuman materi dari bentuk akar hingga peluang.",
+  "intro": "Halaman ini merangkum materi Matematika kelas 9 SMP Kurikulum Merdeka semester 1 dan 2: bilangan berpangkat dan bentuk akar, persamaan dan fungsi kuadrat, transformasi geometri, kesebangunan, bangun ruang sisi lengkung, dan peluang. Pelajari ringkasan setiap bab, lalu uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Bilangan Berpangkat dan Bentuk Akar",
+      "semester": 1,
+      "ringkasan": "Bab ini memperdalam bilangan berpangkat bulat dan memperkenalkan pangkat pecahan serta bentuk akar. Bentuk akar adalah akar dari bilangan yang hasilnya bukan bilangan rasional, misalnya √2 atau √3. Pangkat pecahan berhubungan langsung dengan akar, karena a pangkat 1/n sama dengan akar pangkat n dari a. Bentuk akar dapat disederhanakan dengan memfaktorkan bilangan di dalam akar menjadi perkalian bilangan kuadrat sempurna. Bentuk akar sejenis dapat dijumlahkan atau dikurangkan. Jika ada pecahan dengan penyebut bentuk akar, penyebut tersebut dapat dirasionalkan dengan mengalikan bentuk sekawannya sehingga penyebut menjadi bilangan rasional.",
+      "poin": [
+        "a^(m/n) = ⁿ√(aᵐ)",
+        "√(ab) = √a × √b, contoh √50 = √25 × √2 = 5√2",
+        "p√a + q√a = (p + q)√a",
+        "a/(b - √c) dikali (b + √c)/(b + √c) untuk merasionalkan"
+      ],
+      "contoh": "√18 + √8 = 3√2 + 2√2 = 5√2."
+    },
+    {
+      "judul": "Persamaan dan Fungsi Kuadrat",
+      "semester": 1,
+      "ringkasan": "Persamaan kuadrat adalah persamaan berbentuk ax² + bx + c = 0 dengan a ≠ 0. Akar-akarnya dapat dicari dengan pemfaktoran, melengkapkan kuadrat sempurna, atau rumus kuadratik (rumus abc). Nilai diskriminan D = b² - 4ac menentukan jenis akar: D > 0 dua akar real berbeda, D = 0 dua akar kembar, dan D < 0 tidak memiliki akar real. Fungsi kuadrat f(x) = ax² + bx + c memiliki grafik berbentuk parabola. Parabola terbuka ke atas jika a > 0 dan ke bawah jika a < 0. Titik puncak parabola sering dipakai untuk menyelesaikan masalah nilai maksimum atau minimum, misalnya tinggi maksimum benda yang dilempar.",
+      "poin": [
+        "Rumus abc: x = (-b ± √D)/(2a)",
+        "Diskriminan: D = b² - 4ac",
+        "Sumbu simetri: x = -b/(2a)",
+        "Titik puncak: (-b/(2a), f(-b/(2a)))"
+      ],
+      "contoh": "x² - 7x + 10 = 0 → (x - 2)(x - 5) = 0 → x = 2 atau x = 5."
+    },
+    {
+      "judul": "Transformasi Geometri",
+      "semester": 1,
+      "ringkasan": "Transformasi geometri adalah perubahan posisi atau ukuran suatu bangun pada bidang koordinat. Ada empat jenis transformasi yang dipelajari: translasi (pergeseran), refleksi (pencerminan), rotasi (perputaran), dan dilatasi (perkalian atau perbesaran). Translasi, refleksi, dan rotasi tidak mengubah bentuk maupun ukuran bangun, sedangkan dilatasi mengubah ukuran tetapi bentuknya tetap sebangun. Setiap transformasi memiliki aturan koordinat yang jelas sehingga bayangan suatu titik dapat dihitung tanpa menggambar. Jika dua transformasi dilakukan berturut-turut, kerjakan transformasi pertama terlebih dahulu, lalu gunakan hasilnya sebagai titik awal transformasi kedua.",
+      "poin": [
+        "Translasi (a, b): (x, y) → (x + a, y + b)",
+        "Refleksi sumbu-x: (x, -y); sumbu-y: (-x, y); garis y = x: (y, x)",
+        "Rotasi 90° berlawanan jarum jam pusat O: (x, y) → (-y, x)",
+        "Dilatasi faktor k pusat O: (x, y) → (kx, ky)"
+      ],
+      "contoh": "Titik (3, 1) dicerminkan terhadap sumbu-x menjadi (3, -1)."
+    },
+    {
+      "judul": "Kesebangunan dan Kekongruenan",
+      "semester": 2,
+      "ringkasan": "Dua bangun dikatakan sebangun jika sudut-sudut yang bersesuaian sama besar dan perbandingan sisi-sisi yang bersesuaian senilai. Dua bangun dikatakan kongruen jika bentuk dan ukurannya sama persis, sehingga sudut dan sisi yang bersesuaian sama besar. Pada segitiga, syarat kesebangunan dapat dicek dengan tiga cara: perbandingan ketiga sisi senilai, dua sudut bersesuaian sama besar, atau dua sisi sebanding dan sudut apitnya sama. Kesebangunan banyak dipakai untuk mengukur benda tinggi melalui bayangannya, membaca skala pada denah atau maket, dan menyelesaikan masalah bingkai foto yang sebangun dengan fotonya.",
+      "poin": [
+        "Sebangun: sudut bersesuaian sama dan sisi bersesuaian sebanding",
+        "Kongruen segitiga: sisi-sisi-sisi, sisi-sudut-sisi, sudut-sisi-sudut",
+        "Tinggi benda / bayangan benda = tinggi benda lain / bayangannya",
+        "Perbandingan luas bangun sebangun = kuadrat perbandingan sisi"
+      ],
+      "contoh": "Segitiga dengan sisi 3, 4, 5 sebangun dengan segitiga bersisi 6, 8, 10 karena semua perbandingannya 1 : 2."
+    },
+    {
+      "judul": "Bangun Ruang Sisi Lengkung",
+      "semester": 2,
+      "ringkasan": "Bangun ruang sisi lengkung adalah bangun tiga dimensi yang memiliki setidaknya satu sisi lengkung, yaitu tabung, kerucut, dan bola. Tabung memiliki dua sisi berbentuk lingkaran dan satu selimut berbentuk persegi panjang jika dibuka. Kerucut memiliki satu alas lingkaran dan selimut berbentuk juring lingkaran. Bola hanya memiliki satu sisi lengkung. Bab ini membahas unsur-unsur, jaring-jaring, luas permukaan, dan volume ketiga bangun tersebut. Pada kerucut, garis pelukis s dihitung dengan teorema Pythagoras dari jari-jari dan tinggi. Gunakan π = 22/7 jika jari-jari kelipatan 7, dan π = 3,14 untuk bilangan lainnya.",
+      "poin": [
+        "Tabung: V = πr²t, L = 2πr(r + t)",
+        "Kerucut: V = 1/3 πr²t, L = πr(r + s), s = √(r² + t²)",
+        "Bola: V = 4/3 πr³, L = 4πr²",
+        "Luas selimut tabung = 2πrt; selimut kerucut = πrs"
+      ],
+      "contoh": "Bola berjari-jari 3 cm memiliki volume 4/3 × 3,14 × 27 = 113,04 cm³."
+    },
+    {
+      "judul": "Peluang",
+      "semester": 2,
+      "ringkasan": "Peluang adalah ukuran kemungkinan terjadinya suatu kejadian, bernilai dari 0 sampai 1. Peluang 0 berarti kejadian mustahil, sedangkan peluang 1 berarti kejadian pasti terjadi. Ruang sampel adalah himpunan semua hasil yang mungkin dari suatu percobaan, misalnya {1, 2, 3, 4, 5, 6} pada pelemparan satu dadu. Peluang teoretis dihitung dari perbandingan banyak titik sampel kejadian dengan banyak anggota ruang sampel. Peluang empirik dihitung dari hasil percobaan nyata. Frekuensi harapan adalah banyak kejadian yang diharapkan muncul jika percobaan dilakukan berulang kali, yaitu hasil kali peluang dengan banyak percobaan.",
+      "poin": [
+        "P(A) = n(A) / n(S)",
+        "P(bukan A) = 1 - P(A)",
+        "Frekuensi harapan: Fh = P(A) × banyak percobaan",
+        "Dua dadu: n(S) = 36; dua koin: n(S) = 4"
+      ],
+      "contoh": "Peluang muncul angka pada satu koin adalah 1/2, sehingga dari 50 lemparan frekuensi harapannya 25 kali."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Berpangkat dan Bentuk Akar",
+      "q": "Bentuk sederhana dari √75 adalah …",
+      "options": [
+        "3√5",
+        "25√3",
+        "5√3",
+        "15√5"
+      ],
+      "answer": 2,
+      "pembahasan": "√75 = √(25 × 3) = √25 × √3 = 5√3."
+    },
+    {
+      "bab": "Bilangan Berpangkat dan Bentuk Akar",
+      "q": "Hasil dari 2√12 + √27 - √48 adalah …",
+      "options": [
+        "√3",
+        "2√3",
+        "5√3",
+        "3√3"
+      ],
+      "answer": 3,
+      "pembahasan": "2√12 = 2 × 2√3 = 4√3, √27 = 3√3, √48 = 4√3. Jadi 4√3 + 3√3 - 4√3 = 3√3."
+    },
+    {
+      "bab": "Bilangan Berpangkat dan Bentuk Akar",
+      "q": "Bentuk rasional dari 6/(3 - √3) adalah …",
+      "options": [
+        "3 - √3",
+        "3 + √3",
+        "6 + 2√3",
+        "(3 + √3)/2"
+      ],
+      "answer": 1,
+      "pembahasan": "Kalikan sekawan: 6(3 + √3)/((3 - √3)(3 + √3)) = 6(3 + √3)/(9 - 3) = 6(3 + √3)/6 = 3 + √3."
+    },
+    {
+      "bab": "Bilangan Berpangkat dan Bentuk Akar",
+      "q": "Nilai dari 27^(2/3) × 16^(-1/4) adalah …",
+      "options": [
+        "18",
+        "3/2",
+        "9/4",
+        "9/2"
+      ],
+      "answer": 3,
+      "pembahasan": "27^(2/3) = (∛27)² = 3² = 9. 16^(-1/4) = 1/⁴√16 = 1/2. Jadi 9 × 1/2 = 9/2."
+    },
+    {
+      "bab": "Persamaan dan Fungsi Kuadrat",
+      "q": "Akar-akar persamaan kuadrat x² - 5x + 6 = 0 adalah …",
+      "options": [
+        "2 dan 3",
+        "-2 dan -3",
+        "-1 dan 6",
+        "1 dan 6"
+      ],
+      "answer": 0,
+      "pembahasan": "x² - 5x + 6 = (x - 2)(x - 3) = 0, sehingga x = 2 atau x = 3."
+    },
+    {
+      "bab": "Persamaan dan Fungsi Kuadrat",
+      "q": "Koordinat titik puncak grafik fungsi f(x) = x² - 6x + 5 adalah …",
+      "options": [
+        "(-3, 32)",
+        "(3, 4)",
+        "(3, -4)",
+        "(6, 5)"
+      ],
+      "answer": 2,
+      "pembahasan": "x puncak = -b/(2a) = 6/2 = 3. f(3) = 9 - 18 + 5 = -4. Titik puncak (3, -4)."
+    },
+    {
+      "bab": "Persamaan dan Fungsi Kuadrat",
+      "q": "Nilai diskriminan dan jenis akar persamaan 2x² + 3x - 5 = 0 adalah …",
+      "options": [
+        "D = 49, dua akar real berbeda",
+        "D = -31, tidak memiliki akar real",
+        "D = 49, dua akar kembar",
+        "D = 31, dua akar real berbeda"
+      ],
+      "answer": 0,
+      "pembahasan": "D = b² - 4ac = 3² - 4 × 2 × (-5) = 9 + 40 = 49. Karena D > 0, persamaan memiliki dua akar real berbeda."
+    },
+    {
+      "bab": "Persamaan dan Fungsi Kuadrat",
+      "q": "Sebuah bola dilempar vertikal ke atas. Tinggi bola setelah t detik dinyatakan dengan h(t) = 20t - 5t² (dalam meter). Tinggi maksimum yang dicapai bola adalah …",
+      "options": [
+        "10 m",
+        "15 m",
+        "20 m",
+        "40 m"
+      ],
+      "answer": 2,
+      "pembahasan": "Waktu mencapai puncak t = -b/(2a) = -20/(2 × (-5)) = 2 detik. h(2) = 20 × 2 - 5 × 4 = 40 - 20 = 20 m."
+    },
+    {
+      "bab": "Transformasi Geometri",
+      "q": "Bayangan titik A(3, -2) oleh translasi (4, 5) adalah …",
+      "options": [
+        "(-1, -7)",
+        "(7, 3)",
+        "(7, -7)",
+        "(12, -10)"
+      ],
+      "answer": 1,
+      "pembahasan": "A'(3 + 4, -2 + 5) = A'(7, 3)."
+    },
+    {
+      "bab": "Transformasi Geometri",
+      "q": "Bayangan titik B(2, 5) setelah dirotasi 90° berlawanan arah jarum jam dengan pusat O(0, 0) adalah …",
+      "options": [
+        "(5, -2)",
+        "(-2, -5)",
+        "(5, 2)",
+        "(-5, 2)"
+      ],
+      "answer": 3,
+      "pembahasan": "Rotasi 90° berlawanan jarum jam: (x, y) → (-y, x). Jadi B(2, 5) → B'(-5, 2)."
+    },
+    {
+      "bab": "Transformasi Geometri",
+      "q": "Titik C(2, -3) didilatasi dengan faktor skala 3 dan pusat O(0, 0), kemudian ditranslasi oleh (-1, 4). Koordinat bayangan akhirnya adalah …",
+      "options": [
+        "(3, 3)",
+        "(5, -5)",
+        "(7, -13)",
+        "(5, 13)"
+      ],
+      "answer": 1,
+      "pembahasan": "Dilatasi: (3 × 2, 3 × (-3)) = (6, -9). Translasi: (6 - 1, -9 + 4) = (5, -5)."
+    },
+    {
+      "bab": "Kesebangunan dan Kekongruenan",
+      "q": "Segitiga ABC sebangun dengan segitiga PQR, dengan AB bersesuaian dengan PQ dan BC bersesuaian dengan QR. Jika AB = 6 cm, BC = 8 cm, dan PQ = 9 cm, panjang QR adalah …",
+      "options": [
+        "10 cm",
+        "11 cm",
+        "16 cm",
+        "12 cm"
+      ],
+      "answer": 3,
+      "pembahasan": "AB/PQ = BC/QR → 6/9 = 8/QR → QR = 8 × 9 : 6 = 12 cm."
+    },
+    {
+      "bab": "Kesebangunan dan Kekongruenan",
+      "q": "Sebuah tiang setinggi 2 m memiliki bayangan 1,5 m. Pada saat yang sama, bayangan sebuah gedung 18 m. Tinggi gedung tersebut adalah …",
+      "options": [
+        "24 m",
+        "13,5 m",
+        "20 m",
+        "27 m"
+      ],
+      "answer": 0,
+      "pembahasan": "Tinggi/bayangan senilai: 2/1,5 = t/18 → t = 2 × 18 : 1,5 = 24 m."
+    },
+    {
+      "bab": "Kesebangunan dan Kekongruenan",
+      "q": "Sebuah foto berukuran lebar 30 cm dan tinggi 40 cm ditempel pada karton. Sisa karton di sebelah kiri, kanan, dan atas foto masing-masing 3 cm. Jika foto dan karton sebangun, lebar sisa karton di bagian bawah foto adalah …",
+      "options": [
+        "3 cm",
+        "4 cm",
+        "5 cm",
+        "6 cm"
+      ],
+      "answer": 2,
+      "pembahasan": "Lebar karton = 30 + 3 + 3 = 36 cm. Sebangun: 30/36 = 40/T → T = 48 cm. Sisa bawah = 48 - 40 - 3 = 5 cm."
+    },
+    {
+      "bab": "Bangun Ruang Sisi Lengkung",
+      "q": "Volume tabung dengan jari-jari 7 cm dan tinggi 10 cm adalah … (π = 22/7)",
+      "options": [
+        "440 cm³",
+        "1.540 cm³",
+        "3.080 cm³",
+        "770 cm³"
+      ],
+      "answer": 1,
+      "pembahasan": "V = πr²t = 22/7 × 7 × 7 × 10 = 22 × 7 × 10 = 1.540 cm³."
+    },
+    {
+      "bab": "Bangun Ruang Sisi Lengkung",
+      "q": "Luas permukaan bola dengan diameter 14 cm adalah … (π = 22/7)",
+      "options": [
+        "154 cm²",
+        "616 cm²",
+        "2.464 cm²",
+        "1.232 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "r = 14 : 2 = 7 cm. L = 4πr² = 4 × 22/7 × 7 × 7 = 4 × 154 = 616 cm²."
+    },
+    {
+      "bab": "Bangun Ruang Sisi Lengkung",
+      "q": "Sebuah kerucut memiliki jari-jari alas 6 cm dan tinggi 8 cm. Luas permukaan kerucut tersebut adalah … (π = 3,14)",
+      "options": [
+        "301,44 cm²",
+        "188,4 cm²",
+        "376,8 cm²",
+        "263,76 cm²"
+      ],
+      "answer": 0,
+      "pembahasan": "Garis pelukis s = √(6² + 8²) = √100 = 10 cm. L = πr(r + s) = 3,14 × 6 × (6 + 10) = 3,14 × 96 = 301,44 cm²."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Sebuah dadu dilempar sekali. Peluang muncul mata dadu bilangan prima adalah …",
+      "options": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "5/6"
+      ],
+      "answer": 0,
+      "pembahasan": "Bilangan prima pada dadu: 2, 3, 5 (3 titik sampel). P = 3/6 = 1/2."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Dua keping uang logam dilempar bersamaan. Peluang muncul paling sedikit satu angka adalah …",
+      "options": [
+        "1/4",
+        "1/2",
+        "1",
+        "3/4"
+      ],
+      "answer": 3,
+      "pembahasan": "Ruang sampel: {AA, AG, GA, GG}. Paling sedikit satu angka: AA, AG, GA = 3 kejadian. P = 3/4."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Dua dadu dilempar bersamaan sebanyak 180 kali. Frekuensi harapan muncul mata dadu berjumlah 8 adalah …",
+      "options": [
+        "20 kali",
+        "30 kali",
+        "25 kali",
+        "36 kali"
+      ],
+      "answer": 2,
+      "pembahasan": "Jumlah 8: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 titik sampel dari 36. Fh = 5/36 × 180 = 25 kali."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang dipelajari di Matematika kelas 9 Kurikulum Merdeka?",
+      "a": "Semester 1 umumnya berisi bilangan berpangkat dan bentuk akar, persamaan dan fungsi kuadrat, serta transformasi geometri. Semester 2 membahas kesebangunan dan kekongruenan, bangun ruang sisi lengkung, dan peluang. Urutan bab bisa berbeda di setiap sekolah, jadi sesuaikan latihanmu dengan modul ajar yang dipakai guru di kelasmu."
+    },
+    {
+      "q": "Bagaimana cara mempersiapkan diri menghadapi asesmen akhir kelas 9?",
+      "a": "Buat jadwal belajar rutin dan ulangi materi kelas 7 sampai 9, karena banyak soal menggabungkan beberapa bab. Fokuskan latihan pada materi yang sering muncul seperti persamaan kuadrat, bangun ruang, dan peluang. Kerjakan soal dengan batas waktu agar terbiasa, lalu pelajari pembahasan dari setiap soal yang salah sampai benar-benar paham."
+    },
+    {
+      "q": "Kapan memakai π = 22/7 dan kapan memakai π = 3,14?",
+      "a": "Gunakan π = 22/7 jika jari-jari atau diameter merupakan kelipatan 7, karena hasilnya lebih mudah dihitung tanpa desimal. Gunakan π = 3,14 untuk ukuran lain, misalnya jari-jari 5 atau 10. Jika soal sudah menentukan nilai π yang harus dipakai, selalu ikuti petunjuk dari soal tersebut."
+    },
+    {
+      "q": "Apa perbedaan sebangun dan kongruen?",
+      "a": "Dua bangun sebangun memiliki bentuk yang sama, sudut-sudut bersesuaian sama besar, dan sisi-sisinya sebanding, tetapi ukurannya bisa berbeda. Dua bangun kongruen memiliki bentuk dan ukuran yang persis sama. Jadi setiap bangun yang kongruen pasti sebangun, tetapi bangun yang sebangun belum tentu kongruen."
+    }
+  ]
+}

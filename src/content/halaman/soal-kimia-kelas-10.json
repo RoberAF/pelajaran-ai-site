@@ -1,0 +1,231 @@
+{
+  "slug": "soal-kimia-kelas-10",
+  "mapel": "Kimia",
+  "kelas": 10,
+  "jenjang": "SMA",
+  "title": "Soal Kimia Kelas 10 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Kimia kelas 10 SMA Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan, dan rangkuman materi dari struktur atom sampai stoikiometri.",
+  "intro": "Halaman ini merangkum materi Kimia kelas 10 SMA Kurikulum Merdeka semester 1 dan 2: kimia hijau, struktur atom, sistem periodik unsur, hukum dasar kimia, dan stoikiometri. Setiap bab dilengkapi rangkuman, poin penting, dan contoh soal. Di bagian akhir tersedia 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Kimia Hijau",
+      "semester": 1,
+      "ringkasan": "Kimia hijau adalah pendekatan dalam merancang produk dan proses kimia yang mengurangi atau menghilangkan penggunaan serta pembentukan zat berbahaya. Konsep ini mendukung pembangunan berkelanjutan karena menjaga lingkungan tanpa menghambat kemajuan industri. Terdapat dua belas prinsip kimia hijau, di antaranya mencegah limbah, memaksimalkan ekonomi atom, menggunakan pelarut yang lebih aman, menghemat energi, memakai bahan baku terbarukan, dan merancang bahan yang mudah terurai. Ekonomi atom mengukur seberapa banyak atom pereaksi yang benar-benar menjadi produk yang diinginkan. Makin tinggi ekonomi atom, makin sedikit limbah yang terbentuk.",
+      "poin": [
+        "Prinsip pertama: mencegah limbah lebih baik daripada mengolah limbah",
+        "Ekonomi atom = (Mr produk diinginkan / Mr total pereaksi) × 100%",
+        "Gunakan pelarut dan bahan yang lebih aman, misalnya air",
+        "Gunakan bahan baku terbarukan dan hemat energi"
+      ],
+      "contoh": "Jika Mr total pereaksi 120 dan Mr produk yang diinginkan 90, ekonomi atomnya 90/120 × 100% = 75%."
+    },
+    {
+      "judul": "Struktur Atom",
+      "semester": 1,
+      "ringkasan": "Atom tersusun atas inti yang berisi proton dan neutron, serta elektron yang bergerak mengelilingi inti. Model atom berkembang dari Dalton, Thomson, Rutherford, Bohr, hingga mekanika kuantum. Rutherford, melalui percobaan hamburan sinar alfa pada lempeng emas, menemukan bahwa atom memiliki inti kecil bermuatan positif. Notasi atom ᴬ_Z X menunjukkan nomor massa A dan nomor atom Z. Atom netral memiliki jumlah elektron sama dengan proton, sedangkan ion memiliki kelebihan atau kekurangan elektron. Isotop adalah atom dengan nomor atom sama tetapi nomor massa berbeda. Konfigurasi elektron menunjukkan susunan elektron dalam kulit atom.",
+      "poin": [
+        "Proton = Z, neutron = A − Z, elektron atom netral = Z",
+        "Ion positif kehilangan elektron, ion negatif menerima elektron",
+        "Kapasitas kulit maksimum 2n²; kulit terluar maksimal 8 elektron",
+        "Ar rata-rata = Σ(massa isotop × kelimpahan)"
+      ],
+      "contoh": "Atom ²³₁₁Na memiliki 11 proton, 11 elektron, dan 23 − 11 = 12 neutron."
+    },
+    {
+      "judul": "Sistem Periodik Unsur",
+      "semester": 1,
+      "ringkasan": "Sistem periodik unsur modern menyusun unsur berdasarkan kenaikan nomor atom. Lajur horizontal disebut periode dan lajur vertikal disebut golongan. Untuk unsur golongan utama, nomor periode sama dengan jumlah kulit elektron, sedangkan nomor golongan sama dengan jumlah elektron valensi. Unsur-unsur memiliki sifat periodik seperti jari-jari atom, energi ionisasi, afinitas elektron, dan keelektronegatifan. Dalam satu golongan dari atas ke bawah, jari-jari atom bertambah dan energi ionisasi berkurang. Dalam satu periode dari kiri ke kanan, jari-jari atom berkurang sedangkan energi ionisasi dan keelektronegatifan umumnya bertambah.",
+      "poin": [
+        "Periode = jumlah kulit; golongan utama = jumlah elektron valensi",
+        "Satu golongan (atas → bawah): jari-jari naik, energi ionisasi turun",
+        "Satu periode (kiri → kanan): jari-jari turun, keelektronegatifan naik",
+        "Golongan IA alkali, IIA alkali tanah, VIIA halogen, VIIIA gas mulia"
+      ],
+      "contoh": "Unsur ₁₂Mg berkonfigurasi 2 8 2, sehingga berada di periode 3 golongan IIA."
+    },
+    {
+      "judul": "Hukum Dasar Kimia",
+      "semester": 2,
+      "ringkasan": "Hukum dasar kimia menjelaskan hubungan kuantitatif dalam reaksi kimia. Hukum Lavoisier (kekekalan massa) menyatakan massa zat sebelum dan sesudah reaksi dalam sistem tertutup selalu sama. Hukum Proust (perbandingan tetap) menyatakan perbandingan massa unsur-unsur dalam suatu senyawa selalu tetap. Hukum Dalton (kelipatan perbandingan) berlaku untuk dua unsur yang membentuk lebih dari satu senyawa. Untuk gas, Hukum Gay-Lussac menyatakan perbandingan volume gas pada suhu dan tekanan sama sesuai perbandingan koefisien reaksi, sedangkan Hipotesis Avogadro menyatakan volume gas yang sama mengandung jumlah molekul yang sama.",
+      "poin": [
+        "Lavoisier: massa sebelum reaksi = massa sesudah reaksi",
+        "Proust: perbandingan massa C : O dalam CO₂ selalu 3 : 8",
+        "Gay-Lussac: perbandingan volume gas = perbandingan koefisien",
+        "Avogadro: pada P dan T sama, volume sebanding dengan jumlah molekul"
+      ],
+      "contoh": "Pada reaksi 2H₂ + O₂ → 2H₂O (gas), 4 L H₂ memerlukan 2 L O₂ dan menghasilkan 4 L uap air."
+    },
+    {
+      "judul": "Stoikiometri",
+      "semester": 2,
+      "ringkasan": "Stoikiometri adalah perhitungan kuantitatif zat-zat dalam reaksi kimia dengan konsep mol sebagai penghubung. Satu mol zat mengandung 6,02 × 10²³ partikel (bilangan Avogadro). Mol dapat dihubungkan dengan massa melalui Ar atau Mr, dengan jumlah partikel melalui bilangan Avogadro, dan dengan volume gas melalui volume molar, yaitu 22,4 L/mol pada keadaan standar (STP). Dalam reaksi, perbandingan mol zat sama dengan perbandingan koefisien pada persamaan reaksi yang sudah setara. Langkah umum: ubah data ke mol, gunakan perbandingan koefisien, lalu ubah mol ke satuan yang ditanyakan.",
+      "poin": [
+        "n = massa / Mr",
+        "Jumlah partikel = n × 6,02 × 10²³",
+        "Volume gas STP = n × 22,4 L",
+        "Perbandingan mol = perbandingan koefisien reaksi"
+      ],
+      "contoh": "Sebanyak 18 g air (Mr = 18) sama dengan 18/18 = 1 mol H₂O."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Kimia Hijau",
+      "q": "Prinsip kimia hijau yang menyatakan bahwa lebih baik mencegah terbentuknya limbah daripada mengolahnya setelah terbentuk adalah prinsip …",
+      "options": ["pencegahan limbah", "katalisis", "efisiensi energi", "analisis waktu nyata"],
+      "answer": 0,
+      "pembahasan": "Prinsip pencegahan (prevention) adalah prinsip pertama kimia hijau: mencegah limbah lebih baik daripada mengolah atau membersihkannya. Jawaban: pencegahan limbah."
+    },
+    {
+      "bab": "Kimia Hijau",
+      "q": "Tindakan industri berikut yang paling sesuai dengan prinsip kimia hijau adalah …",
+      "options": ["Membuang sisa pelarut ke sungai setelah diencerkan", "Mengganti pelarut organik beracun dengan air", "Menambah suhu reaksi setinggi mungkin agar cepat", "Menggunakan bahan baku dari minyak bumi sebanyak mungkin"],
+      "answer": 1,
+      "pembahasan": "Kimia hijau menganjurkan pelarut yang lebih aman, misalnya air, sebagai pengganti pelarut organik beracun. Pilihan lain menambah limbah, boros energi, atau memakai bahan tak terbarukan. Jawaban: mengganti pelarut dengan air."
+    },
+    {
+      "bab": "Kimia Hijau",
+      "q": "Pada suatu reaksi, jumlah Mr seluruh pereaksi adalah 100, sedangkan Mr produk yang diinginkan adalah 80. Persentase ekonomi atom reaksi tersebut adalah …",
+      "options": ["20%", "125%", "80%", "180%"],
+      "answer": 2,
+      "pembahasan": "Ekonomi atom = (Mr produk diinginkan / Mr total pereaksi) × 100% = 80/100 × 100% = 80%. Jawaban: 80%."
+    },
+    {
+      "bab": "Struktur Atom",
+      "q": "Jumlah proton, elektron, dan neutron pada atom ²⁷₁₃Al berturut-turut adalah …",
+      "options": ["13, 14, 13", "13, 13, 27", "14, 13, 13", "13, 13, 14"],
+      "answer": 3,
+      "pembahasan": "Proton = Z = 13, elektron atom netral = 13, neutron = A − Z = 27 − 13 = 14. Jawaban: 13, 13, 14."
+    },
+    {
+      "bab": "Struktur Atom",
+      "q": "Jumlah elektron pada ion ⁵⁶₂₆Fe³⁺ adalah …",
+      "options": ["26", "23", "29", "30"],
+      "answer": 1,
+      "pembahasan": "Atom Fe netral memiliki 26 elektron. Ion Fe³⁺ melepas 3 elektron, sehingga elektronnya 26 − 3 = 23. Jawaban: 23."
+    },
+    {
+      "bab": "Struktur Atom",
+      "q": "Konfigurasi elektron atom ₁₉K menurut kulit (K, L, M, N) adalah …",
+      "options": ["2 8 9", "2 8 8 1", "2 8 1 8", "2 9 8"],
+      "answer": 1,
+      "pembahasan": "Kulit K maksimal 2, L maksimal 8, dan kulit terluar maksimal 8 elektron. 19 = 2 + 8 + 8 + 1, sehingga konfigurasinya 2 8 8 1. Jawaban: 2 8 8 1."
+    },
+    {
+      "bab": "Struktur Atom",
+      "q": "Percobaan hamburan sinar alfa pada lempeng emas oleh Rutherford menghasilkan kesimpulan bahwa …",
+      "options": ["atom berupa bola pejal yang tidak dapat dibagi", "elektron tersebar merata seperti roti kismis", "atom memiliki inti kecil bermuatan positif dan sebagian besar atom adalah ruang kosong", "elektron bergerak pada lintasan dengan tingkat energi tertentu"],
+      "answer": 2,
+      "pembahasan": "Sebagian besar sinar alfa diteruskan (atom banyak ruang kosong), dan sedikit yang dipantulkan (ada inti kecil, padat, bermuatan positif). Opsi lain adalah model Dalton, Thomson, dan Bohr. Jawaban: inti kecil bermuatan positif."
+    },
+    {
+      "bab": "Struktur Atom",
+      "q": "Klorin di alam terdiri atas isotop ³⁵Cl dan ³⁷Cl dengan Ar rata-rata 35,5. Persentase kelimpahan isotop ³⁵Cl adalah …",
+      "options": ["25%", "50%", "75%", "80%"],
+      "answer": 2,
+      "pembahasan": "Misal kelimpahan ³⁵Cl = x. 35x + 37(1 − x) = 35,5 → 37 − 2x = 35,5 → x = 0,75. Jadi kelimpahan ³⁵Cl = 75%. Jawaban: 75%."
+    },
+    {
+      "bab": "Sistem Periodik Unsur",
+      "q": "Unsur dengan konfigurasi elektron 2 8 7 terletak pada …",
+      "options": ["golongan VIIA, periode 3", "golongan IIIA, periode 7", "golongan VIIA, periode 2", "golongan VA, periode 3"],
+      "answer": 0,
+      "pembahasan": "Jumlah kulit 3 → periode 3. Elektron valensi 7 → golongan VIIA. Jawaban: golongan VIIA, periode 3."
+    },
+    {
+      "bab": "Sistem Periodik Unsur",
+      "q": "Dalam satu golongan pada sistem periodik, dari atas ke bawah …",
+      "options": ["jari-jari atom makin kecil", "energi ionisasi makin besar", "jari-jari atom makin besar", "keelektronegatifan makin besar"],
+      "answer": 2,
+      "pembahasan": "Dari atas ke bawah jumlah kulit bertambah, sehingga jari-jari atom makin besar, sedangkan energi ionisasi dan keelektronegatifan makin kecil. Jawaban: jari-jari atom makin besar."
+    },
+    {
+      "bab": "Sistem Periodik Unsur",
+      "q": "Unsur dengan nomor atom 20 terletak pada …",
+      "options": ["golongan IIA, periode 3", "golongan IIA, periode 4", "golongan IVA, periode 2", "golongan VIIIA, periode 3"],
+      "answer": 1,
+      "pembahasan": "Konfigurasi ₂₀X = 2 8 8 2. Ada 4 kulit (periode 4) dan 2 elektron valensi (golongan IIA). Jawaban: golongan IIA, periode 4."
+    },
+    {
+      "bab": "Sistem Periodik Unsur",
+      "q": "Urutan unsur ₁₁Na, ₁₂Mg, dan ₁₇Cl berdasarkan energi ionisasi pertama dari yang terkecil adalah …",
+      "options": ["Cl, Mg, Na", "Mg, Na, Cl", "Na, Cl, Mg", "Na, Mg, Cl"],
+      "answer": 3,
+      "pembahasan": "Ketiganya berada di periode 3. Dari kiri ke kanan muatan inti bertambah dan jari-jari mengecil, sehingga energi ionisasi naik: Na (IA) < Mg (IIA) < Cl (VIIA). Jawaban: Na, Mg, Cl."
+    },
+    {
+      "bab": "Hukum Dasar Kimia",
+      "q": "Sebanyak 12 g magnesium dibakar habis dan menghasilkan 20 g magnesium oksida. Massa oksigen yang bereaksi adalah …",
+      "options": ["32 g", "8 g", "20 g", "12 g"],
+      "answer": 1,
+      "pembahasan": "Hukum Lavoisier: massa Mg + massa O₂ = massa MgO → massa O₂ = 20 − 12 = 8 g. Jawaban: 8 g."
+    },
+    {
+      "bab": "Hukum Dasar Kimia",
+      "q": "Perbandingan massa karbon dan oksigen dalam CO₂ adalah 3 : 8. Jika 6 g karbon direaksikan dengan 20 g oksigen, massa CO₂ yang terbentuk adalah …",
+      "options": ["26 g", "22 g", "16 g", "24 g"],
+      "answer": 1,
+      "pembahasan": "6 g C memerlukan O = 8/3 × 6 = 16 g (oksigen bersisa 4 g). Massa CO₂ = 6 + 16 = 22 g. Jawaban: 22 g."
+    },
+    {
+      "bab": "Hukum Dasar Kimia",
+      "q": "Pada reaksi N₂(g) + 3H₂(g) → 2NH₃(g) yang diukur pada suhu dan tekanan sama, 6 L gas hidrogen akan menghasilkan gas amonia sebanyak …",
+      "options": ["2 L", "6 L", "4 L", "12 L"],
+      "answer": 2,
+      "pembahasan": "Hukum Gay-Lussac: V NH₃ = (koefisien NH₃ / koefisien H₂) × V H₂ = 2/3 × 6 L = 4 L. Jawaban: 4 L."
+    },
+    {
+      "bab": "Hukum Dasar Kimia",
+      "q": "Pada suhu dan tekanan tertentu, 2 L gas O₂ mengandung n molekul. Pada suhu dan tekanan yang sama, 6 L gas N₂ mengandung …",
+      "options": ["n molekul", "2n molekul", "6n molekul", "3n molekul"],
+      "answer": 3,
+      "pembahasan": "Hipotesis Avogadro: jumlah molekul sebanding dengan volume. 6 L / 2 L = 3, sehingga jumlah molekul N₂ = 3n. Jawaban: 3n molekul."
+    },
+    {
+      "bab": "Stoikiometri",
+      "q": "Jumlah mol dari 8 g NaOH adalah … (Ar Na = 23, O = 16, H = 1)",
+      "options": ["0,2 mol", "5 mol", "0,5 mol", "2 mol"],
+      "answer": 0,
+      "pembahasan": "Mr NaOH = 23 + 16 + 1 = 40. n = massa/Mr = 8/40 = 0,2 mol. Jawaban: 0,2 mol."
+    },
+    {
+      "bab": "Stoikiometri",
+      "q": "Volume 0,5 mol gas oksigen pada keadaan standar (STP) adalah …",
+      "options": ["22,4 L", "11,2 L", "44,8 L", "5,6 L"],
+      "answer": 1,
+      "pembahasan": "V = n × 22,4 L/mol = 0,5 × 22,4 = 11,2 L. Jawaban: 11,2 L."
+    },
+    {
+      "bab": "Stoikiometri",
+      "q": "Jumlah molekul dalam 0,1 mol air (H₂O) adalah … (L = 6,02 × 10²³)",
+      "options": ["6,02 × 10²³ molekul", "6,02 × 10²⁴ molekul", "1,204 × 10²³ molekul", "6,02 × 10²² molekul"],
+      "answer": 3,
+      "pembahasan": "Jumlah partikel = n × L = 0,1 × 6,02 × 10²³ = 6,02 × 10²² molekul. Jawaban: 6,02 × 10²² molekul."
+    },
+    {
+      "bab": "Stoikiometri",
+      "q": "Sebanyak 5,4 g aluminium (Ar Al = 27) direaksikan dengan HCl berlebih menurut reaksi 2Al + 6HCl → 2AlCl₃ + 3H₂. Volume gas H₂ yang dihasilkan pada STP adalah …",
+      "options": ["4,48 L", "2,24 L", "6,72 L", "3,36 L"],
+      "answer": 2,
+      "pembahasan": "n Al = 5,4/27 = 0,2 mol. n H₂ = 3/2 × 0,2 = 0,3 mol. V = 0,3 × 22,4 = 6,72 L. Jawaban: 6,72 L."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Materi Kimia kelas 10 apa saja yang keluar di SAS semester 1?",
+      "a": "SAS semester 1 biasanya mencakup Kimia Hijau, Struktur Atom, dan Sistem Periodik Unsur. Pastikan kamu bisa menghitung jumlah proton, elektron, dan neutron pada atom maupun ion, menulis konfigurasi elektron, menentukan golongan dan periode, serta menjelaskan kecenderungan sifat periodik. Cakupan tiap sekolah bisa berbeda, jadi cek juga kisi-kisi dari guru."
+    },
+    {
+      "q": "Bagaimana cara mudah menentukan golongan dan periode suatu unsur?",
+      "a": "Tulis dulu konfigurasi elektron berdasarkan kulit. Jumlah kulit yang terisi menunjukkan periode, sedangkan jumlah elektron di kulit terluar (elektron valensi) menunjukkan golongan untuk unsur golongan utama. Contohnya, ₁₇Cl berkonfigurasi 2 8 7, sehingga berada di periode 3 dan golongan VIIA. Cara ini berlaku untuk unsur golongan A."
+    },
+    {
+      "q": "Kenapa konsep mol dianggap sulit dan bagaimana cara memahaminya?",
+      "a": "Mol sering terasa abstrak karena menghubungkan banyak satuan sekaligus. Bayangkan mol sebagai jembatan: massa dibagi Mr menjadi mol, mol dikali 22,4 menjadi volume gas STP, dan mol dikali 6,02 × 10²³ menjadi jumlah partikel. Dalam soal reaksi, selalu ubah data ke mol dulu, gunakan perbandingan koefisien, lalu ubah kembali ke satuan yang ditanyakan."
+    },
+    {
+      "q": "Apakah kimia hijau keluar dalam ujian dan bagaimana bentuk soalnya?",
+      "a": "Ya, kimia hijau termasuk bab awal Kurikulum Merdeka kelas 10 sehingga sering muncul di PTS atau SAS. Soalnya kebanyakan konsep, misalnya mengenali prinsip kimia hijau atau memilih tindakan yang ramah lingkungan. Kadang ada soal hitungan sederhana tentang ekonomi atom. Pahami contoh penerapannya dalam kehidupan sehari-hari dan industri agar mudah menjawab."
+    }
+  ]
+}

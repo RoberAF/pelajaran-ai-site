@@ -1,0 +1,225 @@
+{
+  "slug": "soal-ekonomi-kelas-10",
+  "mapel": "Ekonomi",
+  "kelas": 10,
+  "jenjang": "SMA",
+  "title": "Soal Ekonomi Kelas 10 + Kunci Jawaban & Rangkuman Materi",
+  "description": "20 soal Ekonomi kelas 10 SMA Kurikulum Merdeka dengan kunci jawaban dan pembahasan, plus rangkuman kelangkaan, permintaan, pasar, lembaga keuangan, dan BI.",
+  "intro": "Halaman ini merangkum materi Ekonomi kelas 10 SMA Kurikulum Merdeka untuk semester 1 dan 2: konsep dasar ilmu ekonomi, permintaan dan penawaran, struktur pasar, lembaga jasa keuangan, serta bank sentral dan sistem pembayaran. Uji pemahamanmu dengan 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Konsep Dasar Ilmu Ekonomi",
+      "semester": 1,
+      "ringkasan": "Ilmu ekonomi mempelajari cara manusia memenuhi kebutuhan yang tidak terbatas dengan sumber daya yang terbatas. Kelangkaan memaksa manusia memilih, dan setiap pilihan menimbulkan biaya peluang (opportunity cost), yaitu nilai alternatif terbaik yang dikorbankan. Masalah pokok ekonomi modern dirumuskan dalam tiga pertanyaan: barang apa yang diproduksi (what), bagaimana memproduksinya (how), dan untuk siapa barang diproduksi (for whom). Setiap negara menjawabnya melalui sistem ekonomi: tradisional, komando, pasar, atau campuran. Indonesia menganut sistem ekonomi Pancasila yang berlandaskan Pasal 33 UUD 1945, dengan prinsip usaha bersama berdasar asas kekeluargaan.",
+      "poin": [
+        "Biaya peluang = nilai alternatif terbaik yang tidak dipilih.",
+        "Masalah pokok ekonomi modern: what, how, for whom.",
+        "Sistem komando: kegiatan ekonomi diatur sepenuhnya oleh pemerintah.",
+        "Dasar sistem ekonomi Indonesia: Pasal 33 UUD 1945."
+      ],
+      "contoh": "Jika Dina memilih kursus (tanpa penghasilan) dan menolak kerja Rp1.000.000 atau jualan Rp800.000, biaya peluangnya Rp1.000.000."
+    },
+    {
+      "judul": "Permintaan, Penawaran, dan Keseimbangan Pasar",
+      "semester": 1,
+      "ringkasan": "Permintaan adalah jumlah barang yang ingin dan mampu dibeli konsumen pada berbagai tingkat harga, sedangkan penawaran adalah jumlah barang yang ingin dijual produsen. Fungsi permintaan umumnya berbentuk Qd = a − bP dan fungsi penawaran Qs = −a + bP. Perubahan harga barang itu sendiri menyebabkan pergerakan sepanjang kurva, sedangkan faktor lain seperti pendapatan, selera, harga bahan baku, atau teknologi menggeser kurva. Harga keseimbangan tercapai saat Qd = Qs. Elastisitas mengukur kepekaan jumlah terhadap perubahan harga: elastis jika nilainya lebih dari 1, inelastis jika kurang dari 1, dan uniter jika tepat 1.",
+      "poin": [
+        "Keseimbangan pasar: Qd = Qs.",
+        "Kenaikan biaya produksi menggeser kurva penawaran ke kiri.",
+        "Elastisitas: Ed = (ΔQ/Q₁) ÷ (ΔP/P₁), dilihat nilai mutlaknya.",
+        "Ed > 1 elastis; Ed < 1 inelastis; Ed = 1 elastis uniter."
+      ],
+      "contoh": "Qd = 50 − P dan Qs = −10 + 2P → 50 − P = −10 + 2P → 3P = 60 → P = 20 dan Q = 30."
+    },
+    {
+      "judul": "Struktur Pasar",
+      "semester": 1,
+      "ringkasan": "Pasar dibedakan berdasarkan jumlah penjual dan pembeli, jenis barang, serta kemudahan keluar masuk pasar. Pasar persaingan sempurna memiliki banyak penjual dan pembeli, barang homogen, dan penjual hanya menjadi penerima harga. Pasar monopoli hanya memiliki satu penjual. Pasar oligopoli dikuasai beberapa penjual besar, sehingga rawan terjadi kartel, yaitu kesepakatan mengatur harga atau produksi. Pasar persaingan monopolistik memiliki banyak penjual dengan produk yang dibedakan (diferensiasi), seperti merek sampo. Monopsoni adalah pasar dengan satu pembeli. Praktik monopoli dan persaingan usaha tidak sehat di Indonesia diatur dalam UU Nomor 5 Tahun 1999 dan diawasi KPPU.",
+      "poin": [
+        "Persaingan sempurna: banyak penjual dan pembeli, barang homogen, price taker.",
+        "Oligopoli: sedikit penjual besar; kartel dilarang UU No. 5 Tahun 1999.",
+        "Monopolistik: banyak penjual, produk terdiferensiasi.",
+        "Monopsoni: hanya satu pembeli."
+      ]
+    },
+    {
+      "judul": "Lembaga Jasa Keuangan",
+      "semester": 2,
+      "ringkasan": "Lembaga jasa keuangan terdiri atas lembaga keuangan bank dan lembaga keuangan bukan bank. Bank berfungsi sebagai perantara keuangan (financial intermediary), yaitu menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kembali dalam bentuk kredit. Jenis bank menurut fungsinya meliputi bank umum dan Bank Perekonomian Rakyat (BPR). Lembaga keuangan bukan bank antara lain asuransi, pegadaian, dana pensiun, perusahaan pembiayaan (leasing), modal ventura, dan pasar modal. Seluruh sektor jasa keuangan diawasi Otoritas Jasa Keuangan (OJK), sedangkan simpanan nasabah di bank dijamin oleh Lembaga Penjamin Simpanan (LPS).",
+      "poin": [
+        "Fungsi utama bank: menghimpun dan menyalurkan dana masyarakat.",
+        "Pegadaian: pinjaman dengan jaminan barang bergerak.",
+        "OJK mengawasi seluruh sektor jasa keuangan.",
+        "Bunga tunggal: bunga = modal × suku bunga per tahun × waktu (tahun)."
+      ],
+      "contoh": "Tabungan Rp2.000.000 dengan bunga 6% per tahun selama 6 bulan: 2.000.000 × 6% × 6/12 = Rp60.000."
+    },
+    {
+      "judul": "Bank Sentral dan Sistem Pembayaran",
+      "semester": 2,
+      "ringkasan": "Bank sentral Indonesia adalah Bank Indonesia (BI), lembaga negara yang independen. Tujuan BI adalah mencapai stabilitas nilai rupiah, memelihara stabilitas sistem pembayaran, dan turut menjaga stabilitas sistem keuangan untuk mendukung pertumbuhan ekonomi berkelanjutan. BI adalah satu-satunya lembaga yang berwenang mengeluarkan dan mengedarkan uang rupiah. Kebijakan moneter BI menggunakan instrumen seperti suku bunga acuan, operasi pasar terbuka, dan giro wajib minimum. Saat inflasi tinggi, BI menerapkan kebijakan kontraktif untuk mengurangi uang beredar; saat ekonomi lesu, BI menerapkan kebijakan ekspansif. Dalam sistem pembayaran, BI mengembangkan standar QRIS dan BI-FAST agar transaksi nontunai lebih cepat dan efisien.",
+      "poin": [
+        "BI satu-satunya lembaga yang berwenang mengeluarkan dan mengedarkan rupiah.",
+        "Kebijakan kontraktif (inflasi tinggi): naikkan suku bunga, jual surat berharga, naikkan GWM.",
+        "Kebijakan ekspansif (ekonomi lesu): turunkan suku bunga, beli surat berharga, turunkan GWM.",
+        "QRIS = Quick Response Code Indonesian Standard."
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Konsep Dasar Ilmu Ekonomi",
+      "q": "Andi mendapat tiga tawaran: kerja paruh waktu Rp1.500.000, mengajar les privat Rp1.200.000, atau berjualan daring Rp1.000.000 per bulan. Ia memilih mengajar les privat. Biaya peluang Andi adalah …",
+      "options": ["Rp1.000.000", "Rp1.200.000", "Rp1.500.000", "Rp2.500.000"],
+      "answer": 2,
+      "pembahasan": "Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. Dari pilihan yang tidak diambil, yang terbaik adalah kerja paruh waktu Rp1.500.000."
+    },
+    {
+      "bab": "Konsep Dasar Ilmu Ekonomi",
+      "q": "Pertanyaan “untuk siapa barang diproduksi” (for whom) berkaitan dengan masalah …",
+      "options": ["pemilihan jenis barang yang diproduksi", "pembagian atau distribusi hasil produksi", "pemilihan teknologi produksi", "penentuan jumlah tenaga kerja"],
+      "answer": 1,
+      "pembahasan": "For whom menyangkut siapa yang menikmati hasil produksi, yaitu bagaimana hasil produksi didistribusikan kepada masyarakat."
+    },
+    {
+      "bab": "Konsep Dasar Ilmu Ekonomi",
+      "q": "Ciri sistem ekonomi komando adalah …",
+      "options": ["harga ditentukan oleh kekuatan permintaan dan penawaran", "kegiatan ekonomi didasarkan pada adat dan kebiasaan", "pemerintah dan swasta berperan seimbang", "seluruh kegiatan ekonomi diatur dan direncanakan pemerintah"],
+      "answer": 3,
+      "pembahasan": "Dalam sistem komando (terpusat), pemerintah menentukan apa, bagaimana, dan untuk siapa barang diproduksi."
+    },
+    {
+      "bab": "Konsep Dasar Ilmu Ekonomi",
+      "q": "Landasan konstitusional sistem perekonomian Indonesia terdapat dalam …",
+      "options": ["Pasal 33 UUD 1945", "Pasal 27 UUD 1945", "Pasal 31 UUD 1945", "Pasal 29 UUD 1945"],
+      "answer": 0,
+      "pembahasan": "Pasal 33 UUD 1945 mengatur perekonomian nasional, antara lain perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan."
+    },
+    {
+      "bab": "Permintaan, Penawaran, dan Keseimbangan Pasar",
+      "q": "Diketahui fungsi permintaan Qd = 100 − 2P dan fungsi penawaran Qs = −20 + 4P. Harga dan jumlah keseimbangannya adalah …",
+      "options": ["P = 30 dan Q = 40", "P = 20 dan Q = 60", "P = 10 dan Q = 80", "P = 20 dan Q = 50"],
+      "answer": 1,
+      "pembahasan": "100 − 2P = −20 + 4P → 120 = 6P → P = 20. Q = 100 − 2(20) = 60 (cek: −20 + 4(20) = 60)."
+    },
+    {
+      "bab": "Permintaan, Penawaran, dan Keseimbangan Pasar",
+      "q": "Saat harga Rp10.000 jumlah barang yang diminta 20 unit, dan saat harga turun menjadi Rp8.000 jumlah yang diminta 30 unit. Fungsi permintaannya adalah …",
+      "options": ["Qd = 70 + 0,005P", "Qd = 20 − 0,005P", "Qd = 50 − 0,005P", "Qd = 70 − 0,005P"],
+      "answer": 3,
+      "pembahasan": "Kemiringan = ΔQ/ΔP = (30 − 20)/(8.000 − 10.000) = −0,005. Qd = a − 0,005P; 20 = a − 50 → a = 70. Jadi Qd = 70 − 0,005P (cek: 70 − 40 = 30)."
+    },
+    {
+      "bab": "Permintaan, Penawaran, dan Keseimbangan Pasar",
+      "q": "Harga bahan baku tepung naik tajam, sementara harga roti belum berubah. Dampaknya pada kurva penawaran roti adalah …",
+      "options": ["kurva penawaran bergeser ke kiri", "kurva penawaran bergeser ke kanan", "terjadi pergerakan sepanjang kurva penawaran", "kurva permintaan bergeser ke kanan"],
+      "answer": 0,
+      "pembahasan": "Kenaikan biaya produksi membuat produsen menawarkan lebih sedikit pada setiap tingkat harga, sehingga kurva penawaran bergeser ke kiri."
+    },
+    {
+      "bab": "Permintaan, Penawaran, dan Keseimbangan Pasar",
+      "q": "Harga suatu barang naik dari Rp5.000 menjadi Rp6.000 sehingga jumlah yang diminta turun dari 100 menjadi 80 unit. Dengan rumus Ed = (ΔQ/Q₁) ÷ (ΔP/P₁), jenis elastisitas permintaannya adalah …",
+      "options": ["elastis", "inelastis", "elastis uniter", "inelastis sempurna"],
+      "answer": 2,
+      "pembahasan": "ΔQ/Q₁ = −20/100 = −0,2 dan ΔP/P₁ = 1.000/5.000 = 0,2. Ed = −0,2 ÷ 0,2 = −1, nilai mutlaknya 1, jadi elastis uniter."
+    },
+    {
+      "bab": "Struktur Pasar",
+      "q": "Salah satu ciri pasar persaingan sempurna adalah …",
+      "options": ["barang yang dijual homogen", "hanya ada satu penjual", "produk dibedakan dengan merek dan kemasan", "penjual dapat menentukan harga sesukanya"],
+      "answer": 0,
+      "pembahasan": "Pada persaingan sempurna barangnya homogen, penjual dan pembeli sangat banyak, sehingga penjual hanya menjadi penerima harga (price taker)."
+    },
+    {
+      "bab": "Struktur Pasar",
+      "q": "Di sebuah kabupaten hanya ada satu pabrik gula yang membeli tebu dari ribuan petani. Struktur pasar tebu tersebut adalah …",
+      "options": ["monopoli", "oligopoli", "monopsoni", "persaingan monopolistik"],
+      "answer": 2,
+      "pembahasan": "Pasar dengan banyak penjual (petani) tetapi hanya satu pembeli (pabrik gula) disebut monopsoni."
+    },
+    {
+      "bab": "Struktur Pasar",
+      "q": "Banyak produsen sampo bersaing dengan menonjolkan keunggulan merek, aroma, dan kemasan masing-masing. Struktur pasar ini termasuk …",
+      "options": ["persaingan sempurna", "monopoli", "monopsoni", "persaingan monopolistik"],
+      "answer": 3,
+      "pembahasan": "Persaingan monopolistik memiliki banyak penjual dengan produk sejenis tetapi dibedakan (diferensiasi produk), seperti sampo."
+    },
+    {
+      "bab": "Struktur Pasar",
+      "q": "Tiga produsen semen terbesar diam-diam sepakat menaikkan harga secara bersamaan dan membatasi produksi. Praktik ini dan dasar hukum yang melarangnya adalah …",
+      "options": ["dumping, dilarang UU Perlindungan Konsumen", "kartel, dilarang UU No. 5 Tahun 1999", "monopsoni, dilarang UU Perbankan", "merger, dilarang UU Ketenagakerjaan"],
+      "answer": 1,
+      "pembahasan": "Kesepakatan antarprodusen untuk mengatur harga dan produksi disebut kartel, khas pasar oligopoli. Praktik ini dilarang UU No. 5 Tahun 1999 tentang Larangan Praktik Monopoli dan Persaingan Usaha Tidak Sehat."
+    },
+    {
+      "bab": "Lembaga Jasa Keuangan",
+      "q": "Fungsi utama bank sebagai financial intermediary adalah …",
+      "options": ["mencetak dan mengedarkan uang", "menghimpun dana dari masyarakat dan menyalurkannya kembali", "mengawasi seluruh lembaga keuangan", "menetapkan suku bunga acuan nasional"],
+      "answer": 1,
+      "pembahasan": "Bank menghimpun dana masyarakat (simpanan) lalu menyalurkannya dalam bentuk kredit. Mencetak uang dan suku bunga acuan adalah tugas BI, sedangkan pengawasan adalah tugas OJK."
+    },
+    {
+      "bab": "Lembaga Jasa Keuangan",
+      "q": "Nadia menabung Rp5.000.000 dengan bunga tunggal 6% per tahun. Jika pajak diabaikan, saldo tabungannya setelah 8 bulan adalah …",
+      "options": ["Rp5.300.000", "Rp5.240.000", "Rp5.200.000", "Rp5.400.000"],
+      "answer": 2,
+      "pembahasan": "Bunga = 5.000.000 × 6% × 8/12 = 300.000 × 8/12 = Rp200.000. Saldo = 5.000.000 + 200.000 = Rp5.200.000."
+    },
+    {
+      "bab": "Lembaga Jasa Keuangan",
+      "q": "Lembaga yang bertugas mengatur dan mengawasi seluruh kegiatan di sektor jasa keuangan di Indonesia adalah …",
+      "options": ["Lembaga Penjamin Simpanan (LPS)", "Kementerian Keuangan", "Badan Pusat Statistik (BPS)", "Otoritas Jasa Keuangan (OJK)"],
+      "answer": 3,
+      "pembahasan": "OJK mengatur dan mengawasi perbankan, pasar modal, dan industri keuangan nonbank. LPS hanya menjamin simpanan nasabah bank."
+    },
+    {
+      "bab": "Lembaga Jasa Keuangan",
+      "q": "Pak Rudi membutuhkan dana cepat dan menyerahkan perhiasan emasnya sebagai jaminan pinjaman. Lembaga keuangan yang paling sesuai adalah …",
+      "options": ["pegadaian", "dana pensiun", "modal ventura", "asuransi jiwa"],
+      "answer": 0,
+      "pembahasan": "Pegadaian memberikan pinjaman dengan jaminan barang bergerak, seperti perhiasan emas."
+    },
+    {
+      "bab": "Bank Sentral dan Sistem Pembayaran",
+      "q": "Lembaga yang berwenang mengeluarkan dan mengedarkan uang rupiah di Indonesia adalah …",
+      "options": ["Kementerian Keuangan", "Bank Indonesia", "Otoritas Jasa Keuangan", "Perum Peruri"],
+      "answer": 1,
+      "pembahasan": "Bank Indonesia adalah satu-satunya lembaga yang berwenang mengeluarkan dan mengedarkan rupiah. Perum Peruri hanya mencetak uang atas pesanan BI."
+    },
+    {
+      "bab": "Bank Sentral dan Sistem Pembayaran",
+      "q": "Ketika inflasi tinggi, kebijakan moneter yang tepat dilakukan Bank Indonesia adalah …",
+      "options": ["menurunkan suku bunga acuan", "membeli surat berharga di pasar terbuka", "menaikkan rasio giro wajib minimum", "menurunkan rasio giro wajib minimum"],
+      "answer": 2,
+      "pembahasan": "Inflasi tinggi diatasi dengan kebijakan kontraktif. Menaikkan giro wajib minimum mengurangi dana yang bisa disalurkan bank sehingga jumlah uang beredar berkurang."
+    },
+    {
+      "bab": "Bank Sentral dan Sistem Pembayaran",
+      "q": "QRIS yang digunakan untuk pembayaran nontunai dengan memindai kode QR merupakan singkatan dari …",
+      "options": ["Quick Response Code Indonesian Standard", "Quick Rupiah Integrated System", "QR Indonesia Settlement", "Quality Rupiah Indonesian Standard"],
+      "answer": 0,
+      "pembahasan": "QRIS adalah Quick Response Code Indonesian Standard, standar kode QR pembayaran nasional yang ditetapkan Bank Indonesia."
+    },
+    {
+      "bab": "Bank Sentral dan Sistem Pembayaran",
+      "q": "Pertumbuhan ekonomi melambat dan banyak usaha kekurangan modal. Bank Indonesia lalu membeli surat berharga dari perbankan di pasar terbuka. Dampak yang diharapkan adalah …",
+      "options": ["jumlah uang beredar berkurang dan suku bunga naik", "jumlah uang beredar tetap dan inflasi turun", "nilai ekspor langsung turun", "jumlah uang beredar bertambah sehingga kredit lebih mudah diperoleh"],
+      "answer": 3,
+      "pembahasan": "Saat BI membeli surat berharga, BI membayar bank dengan uang sehingga likuiditas dan uang beredar bertambah. Ini kebijakan ekspansif agar kredit lebih mudah dan ekonomi bergerak."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Materi Ekonomi kelas 10 mana yang paling banyak hitungannya?",
+      "a": "Bab permintaan, penawaran, dan keseimbangan pasar paling banyak hitungannya, misalnya menentukan fungsi permintaan dari dua titik data, mencari harga keseimbangan, dan menghitung elastisitas. Bab lembaga jasa keuangan juga memuat hitungan bunga tunggal. Biasakan memeriksa ulang hasil dengan memasukkan kembali nilai P ke kedua fungsi untuk memastikan Qd dan Qs benar-benar sama."
+    },
+    {
+      "q": "Apakah Ekonomi kelas 10 di Kurikulum Merdeka berdiri sendiri?",
+      "a": "Di kelas 10 Kurikulum Merdeka, Ekonomi umumnya dipelajari sebagai bagian dari mata pelajaran IPS bersama Sejarah, Geografi, dan Sosiologi, tergantung pengaturan sekolah. Mulai kelas 11, Ekonomi bisa dipilih sebagai mata pelajaran pilihan. Karena itu, materi kelas 10 berfokus pada konsep dasar yang akan menjadi fondasi pendalaman di kelas berikutnya."
+    },
+    {
+      "q": "Bagaimana cara mudah mengingat kebijakan moneter saat inflasi dan saat ekonomi lesu?",
+      "a": "Ingat tujuannya: saat inflasi, uang beredar harus dikurangi; saat ekonomi lesu, uang beredar harus ditambah. Kebijakan kontraktif berarti menaikkan suku bunga, menjual surat berharga, dan menaikkan giro wajib minimum. Kebijakan ekspansif kebalikannya, yaitu menurunkan suku bunga, membeli surat berharga, dan menurunkan giro wajib minimum. Cukup hafal satu arah, lalu balik untuk arah lainnya."
+    }
+  ]
+}

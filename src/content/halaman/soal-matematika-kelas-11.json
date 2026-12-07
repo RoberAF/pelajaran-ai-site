@@ -1,0 +1,320 @@
+{
+  "slug": "soal-matematika-kelas-11",
+  "mapel": "Matematika",
+  "kelas": 11,
+  "jenjang": "SMA",
+  "title": "Soal Matematika Kelas 11 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Matematika kelas 11 Kurikulum Merdeka dengan kunci jawaban, pembahasan lengkap, dan rangkuman materi fungsi, lingkaran, dan peluang.",
+  "intro": "Halaman ini merangkum materi Matematika kelas 11 SMA Kurikulum Merdeka semester 1 dan 2: komposisi fungsi dan fungsi invers, lingkaran, statistika data bivariat, serta peluang kejadian majemuk. Setiap bab dilengkapi ringkasan, rumus penting, dan contoh. Uji pemahamanmu dengan 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan langkah demi langkah.",
+  "bab": [
+    {
+      "judul": "Komposisi Fungsi dan Fungsi Invers",
+      "semester": 1,
+      "ringkasan": "Fungsi komposisi adalah penggabungan dua fungsi atau lebih sehingga menghasilkan fungsi baru. Notasi (f ∘ g)(x) berarti f(g(x)), yaitu x dimasukkan dulu ke fungsi g, lalu hasilnya dimasukkan ke fungsi f. Komposisi fungsi umumnya tidak komutatif, artinya f ∘ g belum tentu sama dengan g ∘ f. Fungsi invers f⁻¹ adalah fungsi yang membalikkan kerja fungsi f, sehingga jika f(a) = b maka f⁻¹(b) = a. Suatu fungsi memiliki invers jika fungsinya bijektif atau korespondensi satu-satu. Untuk mencari invers, tulis y = f(x), nyatakan x dalam y, lalu tukar variabelnya.",
+      "poin": [
+        "(f ∘ g)(x) = f(g(x)); (g ∘ f)(x) = g(f(x))",
+        "Umumnya f ∘ g ≠ g ∘ f",
+        "f(x) = ax + b → f⁻¹(x) = (x - b)/a",
+        "f(x) = (ax + b)/(cx + d) → f⁻¹(x) = (-dx + b)/(cx - a)"
+      ],
+      "contoh": "f(x) = x + 1 dan g(x) = 2x, maka (f ∘ g)(x) = 2x + 1 sedangkan (g ∘ f)(x) = 2x + 2."
+    },
+    {
+      "judul": "Lingkaran",
+      "semester": 1,
+      "ringkasan": "Lingkaran adalah himpunan titik-titik yang berjarak sama terhadap satu titik pusat. Unsur-unsur lingkaran meliputi jari-jari, diameter, tali busur, busur, juring, apotema, dan tembereng. Bab ini membahas hubungan sudut pusat dan sudut keliling, segi empat tali busur, panjang busur, luas juring, serta garis singgung lingkaran. Sudut keliling yang menghadap busur yang sama besarnya setengah sudut pusat. Garis singgung selalu tegak lurus terhadap jari-jari di titik singgungnya, sehingga panjangnya dapat dihitung dengan teorema Pythagoras. Materi ini penting sebagai dasar geometri lanjut dan banyak muncul dalam soal penalaran.",
+      "poin": [
+        "Sudut keliling = 1/2 × sudut pusat yang menghadap busur sama",
+        "Segi empat tali busur: sudut yang berhadapan berjumlah 180°",
+        "Panjang busur = (α/360°) × 2πr; luas juring = (α/360°) × πr²",
+        "Garis singgung dari titik luar: PA = √(OP² - r²)"
+      ],
+      "contoh": "Sudut pusat 80° menghasilkan sudut keliling 40° pada busur yang sama."
+    },
+    {
+      "judul": "Statistika",
+      "semester": 2,
+      "ringkasan": "Statistika kelas 11 berfokus pada data bivariat, yaitu data yang melibatkan dua variabel sekaligus, misalnya lama belajar dan nilai ujian. Hubungan dua variabel dapat dilihat melalui diagram pencar. Jika titik-titik cenderung naik, korelasinya positif; jika cenderung turun, korelasinya negatif. Kekuatan hubungan diukur dengan koefisien korelasi r yang bernilai antara -1 dan 1. Semakin dekat nilai r ke -1 atau 1, semakin kuat hubungannya. Garis regresi linear y = a + bx digunakan untuk memprediksi nilai y berdasarkan nilai x. Perlu diingat bahwa korelasi yang kuat tidak selalu berarti hubungan sebab-akibat.",
+      "poin": [
+        "r > 0 korelasi positif, r < 0 korelasi negatif, r ≈ 0 tidak ada korelasi linear",
+        "|r| mendekati 1 berarti hubungan kuat",
+        "Regresi y = a + bx dengan b sebagai gradien",
+        "Garis regresi melalui titik (x̄, ȳ), sehingga a = ȳ - b x̄"
+      ],
+      "contoh": "Jika y = 10 + 4x, maka untuk x = 5 diperoleh prediksi y = 30."
+    },
+    {
+      "judul": "Peluang",
+      "semester": 2,
+      "ringkasan": "Bab peluang kelas 11 membahas kejadian majemuk, yaitu kejadian yang melibatkan dua kejadian atau lebih. Dua kejadian saling lepas jika tidak dapat terjadi bersamaan, sedangkan dua kejadian saling bebas jika terjadinya kejadian yang satu tidak memengaruhi peluang kejadian yang lain. Peluang gabungan dua kejadian dihitung dengan aturan penjumlahan, sedangkan peluang dua kejadian bebas dihitung dengan aturan perkalian. Peluang bersyarat P(A|B) adalah peluang terjadinya A jika diketahui B sudah terjadi. Bab ini juga memanfaatkan kombinasi untuk menghitung banyak cara pengambilan beberapa benda sekaligus tanpa memperhatikan urutan.",
+      "poin": [
+        "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)",
+        "Saling lepas: P(A ∩ B) = 0",
+        "Saling bebas: P(A ∩ B) = P(A) × P(B)",
+        "Peluang bersyarat: P(A|B) = P(A ∩ B) / P(B)",
+        "Kombinasi: C(n, r) = n! / (r!(n - r)!)"
+      ],
+      "contoh": "Peluang mendapat gambar pada koin dan mata 6 pada dadu = 1/2 × 1/6 = 1/12."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Komposisi Fungsi dan Fungsi Invers",
+      "q": "Diketahui f(x) = 2x + 1 dan g(x) = x² - 3. Fungsi (g ∘ f)(x) adalah …",
+      "options": [
+        "4x² + 4x - 2",
+        "2x² - 5",
+        "4x² + 4x + 1",
+        "4x² - 2"
+      ],
+      "answer": 0,
+      "pembahasan": "(g ∘ f)(x) = g(2x + 1) = (2x + 1)² - 3 = 4x² + 4x + 1 - 3 = 4x² + 4x - 2."
+    },
+    {
+      "bab": "Komposisi Fungsi dan Fungsi Invers",
+      "q": "Invers dari fungsi f(x) = 3x - 4 adalah …",
+      "options": [
+        "f⁻¹(x) = (x - 4)/3",
+        "f⁻¹(x) = 3x + 4",
+        "f⁻¹(x) = 1/(3x - 4)",
+        "f⁻¹(x) = (x + 4)/3"
+      ],
+      "answer": 3,
+      "pembahasan": "y = 3x - 4 → 3x = y + 4 → x = (y + 4)/3. Jadi f⁻¹(x) = (x + 4)/3."
+    },
+    {
+      "bab": "Komposisi Fungsi dan Fungsi Invers",
+      "q": "Diketahui f(x) = x + 2 dan g(x) = 2x - 1. Nilai (f ∘ g)(3) adalah …",
+      "options": [
+        "9",
+        "7",
+        "6",
+        "11"
+      ],
+      "answer": 1,
+      "pembahasan": "g(3) = 2 × 3 - 1 = 5, lalu f(5) = 5 + 2 = 7."
+    },
+    {
+      "bab": "Komposisi Fungsi dan Fungsi Invers",
+      "q": "Invers dari fungsi f(x) = (2x + 3)/(x - 1), x ≠ 1, adalah …",
+      "options": [
+        "f⁻¹(x) = (x + 3)/(x - 2), x ≠ 2",
+        "f⁻¹(x) = (x - 3)/(x - 2), x ≠ 2",
+        "f⁻¹(x) = (x + 3)/(x + 2), x ≠ -2",
+        "f⁻¹(x) = (x - 1)/(2x + 3), x ≠ -3/2"
+      ],
+      "answer": 0,
+      "pembahasan": "y(x - 1) = 2x + 3 → xy - 2x = y + 3 → x(y - 2) = y + 3 → x = (y + 3)/(y - 2). Jadi f⁻¹(x) = (x + 3)/(x - 2)."
+    },
+    {
+      "bab": "Komposisi Fungsi dan Fungsi Invers",
+      "q": "Diketahui (f ∘ g)(x) = 6x + 7 dan f(x) = 3x - 2. Rumus fungsi g(x) adalah …",
+      "options": [
+        "2x + 5",
+        "3x + 2",
+        "6x + 9",
+        "2x + 3"
+      ],
+      "answer": 3,
+      "pembahasan": "f(g(x)) = 3g(x) - 2 = 6x + 7 → 3g(x) = 6x + 9 → g(x) = 2x + 3."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "Besar sudut pusat AOB adalah 110°. Besar sudut keliling ACB yang menghadap busur AB yang sama adalah …",
+      "options": [
+        "110°",
+        "55°",
+        "220°",
+        "70°"
+      ],
+      "answer": 1,
+      "pembahasan": "Sudut keliling = 1/2 × sudut pusat = 1/2 × 110° = 55°."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "Sebuah lingkaran berjari-jari 14 cm. Panjang busur yang dibatasi sudut pusat 90° adalah … (π = 22/7)",
+      "options": [
+        "11 cm",
+        "44 cm",
+        "154 cm",
+        "22 cm"
+      ],
+      "answer": 3,
+      "pembahasan": "Panjang busur = 90°/360° × 2 × 22/7 × 14 = 1/4 × 88 = 22 cm."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "ABCD adalah segi empat tali busur. Jika ∠A = 75° dan ∠B = 98°, besar ∠C adalah …",
+      "options": [
+        "82°",
+        "105°",
+        "98°",
+        "75°"
+      ],
+      "answer": 1,
+      "pembahasan": "Sudut berhadapan pada segi empat tali busur berjumlah 180°. ∠C berhadapan dengan ∠A, jadi ∠C = 180° - 75° = 105°."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "Titik P berada di luar lingkaran berpusat O dengan jari-jari 8 cm. Jika OP = 17 cm, panjang garis singgung dari P ke lingkaran adalah …",
+      "options": [
+        "15 cm",
+        "9 cm",
+        "25 cm",
+        "√353 cm"
+      ],
+      "answer": 0,
+      "pembahasan": "Garis singgung tegak lurus jari-jari, sehingga panjangnya = √(17² - 8²) = √(289 - 64) = √225 = 15 cm."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "Sebuah lingkaran berjari-jari 14 cm. Luas tembereng yang dibatasi tali busur AB dan busur AB dengan sudut pusat AOB = 90° adalah … (π = 22/7)",
+      "options": [
+        "154 cm²",
+        "56 cm²",
+        "98 cm²",
+        "44 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "Luas juring = 1/4 × 22/7 × 14² = 154 cm². Luas segitiga AOB = 1/2 × 14 × 14 = 98 cm². Luas tembereng = 154 - 98 = 56 cm²."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Diagram pencar menunjukkan bahwa semakin lama waktu belajar siswa, semakin tinggi nilai ujiannya. Hubungan kedua variabel tersebut adalah …",
+      "options": [
+        "korelasi negatif",
+        "tidak ada korelasi",
+        "korelasi positif",
+        "korelasi negatif sempurna"
+      ],
+      "answer": 2,
+      "pembahasan": "Kedua variabel naik bersamaan, sehingga titik-titik pada diagram pencar cenderung naik dari kiri ke kanan. Ini menunjukkan korelasi positif."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Koefisien korelasi antara harga suatu barang dan jumlah permintaannya adalah r = -0,92. Arti nilai tersebut adalah …",
+      "options": [
+        "korelasi positif yang kuat",
+        "korelasi negatif yang lemah",
+        "tidak ada hubungan linear",
+        "korelasi negatif yang kuat"
+      ],
+      "answer": 3,
+      "pembahasan": "Tanda negatif menunjukkan jika harga naik, permintaan turun. Nilai |r| = 0,92 mendekati 1, sehingga hubungannya kuat."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Persamaan regresi antara lama belajar x (jam) dan nilai ujian y adalah y = 2,5x + 40. Prediksi nilai siswa yang belajar selama 8 jam adalah …",
+      "options": [
+        "60",
+        "48",
+        "62,5",
+        "80"
+      ],
+      "answer": 0,
+      "pembahasan": "y = 2,5 × 8 + 40 = 20 + 40 = 60."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Data pasangan (x, y): (1, 3), (2, 5), (3, 7), (4, 9). Persamaan garis regresi yang tepat untuk data tersebut adalah …",
+      "options": [
+        "y = 2x + 1",
+        "y = x + 2",
+        "y = 2x - 1",
+        "y = 3x"
+      ],
+      "answer": 0,
+      "pembahasan": "Setiap x naik 1, y naik 2, jadi gradien b = 2. Dari titik (1, 3): 3 = 2 × 1 + a → a = 1. Semua titik tepat pada y = 2x + 1."
+    },
+    {
+      "bab": "Statistika",
+      "q": "Dari suatu data bivariat diketahui x̄ = 5, ȳ = 20, dan gradien garis regresi b = 3. Persamaan garis regresi y = a + bx adalah …",
+      "options": [
+        "y = 20 + 3x",
+        "y = 15 + 3x",
+        "y = 5 + 3x",
+        "y = 3 + 5x"
+      ],
+      "answer": 2,
+      "pembahasan": "Garis regresi melalui (x̄, ȳ), sehingga a = ȳ - b x̄ = 20 - 3 × 5 = 5. Jadi y = 5 + 3x."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Dari satu set kartu bridge (52 kartu) diambil satu kartu secara acak. Peluang terambil kartu As atau kartu hati adalah …",
+      "options": [
+        "17/52",
+        "1/52",
+        "4/13",
+        "1/4"
+      ],
+      "answer": 2,
+      "pembahasan": "P(As) = 4/52, P(hati) = 13/52, P(As hati) = 1/52. P = 4/52 + 13/52 - 1/52 = 16/52 = 4/13."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Sebuah dadu dan sebuah uang logam dilempar bersamaan. Peluang muncul mata dadu genap dan sisi angka pada uang logam adalah …",
+      "options": [
+        "1/2",
+        "1/12",
+        "1/4",
+        "3/4"
+      ],
+      "answer": 2,
+      "pembahasan": "Kedua kejadian saling bebas. P(genap) = 3/6 = 1/2, P(angka) = 1/2. P = 1/2 × 1/2 = 1/4."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Sebuah kotak berisi 5 bola merah dan 3 bola putih. Diambil 2 bola sekaligus secara acak. Peluang terambil keduanya bola merah adalah …",
+      "options": [
+        "25/64",
+        "5/28",
+        "3/28",
+        "5/14"
+      ],
+      "answer": 3,
+      "pembahasan": "n(S) = C(8, 2) = 28 dan n(A) = C(5, 2) = 10. P = 10/28 = 5/14."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Di sebuah kelas berisi 40 siswa, 24 siswa menyukai matematika, 18 siswa menyukai fisika, dan 10 siswa menyukai keduanya. Seorang siswa dipilih dan diketahui ia menyukai fisika. Peluang siswa tersebut juga menyukai matematika adalah …",
+      "options": [
+        "5/12",
+        "5/9",
+        "1/4",
+        "3/5"
+      ],
+      "answer": 1,
+      "pembahasan": "Peluang bersyarat: P(M|F) = n(M ∩ F)/n(F) = 10/18 = 5/9."
+    },
+    {
+      "bab": "Peluang",
+      "q": "Dua dadu dilempar bersamaan. Diketahui jumlah mata dadu yang muncul adalah 8. Peluang salah satu dadu menunjukkan mata 3 adalah …",
+      "options": [
+        "1/18",
+        "5/36",
+        "2/5",
+        "1/5"
+      ],
+      "answer": 2,
+      "pembahasan": "Jumlah 8: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 kemungkinan. Yang memuat mata 3: (3,5) dan (5,3). P = 2/5."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa saja yang dipelajari di Matematika kelas 11 Kurikulum Merdeka?",
+      "a": "Matematika umum kelas 11 biasanya terdiri atas komposisi fungsi dan fungsi invers serta lingkaran di semester 1, kemudian statistika (data bivariat dan regresi) serta peluang kejadian majemuk di semester 2. Jika kamu mengambil Matematika Tingkat Lanjut, ada bab tambahan seperti polinomial dan matriks yang dipelajari secara terpisah."
+    },
+    {
+      "q": "Bagaimana cara cepat mencari invers fungsi pecahan?",
+      "a": "Untuk f(x) = (ax + b)/(cx + d), inversnya adalah f⁻¹(x) = (-dx + b)/(cx - a). Caranya, tukar posisi a dan d lalu ubah tanda keduanya. Meski begitu, pahami juga cara manualnya, yaitu menulis y = f(x), menyatakan x dalam y, lalu menukar variabelnya, agar kamu tetap bisa mengerjakan soal yang bentuknya berbeda."
+    },
+    {
+      "q": "Apa bedanya kejadian saling lepas dan kejadian saling bebas?",
+      "a": "Kejadian saling lepas tidak dapat terjadi bersamaan, misalnya muncul mata 2 dan mata 5 pada satu kali lemparan dadu, sehingga peluang irisannya nol. Kejadian saling bebas dapat terjadi bersamaan tetapi tidak saling memengaruhi, misalnya hasil lemparan koin dan hasil lemparan dadu. Peluang irisannya adalah hasil kali kedua peluang."
+    },
+    {
+      "q": "Bagaimana strategi belajar untuk asesmen sumatif akhir semester kelas 11?",
+      "a": "Kelompokkan materi per bab, lalu buat ringkasan rumus pada satu lembar kertas. Kerjakan latihan soal campuran agar terbiasa mengenali jenis soal dengan cepat. Untuk statistika dan peluang, banyak berlatih soal cerita karena sering menjadi soal HOTS. Setelah latihan, periksa pembahasan setiap soal yang salah dan ulangi soal serupa sampai lancar."
+    }
+  ]
+}

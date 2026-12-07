@@ -1,0 +1,244 @@
+{
+  "slug": "soal-biologi-kelas-12",
+  "mapel": "Biologi",
+  "kelas": 12,
+  "jenjang": "SMA",
+  "title": "Soal Biologi Kelas 12 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Biologi kelas 12 Kurikulum Merdeka dengan kunci jawaban, pembahasan lengkap, dan rangkuman materi dari pertumbuhan hingga evolusi.",
+  "intro": "Halaman ini merangkum materi Biologi kelas 12 SMA Kurikulum Merdeka untuk semester 1 dan 2: pertumbuhan dan perkembangan, metabolisme sel, substansi genetika, pewarisan sifat, mutasi, dan evolusi. Setiap bab dilengkapi poin penting, contoh, serta latihan soal pilihan ganda dengan pembahasan.",
+  "bab": [
+    {
+      "judul": "Pertumbuhan dan Perkembangan",
+      "semester": 1,
+      "ringkasan": "Pertumbuhan adalah pertambahan ukuran yang bersifat kuantitatif dan tidak dapat kembali (irreversibel), sedangkan perkembangan adalah proses menuju kedewasaan yang bersifat kualitatif. Pada tumbuhan, pertumbuhan primer terjadi di meristem ujung batang dan akar, sedangkan pertumbuhan sekunder terjadi karena aktivitas kambium. Pertumbuhan dipengaruhi faktor internal, yaitu gen dan hormon (auksin, giberelin, sitokinin, etilen, asam absisat), serta faktor eksternal seperti cahaya, suhu, air, dan nutrisi. Cahaya dapat menghambat kerja auksin, sehingga kecambah di tempat gelap tumbuh lebih panjang (etiolasi).",
+      "poin": [
+        "Auksin: pemanjangan sel, berperan dalam fototropisme",
+        "Giberelin: pemanjangan batang dan perkecambahan biji",
+        "Sitokinin: merangsang pembelahan sel dan menunda penuaan daun",
+        "Etilen: pematangan buah; asam absisat: dormansi dan menutup stomata",
+        "Pertumbuhan dapat diukur dengan auksanometer"
+      ]
+    },
+    {
+      "judul": "Metabolisme Sel",
+      "semester": 1,
+      "ringkasan": "Metabolisme adalah seluruh reaksi kimia di dalam sel, terdiri atas katabolisme (penguraian yang melepas energi) dan anabolisme (penyusunan yang memerlukan energi). Reaksi ini dikatalisis oleh enzim, yaitu protein yang bekerja spesifik dan dipengaruhi suhu, pH, serta inhibitor. Contoh katabolisme adalah respirasi aerob yang berlangsung melalui glikolisis, dekarboksilasi oksidatif, siklus Krebs, dan transpor elektron. Saat kekurangan oksigen, sel dapat melakukan fermentasi. Contoh anabolisme adalah fotosintesis, yang terdiri atas reaksi terang di membran tilakoid dan reaksi gelap (siklus Calvin) di stroma.",
+      "poin": [
+        "Glikolisis (sitoplasma): 1 glukosa → 2 piruvat + 2 ATP bersih + 2 NADH",
+        "Siklus Krebs berlangsung di matriks mitokondria; transpor elektron di membran dalam mitokondria",
+        "Reaksi terang (tilakoid) menghasilkan ATP, NADPH, dan O₂",
+        "Siklus Calvin (stroma) memfiksasi CO₂ menjadi glukosa",
+        "Fermentasi asam laktat terjadi pada otot; fermentasi alkohol pada ragi"
+      ]
+    },
+    {
+      "judul": "Substansi Genetika",
+      "semester": 1,
+      "ringkasan": "Substansi genetika meliputi kromosom, gen, DNA, dan RNA. DNA berbentuk rantai ganda berpilin (double helix) yang tersusun dari nukleotida berupa gula deoksiribosa, gugus fosfat, dan basa nitrogen (adenin, timin, guanin, sitosin). Pasangan basanya selalu A dengan T dan G dengan C. RNA berupa rantai tunggal dengan gula ribosa dan basa urasil sebagai pengganti timin. Informasi genetik diekspresikan melalui sintesis protein: transkripsi DNA menjadi mRNA di inti sel, lalu translasi mRNA menjadi rantai asam amino di ribosom dengan bantuan tRNA.",
+      "poin": [
+        "Pasangan basa DNA: A–T dan G–C; pada RNA, A berpasangan dengan U",
+        "Hukum Chargaff: %A = %T dan %G = %C",
+        "Transkripsi: DNA template → mRNA (di nukleus)",
+        "Translasi: mRNA → polipeptida (di ribosom); kodon start AUG",
+        "Satu kodon = tiga basa yang mengode satu asam amino"
+      ],
+      "contoh": "Jika DNA template 3'-TAC-5', maka kodon mRNA-nya 5'-AUG-3' (kodon start, mengode metionin)."
+    },
+    {
+      "judul": "Pewarisan Sifat",
+      "semester": 2,
+      "ringkasan": "Pewarisan sifat dijelaskan oleh hukum Mendel. Hukum Mendel I (segregasi) menyatakan bahwa pasangan alel memisah saat pembentukan gamet, sedangkan hukum Mendel II (asortasi bebas) menyatakan bahwa alel dari gen berbeda bergabung secara bebas. Persilangan monohibrid dominan penuh menghasilkan perbandingan fenotipe F2 3 : 1, dan dihibrid 9 : 3 : 3 : 1. Uji silang (test cross) dengan induk homozigot resesif dipakai untuk mengetahui genotipe individu. Pada manusia, beberapa sifat terpaut kromosom X, seperti buta warna dan hemofilia, sehingga lebih sering muncul pada laki-laki.",
+      "poin": [
+        "Monohibrid Aa × Aa: genotipe 1 AA : 2 Aa : 1 aa, fenotipe 3 : 1",
+        "Dihibrid AaBb × AaBb: fenotipe 9 : 3 : 3 : 1",
+        "Test cross Aa × aa menghasilkan 1 : 1",
+        "Buta warna terpaut X resesif: perempuan carrier XᶜX, laki-laki buta warna XᶜY",
+        "Peluang gabungan dua gen bebas = hasil kali peluang masing-masing"
+      ]
+    },
+    {
+      "judul": "Mutasi",
+      "semester": 2,
+      "ringkasan": "Mutasi adalah perubahan materi genetik yang dapat diwariskan. Berdasarkan tingkatannya, mutasi dibedakan menjadi mutasi gen (mutasi titik) dan mutasi kromosom. Mutasi gen meliputi substitusi basa (transisi dan transversi) serta pergeseran kerangka baca akibat insersi atau delesi basa. Mutasi kromosom dapat berupa perubahan struktur (delesi, duplikasi, inversi, translokasi) atau perubahan jumlah kromosom (aneuploidi dan poliploidi). Mutasi dapat dipicu oleh mutagen fisik seperti sinar UV dan radiasi, mutagen kimia, atau mutagen biologis seperti virus.",
+      "poin": [
+        "Transisi: purin ↔ purin (A ↔ G) atau pirimidin ↔ pirimidin (C ↔ T)",
+        "Transversi: purin ↔ pirimidin",
+        "Insersi atau delesi satu basa menggeser kerangka baca (frameshift)",
+        "Sindrom Down: trisomi kromosom 21 (47 kromosom)",
+        "Sindrom Turner: 45,X; sindrom Klinefelter: 47,XXY"
+      ]
+    },
+    {
+      "judul": "Evolusi",
+      "semester": 2,
+      "ringkasan": "Evolusi adalah perubahan makhluk hidup secara bertahap dalam waktu yang sangat lama. Teori evolusi berkembang dari pandangan Lamarck tentang pewarisan sifat yang diperoleh hingga teori seleksi alam Charles Darwin dalam buku On the Origin of Species (1859). Bukti evolusi antara lain fosil, organ homolog dan analog, embriologi perbandingan, organ vestigial, serta kesamaan DNA dan protein. Mekanisme evolusi meliputi mutasi, seleksi alam, aliran gen, dan pergeseran genetik. Frekuensi alel dalam populasi yang stabil dapat dihitung dengan hukum Hardy-Weinberg.",
+      "poin": [
+        "Organ homolog: asal sama, fungsi berbeda (sayap kelelawar dan lengan manusia)",
+        "Organ analog: asal berbeda, fungsi sama (sayap burung dan sayap serangga)",
+        "Hardy-Weinberg: p + q = 1 dan p² + 2pq + q² = 1",
+        "Syarat Hardy-Weinberg: populasi besar, kawin acak, tanpa mutasi, migrasi, dan seleksi"
+      ],
+      "contoh": "Jika frekuensi alel resesif q = 0,3, maka p = 0,7 dan frekuensi heterozigot 2pq = 2 × 0,7 × 0,3 = 0,42."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Pertumbuhan dan Perkembangan",
+      "q": "Hormon tumbuhan yang berfungsi merangsang pembelahan sel dan menunda penuaan daun adalah …",
+      "options": ["Auksin", "Giberelin", "Sitokinin", "Asam absisat"],
+      "answer": 2,
+      "pembahasan": "Sitokinin merangsang pembelahan sel (sitokinesis) dan menunda penuaan daun. Asam absisat justru berperan dalam dormansi dan pengguguran daun."
+    },
+    {
+      "bab": "Pertumbuhan dan Perkembangan",
+      "q": "Tanaman di dekat jendela tumbuh membengkok ke arah datangnya cahaya. Hal ini terjadi karena …",
+      "options": ["Auksin menumpuk di sisi yang terkena cahaya", "Giberelin rusak oleh cahaya", "Etilen menghambat pertumbuhan sisi yang gelap", "Auksin berpindah ke sisi yang gelap sehingga sisi itu tumbuh lebih cepat"],
+      "answer": 3,
+      "pembahasan": "Cahaya membuat auksin berpindah ke sisi batang yang gelap. Sel di sisi gelap memanjang lebih cepat sehingga batang membengkok ke arah cahaya (fototropisme)."
+    },
+    {
+      "bab": "Pertumbuhan dan Perkembangan",
+      "q": "Kecambah kacang hijau yang ditanam di tempat gelap tumbuh lebih panjang, tetapi pucat dan lemah. Penjelasan yang paling tepat adalah …",
+      "options": ["Auksin tidak terurai oleh cahaya sehingga pemanjangan sel berlangsung lebih cepat", "Klorofil terbentuk lebih banyak di tempat gelap", "Fotosintesis berlangsung lebih cepat di tempat gelap", "Giberelin tidak dapat bekerja di tempat gelap"],
+      "answer": 0,
+      "pembahasan": "Cahaya menghambat kerja auksin. Di tempat gelap auksin tetap aktif sehingga batang memanjang cepat (etiolasi), tetapi klorofil tidak terbentuk sehingga kecambah pucat."
+    },
+    {
+      "bab": "Metabolisme Sel",
+      "q": "Pernyataan yang benar tentang sifat enzim adalah …",
+      "options": ["Ikut bereaksi dan habis setelah reaksi selesai", "Bekerja spesifik terhadap substrat tertentu", "Tidak terpengaruh oleh perubahan suhu", "Tersusun atas lemak"],
+      "answer": 1,
+      "pembahasan": "Enzim adalah protein yang bekerja spesifik (sesuai teori lock and key), tidak habis setelah reaksi, dan kerjanya dipengaruhi suhu serta pH."
+    },
+    {
+      "bab": "Metabolisme Sel",
+      "q": "Hasil bersih glikolisis dari satu molekul glukosa adalah …",
+      "options": ["2 piruvat, 4 ATP, dan 2 FADH₂", "1 piruvat, 2 ATP, dan 2 NADH", "2 asetil KoA, 2 ATP, dan 2 CO₂", "2 piruvat, 2 ATP, dan 2 NADH"],
+      "answer": 3,
+      "pembahasan": "Glikolisis memecah 1 glukosa menjadi 2 asam piruvat. Terbentuk 4 ATP tetapi 2 ATP dipakai, sehingga hasil bersihnya 2 ATP, ditambah 2 NADH."
+    },
+    {
+      "bab": "Metabolisme Sel",
+      "q": "Reaksi terang fotosintesis berlangsung di … dan menghasilkan …",
+      "options": ["Stroma; glukosa", "Matriks mitokondria; CO₂", "Membran tilakoid; ATP, NADPH, dan O₂", "Sitoplasma; asam piruvat"],
+      "answer": 2,
+      "pembahasan": "Reaksi terang terjadi di membran tilakoid. Energi cahaya dipakai untuk memecah air (fotolisis) sehingga dihasilkan O₂, ATP, dan NADPH untuk siklus Calvin."
+    },
+    {
+      "bab": "Metabolisme Sel",
+      "q": "Setelah berlari jauh, otot kaki terasa pegal. Penyebabnya adalah …",
+      "options": ["Sel otot melakukan fermentasi asam laktat karena kekurangan oksigen", "Sel otot menghasilkan alkohol", "Sel otot menghasilkan ATP berlebihan", "Siklus Krebs di sel otot berhenti karena kelebihan oksigen"],
+      "answer": 0,
+      "pembahasan": "Saat oksigen tidak mencukupi, sel otot memperoleh energi melalui fermentasi yang menghasilkan asam laktat. Penumpukan asam laktat berkaitan dengan rasa lelah dan pegal."
+    },
+    {
+      "bab": "Substansi Genetika",
+      "q": "Basa nitrogen yang hanya terdapat pada RNA dan tidak terdapat pada DNA adalah …",
+      "options": ["Urasil", "Timin", "Adenin", "Sitosin"],
+      "answer": 0,
+      "pembahasan": "RNA mengandung urasil sebagai pengganti timin. Adenin dan sitosin terdapat pada DNA maupun RNA."
+    },
+    {
+      "bab": "Substansi Genetika",
+      "q": "Urutan basa DNA template adalah 3'-TAC GGA TCC-5'. Urutan mRNA hasil transkripsinya adalah …",
+      "options": ["5'-ATG CCT AGG-3'", "5'-UAC GGA UCC-3'", "5'-AUG CCU AGG-3'", "5'-AUG GGU AGG-3'"],
+      "answer": 2,
+      "pembahasan": "Pasangan basa transkripsi: T → A, A → U, G → C, C → G. TAC → AUG, GGA → CCU, TCC → AGG. Jadi mRNA = 5'-AUG CCU AGG-3'. Pilihan ATG... salah karena RNA tidak mengandung timin."
+    },
+    {
+      "bab": "Substansi Genetika",
+      "q": "Suatu molekul DNA mengandung adenin sebanyak 30%. Persentase sitosin pada DNA tersebut adalah …",
+      "options": ["30%", "40%", "70%", "20%"],
+      "answer": 3,
+      "pembahasan": "A = T = 30%, sehingga A + T = 60%. Sisanya G + C = 40%, dan karena G = C, maka sitosin = 20%."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Kacang ercis batang tinggi heterozigot (Tt) disilangkan dengan sesamanya. Jika T dominan penuh, perbandingan fenotipe keturunannya adalah …",
+      "options": ["1 : 1", "1 : 2 : 1", "3 : 1", "9 : 3 : 3 : 1"],
+      "answer": 2,
+      "pembahasan": "Tt × Tt → 1 TT : 2 Tt : 1 tt. TT dan Tt sama-sama tinggi, sehingga fenotipe tinggi : pendek = 3 : 1."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Pada persilangan BbKk × BbKk (kedua gen bebas), peluang munculnya keturunan bergenotipe bbkk adalah …",
+      "options": ["1/16", "3/16", "9/16", "1/4"],
+      "answer": 0,
+      "pembahasan": "Peluang bb dari Bb × Bb = 1/4, dan peluang kk dari Kk × Kk = 1/4. Peluang bbkk = 1/4 × 1/4 = 1/16."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Tanaman batang tinggi (Tt) diuji silang dengan tanaman batang pendek (tt). Perbandingan fenotipe keturunannya adalah …",
+      "options": ["3 tinggi : 1 pendek", "1 tinggi : 1 pendek", "1 : 2 : 1", "Semua tinggi"],
+      "answer": 1,
+      "pembahasan": "Tt menghasilkan gamet T dan t, sedangkan tt hanya menghasilkan gamet t. Keturunan: Tt (tinggi) dan tt (pendek) dengan perbandingan 1 : 1."
+    },
+    {
+      "bab": "Pewarisan Sifat",
+      "q": "Seorang ayah berpenglihatan normal menikah dengan ibu normal pembawa (carrier) buta warna. Peluang lahirnya anak laki-laki buta warna dari seluruh kemungkinan anak adalah …",
+      "options": ["0%", "50%", "75%", "25%"],
+      "answer": 3,
+      "pembahasan": "XY × XᶜX → XX, XᶜX, XY, XᶜY, masing-masing 1/4. Anak laki-laki buta warna (XᶜY) = 1/4 = 25% dari seluruh anak."
+    },
+    {
+      "bab": "Mutasi",
+      "q": "Sindrom Down disebabkan oleh …",
+      "options": ["Monosomi kromosom X", "Trisomi kromosom 18", "Trisomi kromosom 21", "Kelebihan kromosom Y"],
+      "answer": 2,
+      "pembahasan": "Penderita sindrom Down memiliki tiga kromosom nomor 21 (trisomi 21) sehingga jumlah kromosomnya 47. Trisomi 18 adalah sindrom Edwards, monosomi X adalah sindrom Turner."
+    },
+    {
+      "bab": "Mutasi",
+      "q": "Penggantian basa adenin oleh guanin pada DNA disebut …",
+      "options": ["Transversi", "Transisi", "Delesi", "Inversi"],
+      "answer": 1,
+      "pembahasan": "Adenin dan guanin sama-sama purin. Penggantian purin dengan purin (atau pirimidin dengan pirimidin) disebut transisi."
+    },
+    {
+      "bab": "Mutasi",
+      "q": "Mutasi berikut yang paling mungkin mengubah seluruh urutan asam amino setelah titik mutasi adalah …",
+      "options": ["Substitusi satu basa", "Mutasi diam (silent)", "Transisi A menjadi G", "Insersi satu basa"],
+      "answer": 3,
+      "pembahasan": "Penambahan satu basa menggeser kerangka baca (frameshift), sehingga semua kodon sesudahnya berubah. Substitusi hanya mengubah satu kodon, bahkan bisa tidak mengubah asam amino sama sekali."
+    },
+    {
+      "bab": "Evolusi",
+      "q": "Tokoh yang mengemukakan teori seleksi alam melalui buku On the Origin of Species adalah …",
+      "options": ["Charles Darwin", "Jean-Baptiste Lamarck", "Gregor Mendel", "August Weismann"],
+      "answer": 0,
+      "pembahasan": "Charles Darwin menerbitkan On the Origin of Species pada 1859 dan menjelaskan evolusi melalui seleksi alam. Mendel dikenal sebagai bapak genetika."
+    },
+    {
+      "bab": "Evolusi",
+      "q": "Pasangan organ berikut yang merupakan organ homolog adalah …",
+      "options": ["Sayap kelelawar dan sayap kupu-kupu", "Sayap burung dan sayap serangga", "Sayap kelelawar dan lengan manusia", "Insang ikan dan paru-paru mamalia"],
+      "answer": 2,
+      "pembahasan": "Sayap kelelawar dan lengan manusia memiliki susunan tulang dengan asal yang sama, meskipun fungsinya berbeda. Sayap burung dan sayap serangga adalah contoh organ analog."
+    },
+    {
+      "bab": "Evolusi",
+      "q": "Dalam populasi 10.000 orang terdapat 1 orang albino (aa). Jika populasi dalam kesetimbangan Hardy-Weinberg, jumlah orang heterozigot pembawa albino adalah …",
+      "options": ["99 orang", "198 orang", "1.980 orang", "9.801 orang"],
+      "answer": 1,
+      "pembahasan": "q² = 1/10.000 = 0,0001, jadi q = 0,01 dan p = 0,99. Heterozigot 2pq = 2 × 0,99 × 0,01 = 0,0198. Jumlahnya 0,0198 × 10.000 = 198 orang."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa yang paling banyak keluar di ujian Biologi kelas 12?",
+      "a": "Pewarisan sifat dan substansi genetika hampir selalu muncul karena banyak soal hitungan, seperti rasio persilangan, peluang, dan urutan basa. Metabolisme juga sering diujikan, terutama tahapan respirasi dan fotosintesis. Di semester 2, mutasi dan evolusi biasanya keluar dalam bentuk soal konsep serta perhitungan Hardy-Weinberg. Tetap cek kisi-kisi dari guru untuk memastikan cakupannya."
+    },
+    {
+      "q": "Bagaimana cara cepat mengerjakan soal persilangan dihibrid?",
+      "a": "Pisahkan setiap gen, hitung peluangnya masing-masing, lalu kalikan. Misalnya peluang bbkk dari BbKk × BbKk adalah 1/4 × 1/4 = 1/16. Cara ini jauh lebih cepat daripada membuat diagram Punnett 16 kotak dan mengurangi risiko salah hitung. Gunakan diagram lengkap hanya jika soal meminta seluruh perbandingan genotipe."
+    },
+    {
+      "q": "Apa trik menghafal tahapan respirasi sel?",
+      "a": "Ingat urutan glikolisis, dekarboksilasi oksidatif, siklus Krebs, lalu transpor elektron, beserta tempatnya: sitoplasma, matriks mitokondria, matriks mitokondria, dan membran dalam mitokondria. Buat tabel kecil berisi input, output, dan jumlah ATP di setiap tahap. Ingat bahwa transpor elektron menghasilkan ATP paling banyak dan memerlukan oksigen sebagai penerima elektron terakhir."
+    },
+    {
+      "q": "Bagaimana cara belajar Biologi kelas 12 menjelang ujian akhir?",
+      "a": "Mulailah dari bab yang paling banyak hitungan, yaitu substansi genetika dan pewarisan sifat, karena butuh latihan berulang. Buat ringkasan satu halaman per bab berisi istilah kunci, rumus, dan contoh. Setelah itu kerjakan soal campuran dari semua bab dengan batas waktu, lalu baca pembahasan untuk setiap jawaban yang salah. Ulangi bagian yang lemah beberapa hari kemudian agar ingatan lebih kuat."
+    }
+  ]
+}

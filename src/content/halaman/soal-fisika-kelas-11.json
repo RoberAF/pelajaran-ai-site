@@ -1,0 +1,231 @@
+{
+  "slug": "soal-fisika-kelas-11",
+  "mapel": "Fisika",
+  "kelas": 11,
+  "jenjang": "SMA",
+  "title": "Soal Fisika Kelas 11 + Kunci Jawaban & Rangkuman Materi",
+  "description": "Latihan 20 soal Fisika kelas 11 SMA Kurikulum Merdeka beserta kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi vektor hingga gelombang.",
+  "intro": "Halaman ini merangkum materi Fisika kelas 11 SMA Kurikulum Merdeka untuk semester 1 dan 2: vektor, kinematika, dinamika partikel, fluida, serta gelombang dan bunyi. Setiap bab dilengkapi rangkuman, rumus penting, dan contoh soal. Setelah itu, uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Vektor",
+      "semester": 1,
+      "ringkasan": "Vektor adalah besaran yang memiliki nilai dan arah, seperti perpindahan, kecepatan, dan gaya. Vektor dapat digambarkan sebagai anak panah atau ditulis dalam vektor satuan i dan j. Dua vektor dijumlahkan dengan metode jajaran genjang, poligon, atau dengan menguraikannya ke komponen sumbu x dan y. Resultan dua vektor yang membentuk sudut θ dihitung dengan rumus kosinus. Jika kedua vektor saling tegak lurus, resultannya cukup dihitung dengan teorema Pythagoras. Penguraian vektor memakai sinus dan kosinus sudut terhadap sumbu x.",
+      "poin": [
+        "Resultan dua vektor: R = √(F₁² + F₂² + 2F₁F₂ cos θ)",
+        "Komponen vektor: Fx = F cos θ, Fy = F sin θ",
+        "Besar vektor A = ai + bj adalah |A| = √(a² + b²)",
+        "Dua vektor tegak lurus: R = √(F₁² + F₂²)"
+      ],
+      "contoh": "Vektor 3 N ke timur dan 4 N ke utara menghasilkan resultan √(9 + 16) = 5 N."
+    },
+    {
+      "judul": "Kinematika",
+      "semester": 1,
+      "ringkasan": "Kinematika kelas 11 memperdalam analisis gerak dua dimensi, yaitu gerak parabola dan gerak melingkar. Gerak parabola merupakan gabungan GLB pada sumbu horizontal dan GLBB pada sumbu vertikal. Kecepatan awal diuraikan menjadi v₀ cos α (horizontal) dan v₀ sin α (vertikal). Dari sini kita dapat menghitung tinggi maksimum, waktu di udara, dan jangkauan. Gerak melingkar beraturan memiliki kecepatan sudut tetap, dengan percepatan sentripetal yang selalu mengarah ke pusat lingkaran. Hubungan besaran linear dan sudut adalah v = ωr.",
+      "poin": [
+        "Tinggi maksimum: h = v₀² sin² α / (2g)",
+        "Jangkauan: R = v₀² sin 2α / g (maksimum saat α = 45°)",
+        "ω = 2πf; v = ωr",
+        "Percepatan sentripetal: aₛ = v²/r = ω²r"
+      ],
+      "contoh": "Roda berputar 60 putaran per menit berarti f = 1 Hz, sehingga ω = 2π rad/s."
+    },
+    {
+      "judul": "Dinamika Partikel",
+      "semester": 1,
+      "ringkasan": "Dinamika partikel menerapkan Hukum Newton pada berbagai situasi, seperti benda pada bidang miring, benda dengan gaya gesek, dan sistem katrol. Gaya gesek kinetis bernilai μk × N dan selalu berlawanan dengan arah gerak. Pada bidang miring licin, percepatan benda adalah g sin θ. Bab ini juga membahas usaha dan energi: usaha adalah hasil kali gaya searah perpindahan dengan perpindahan, sedangkan energi mekanik merupakan jumlah energi potensial dan kinetik. Tanpa gesekan, energi mekanik bernilai tetap (hukum kekekalan energi mekanik).",
+      "poin": [
+        "Gaya gesek kinetis: fk = μk × N",
+        "Bidang miring licin: a = g sin θ",
+        "Usaha: W = F × s × cos θ",
+        "Kekekalan energi mekanik: Ep₁ + Ek₁ = Ep₂ + Ek₂"
+      ],
+      "contoh": "Benda 2 kg bergerak 3 m/s memiliki energi kinetik ½ × 2 × 3² = 9 J."
+    },
+    {
+      "judul": "Fluida",
+      "semester": 2,
+      "ringkasan": "Fluida adalah zat yang dapat mengalir, yaitu zat cair dan gas. Fluida statis membahas tekanan hidrostatis yang bergantung pada massa jenis dan kedalaman, Hukum Pascal yang menjadi dasar dongkrak hidrolik, serta Hukum Archimedes tentang gaya apung pada benda yang tercelup. Fluida dinamis membahas fluida yang bergerak. Persamaan kontinuitas menyatakan debit fluida tetap sehingga kecepatan aliran lebih besar pada pipa yang lebih sempit. Hukum Bernoulli menjelaskan hubungan tekanan dan kecepatan, yang dimanfaatkan pada sayap pesawat dan alat penyemprot.",
+      "poin": [
+        "Tekanan hidrostatis: Ph = ρ × g × h",
+        "Hukum Pascal: F₁/A₁ = F₂/A₂",
+        "Gaya Archimedes: FA = ρ_fluida × g × V_tercelup",
+        "Kontinuitas: A₁v₁ = A₂v₂"
+      ],
+      "contoh": "Pada kedalaman 2 m di dalam air, Ph = 1.000 × 10 × 2 = 20.000 Pa."
+    },
+    {
+      "judul": "Gelombang dan Bunyi",
+      "semester": 2,
+      "ringkasan": "Gelombang adalah getaran yang merambat dan membawa energi tanpa memindahkan mediumnya. Berdasarkan arah getar, ada gelombang transversal dan longitudinal. Besaran penting gelombang adalah amplitudo, periode, frekuensi, panjang gelombang, dan cepat rambat. Gelombang berjalan dapat ditulis dalam persamaan y = A sin(ωt − kx). Bunyi merupakan gelombang longitudinal yang memerlukan medium. Bab ini juga membahas taraf intensitas bunyi dalam desibel serta efek Doppler, yaitu perubahan frekuensi yang terdengar karena gerak relatif sumber dan pendengar.",
+      "poin": [
+        "v = λ × f = λ / T",
+        "Persamaan gelombang: y = A sin(ωt − kx), ω = 2πf, k = 2π/λ",
+        "Taraf intensitas n sumber: TIₙ = TI₁ + 10 log n",
+        "Efek Doppler: fp = (v ± vp)/(v ∓ vs) × fs"
+      ],
+      "contoh": "Gelombang dengan λ = 2 m dan f = 10 Hz merambat dengan v = 2 × 10 = 20 m/s."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Vektor",
+      "q": "Dua gaya 6 N dan 8 N bekerja pada satu titik dan saling tegak lurus. Besar resultan kedua gaya adalah …",
+      "options": ["14 N", "2 N", "10 N", "48 N"],
+      "answer": 2,
+      "pembahasan": "R = √(6² + 8²) = √(36 + 64) = √100 = 10 N. Jawaban: 10 N."
+    },
+    {
+      "bab": "Vektor",
+      "q": "Besar vektor A = 3i + 4j adalah …",
+      "options": ["7", "5", "12", "√7"],
+      "answer": 1,
+      "pembahasan": "|A| = √(3² + 4²) = √25 = 5. Jawaban: 5."
+    },
+    {
+      "bab": "Vektor",
+      "q": "Sebuah gaya 20 N membentuk sudut 60° terhadap sumbu x positif. Komponen gaya pada sumbu x adalah …",
+      "options": ["10 N", "10√3 N", "20 N", "5 N"],
+      "answer": 0,
+      "pembahasan": "Fx = F cos 60° = 20 × ½ = 10 N. Jawaban: 10 N."
+    },
+    {
+      "bab": "Vektor",
+      "q": "Dua vektor masing-masing 5 N membentuk sudut 120° satu sama lain. Besar resultannya adalah …",
+      "options": ["5√3 N", "10 N", "0 N", "5 N"],
+      "answer": 3,
+      "pembahasan": "R = √(5² + 5² + 2 × 5 × 5 × cos 120°) = √(25 + 25 − 25) = √25 = 5 N. Jawaban: 5 N."
+    },
+    {
+      "bab": "Kinematika",
+      "q": "Bola ditendang dengan kecepatan awal 20 m/s dan sudut elevasi 30° (g = 10 m/s²). Tinggi maksimum bola adalah …",
+      "options": ["5 m", "10 m", "20 m", "15 m"],
+      "answer": 0,
+      "pembahasan": "h = v₀² sin² α / (2g) = 20² × (½)² / (2 × 10) = 400 × ¼ / 20 = 5 m. Jawaban: 5 m."
+    },
+    {
+      "bab": "Kinematika",
+      "q": "Dengan data yang sama (v₀ = 20 m/s, α = 30°, g = 10 m/s²), jangkauan horizontal bola adalah …",
+      "options": ["40 m", "20√3 m", "20 m", "10√3 m"],
+      "answer": 1,
+      "pembahasan": "R = v₀² sin 2α / g = 400 × sin 60° / 10 = 400 × ½√3 / 10 = 20√3 m (≈ 34,6 m). Jawaban: 20√3 m."
+    },
+    {
+      "bab": "Kinematika",
+      "q": "Sebuah kipas berputar dengan kecepatan 120 putaran per menit (rpm). Kecepatan sudut kipas adalah …",
+      "options": ["2π rad/s", "120 rad/s", "4π rad/s", "240π rad/s"],
+      "answer": 2,
+      "pembahasan": "f = 120 putaran / 60 s = 2 Hz. ω = 2πf = 2π × 2 = 4π rad/s. Jawaban: 4π rad/s."
+    },
+    {
+      "bab": "Kinematika",
+      "q": "Benda bergerak melingkar beraturan dengan kelajuan 4 m/s pada lintasan berjari-jari 2 m. Percepatan sentripetalnya adalah …",
+      "options": ["2 m/s²", "8 m/s²", "16 m/s²", "32 m/s²"],
+      "answer": 1,
+      "pembahasan": "aₛ = v²/r = 4²/2 = 16/2 = 8 m/s². Jawaban: 8 m/s²."
+    },
+    {
+      "bab": "Dinamika Partikel",
+      "q": "Balok 10 kg ditarik gaya mendatar 50 N di lantai kasar dengan koefisien gesek kinetis 0,2 (g = 10 m/s²). Percepatan balok adalah …",
+      "options": ["5 m/s²", "3 m/s²", "2 m/s²", "7 m/s²"],
+      "answer": 1,
+      "pembahasan": "N = mg = 100 N, fk = 0,2 × 100 = 20 N. a = (50 − 20)/10 = 3 m/s². Jawaban: 3 m/s²."
+    },
+    {
+      "bab": "Dinamika Partikel",
+      "q": "Sebuah balok meluncur pada bidang miring licin dengan sudut kemiringan 30° (g = 10 m/s²). Percepatan balok adalah …",
+      "options": ["10 m/s²", "5√3 m/s²", "5 m/s²", "2,5 m/s²"],
+      "answer": 2,
+      "pembahasan": "Pada bidang miring licin, a = g sin θ = 10 × sin 30° = 10 × ½ = 5 m/s². Jawaban: 5 m/s²."
+    },
+    {
+      "bab": "Dinamika Partikel",
+      "q": "Gaya 40 N menarik sebuah kotak dengan arah 60° terhadap lantai sehingga kotak berpindah 5 m mendatar. Usaha yang dilakukan gaya tersebut adalah …",
+      "options": ["200 J", "100√3 J", "20 J", "100 J"],
+      "answer": 3,
+      "pembahasan": "W = F × s × cos θ = 40 × 5 × cos 60° = 200 × ½ = 100 J. Jawaban: 100 J."
+    },
+    {
+      "bab": "Dinamika Partikel",
+      "q": "Benda 2 kg dilepas dari ketinggian 20 m tanpa kecepatan awal (g = 10 m/s², gesekan udara diabaikan). Kecepatan benda saat berada pada ketinggian 5 m adalah …",
+      "options": ["10√3 m/s", "20 m/s", "10 m/s", "15 m/s"],
+      "answer": 0,
+      "pembahasan": "Benda turun 15 m. Kekekalan energi: mgΔh = ½mv² → v² = 2 × 10 × 15 = 300 → v = √300 = 10√3 m/s. Jawaban: 10√3 m/s."
+    },
+    {
+      "bab": "Fluida",
+      "q": "Seorang penyelam berada pada kedalaman 5 m di bawah permukaan air (ρ = 1.000 kg/m³, g = 10 m/s²). Tekanan hidrostatis yang dialaminya adalah …",
+      "options": ["5.000 Pa", "50.000 Pa", "500 Pa", "500.000 Pa"],
+      "answer": 1,
+      "pembahasan": "Ph = ρgh = 1.000 × 10 × 5 = 50.000 Pa. Jawaban: 50.000 Pa."
+    },
+    {
+      "bab": "Fluida",
+      "q": "Dongkrak hidrolik memiliki penampang kecil 10 cm² dan penampang besar 200 cm². Jika pada penampang kecil diberi gaya 50 N, gaya yang dihasilkan pada penampang besar adalah …",
+      "options": ["2,5 N", "250 N", "1.000 N", "10.000 N"],
+      "answer": 2,
+      "pembahasan": "F₂ = F₁ × A₂/A₁ = 50 × 200/10 = 50 × 20 = 1.000 N. Jawaban: 1.000 N."
+    },
+    {
+      "bab": "Fluida",
+      "q": "Benda bervolume 0,002 m³ tercelup seluruhnya di dalam air (ρ = 1.000 kg/m³, g = 10 m/s²). Gaya apung yang dialami benda adalah …",
+      "options": ["20 N", "2 N", "200 N", "0,2 N"],
+      "answer": 0,
+      "pembahasan": "FA = ρ × g × V = 1.000 × 10 × 0,002 = 20 N. Jawaban: 20 N."
+    },
+    {
+      "bab": "Fluida",
+      "q": "Air mengalir dalam pipa berdiameter 4 cm dengan kecepatan 2 m/s, lalu masuk ke bagian pipa berdiameter 2 cm. Kecepatan air pada bagian yang sempit adalah …",
+      "options": ["4 m/s", "1 m/s", "16 m/s", "8 m/s"],
+      "answer": 3,
+      "pembahasan": "A sebanding dengan d². A₁v₁ = A₂v₂ → v₂ = v₁ × (d₁/d₂)² = 2 × (4/2)² = 2 × 4 = 8 m/s. Jawaban: 8 m/s."
+    },
+    {
+      "bab": "Gelombang dan Bunyi",
+      "q": "Gelombang pada tali memiliki frekuensi 50 Hz dan panjang gelombang 0,4 m. Cepat rambat gelombang tersebut adalah …",
+      "options": ["20 m/s", "125 m/s", "0,008 m/s", "50 m/s"],
+      "answer": 0,
+      "pembahasan": "v = λ × f = 0,4 m × 50 Hz = 20 m/s. Jawaban: 20 m/s."
+    },
+    {
+      "bab": "Gelombang dan Bunyi",
+      "q": "Persamaan gelombang berjalan y = 0,05 sin(10πt − 2πx), dengan x dan y dalam meter serta t dalam sekon. Cepat rambat gelombang tersebut adalah …",
+      "options": ["10 m/s", "5 m/s", "2 m/s", "20 m/s"],
+      "answer": 1,
+      "pembahasan": "ω = 10π → f = ω/2π = 5 Hz. k = 2π → λ = 2π/k = 1 m. v = λf = 1 × 5 = 5 m/s (atau v = ω/k = 10π/2π = 5 m/s). Jawaban: 5 m/s."
+    },
+    {
+      "bab": "Gelombang dan Bunyi",
+      "q": "Taraf intensitas bunyi sebuah mesin adalah 60 dB. Jika 10 mesin identik dinyalakan bersamaan, taraf intensitasnya menjadi …",
+      "options": ["600 dB", "61 dB", "70 dB", "80 dB"],
+      "answer": 2,
+      "pembahasan": "TIₙ = TI₁ + 10 log n = 60 + 10 log 10 = 60 + 10 = 70 dB. Jawaban: 70 dB."
+    },
+    {
+      "bab": "Gelombang dan Bunyi",
+      "q": "Ambulans membunyikan sirene 680 Hz sambil bergerak mendekati pendengar yang diam dengan kecepatan 20 m/s. Jika cepat rambat bunyi di udara 340 m/s, frekuensi yang didengar adalah …",
+      "options": ["640 Hz", "720 Hz", "700 Hz", "722,5 Hz"],
+      "answer": 3,
+      "pembahasan": "Sumber mendekat: fp = v/(v − vs) × fs = 340/(340 − 20) × 680 = 340/320 × 680 = 722,5 Hz. Jawaban: 722,5 Hz."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bab apa yang paling sering keluar di SAS Fisika kelas 11?",
+      "a": "Untuk semester 1, soal SAS banyak berasal dari Vektor, Kinematika (gerak parabola dan melingkar), dan Dinamika Partikel. Di semester 2, fokusnya Fluida serta Gelombang dan Bunyi. Bab dinamika dan fluida biasanya paling banyak soal hitungan, jadi berlatihlah menggambar diagram gaya dan menulis besaran yang diketahui sebelum memilih rumus. Cocokkan juga dengan kisi-kisi dari guru."
+    },
+    {
+      "q": "Bagaimana cara agar tidak bingung mengerjakan soal gerak parabola?",
+      "a": "Pisahkan gerak menjadi dua arah. Arah horizontal adalah GLB dengan kecepatan v₀ cos α, sedangkan arah vertikal adalah GLBB dengan kecepatan awal v₀ sin α dan percepatan −g. Hafalkan nilai sin dan cos sudut istimewa (30°, 45°, 60°, 53°). Setelah itu, rumus tinggi maksimum dan jangkauan bisa langsung dipakai atau diturunkan sendiri."
+    },
+    {
+      "q": "Apa perbedaan hukum Pascal dan hukum Archimedes?",
+      "a": "Hukum Pascal membahas tekanan yang diberikan pada fluida tertutup dan diteruskan sama besar ke segala arah, sehingga dipakai pada dongkrak dan rem hidrolik. Hukum Archimedes membahas gaya apung ke atas pada benda yang tercelup dalam fluida, besarnya sama dengan berat fluida yang dipindahkan. Ingat: Pascal tentang penerusan tekanan, Archimedes tentang gaya apung."
+    },
+    {
+      "q": "Bagaimana mengingat tanda plus dan minus pada rumus efek Doppler?",
+      "a": "Gunakan prinsip sederhana: jika sumber dan pendengar saling mendekat, frekuensi yang terdengar lebih tinggi; jika saling menjauh, frekuensinya lebih rendah. Pilih tanda pada pembilang (pendengar) dan penyebut (sumber) agar hasilnya sesuai logika itu. Misalnya, sumber mendekat berarti penyebut dikurangi (v − vs) sehingga frekuensi membesar."
+    }
+  ]
+}
