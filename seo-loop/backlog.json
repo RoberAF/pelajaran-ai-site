@@ -10,8 +10,9 @@
    "keyword": "rumus luas lingkaran",
    "volume_id": 40500,
    "source": "dataforseo-2026-12-15",
-   "status": "todo",
-   "label": "Rumus Luas Lingkaran"
+   "status": "done",
+   "label": "Rumus Luas Lingkaran",
+   "date": "2026-12-15"
   },
   {
    "slug": "rumus-pythagoras",
