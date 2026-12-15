@@ -12,10 +12,15 @@ const { page, all } = Astro.props;
 const letters = ['A', 'B', 'C', 'D'];
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const babIds = new Map(page.bab.map((b, i) => [b.judul, `bab-${i + 1}`]));
+const nameOf = (p) => p.label ?? `${p.mapel} Kelas ${p.kelas}`;
+const name = nameOf(page);
+const h1 = page.h1 ?? `Soal ${page.mapel} Kelas ${page.kelas} + Kunci Jawaban & Rangkuman`;
 
 const related = all
   .filter((p) => p.slug !== page.slug && (p.mapel === page.mapel || (p.kelas === page.kelas)))
-  .sort((a, b) => (a.mapel === page.mapel ? 0 : 1) - (b.mapel === page.mapel ? 0 : 1) || a.kelas - b.kelas)
+  .sort((a, b) =>
+    (a.mapel === page.mapel && a.kelas === page.kelas ? 0 : 1) - (b.mapel === page.mapel && b.kelas === page.kelas ? 0 : 1) ||
+    (a.mapel === page.mapel ? 0 : 1) - (b.mapel === page.mapel ? 0 : 1) || a.kelas - b.kelas)
   .slice(0, 8);
 
 const schema = [
@@ -25,13 +30,13 @@ const schema = [
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Pelajaran AI', item: new URL('/', Astro.site).href },
       { '@type': 'ListItem', position: 2, name: 'Latihan Soal', item: new URL('/latihan-soal/', Astro.site).href },
-      { '@type': 'ListItem', position: 3, name: `${page.mapel} Kelas ${page.kelas}`, item: url },
+      { '@type': 'ListItem', position: 3, name, item: url },
     ],
   },
   {
     '@context': 'https://schema.org',
     '@type': 'Quiz',
-    name: `Soal ${page.mapel} Kelas ${page.kelas}`,
+    name: `Soal ${name}`,
     about: { '@type': 'Thing', name: page.mapel },
     educationalLevel: `${page.jenjang} Kelas ${page.kelas}`,
     inLanguage: 'id',
@@ -53,9 +58,9 @@ const schema = [
 ---
 <Base title={page.title} description={page.description} schema={schema}>
   <nav class="crumbs soft"><a href="/latihan-soal/">Latihan Soal</a> › {page.jenjang} › Kelas {page.kelas}</nav>
-  <h1>Soal {page.mapel} Kelas {page.kelas} + Kunci Jawaban &amp; Rangkuman</h1>
+  <h1>{h1}</h1>
   <p class="lead">{page.intro}</p>
-  <p class="soft meta">{page.soal.length} soal pilihan ganda · {page.bab.length} bab · Kurikulum Merdeka</p>
+  <p class="soft meta">{page.soal.length} soal pilihan ganda · {page.bab.length} {page.jenis === 'kelas' ? 'bab' : 'subbab'} · Kurikulum Merdeka</p>
 
   <nav class="toc card" aria-label="Daftar isi">
     <p class="toc-h">Daftar isi</p>
@@ -68,7 +73,7 @@ const schema = [
     </ol>
   </nav>
 
-  <h2 id="rangkuman">Rangkuman Materi {page.mapel} Kelas {page.kelas}</h2>
+  <h2 id="rangkuman">Rangkuman Materi {name}</h2>
   {page.bab.map((b, i) => (
     <section class="bab" id={`bab-${i + 1}`}>
       <h3>{i + 1}. {b.judul} <span class="sem soft">Semester {b.semester}</span></h3>
@@ -80,7 +85,7 @@ const schema = [
 
   <AppCta />
 
-  <h2 id="soal">Latihan Soal {page.mapel} Kelas {page.kelas} dan Pembahasan</h2>
+  <h2 id="soal">Latihan Soal {name} dan Pembahasan</h2>
   <p class="soft">Pilih jawabanmu untuk langsung melihat benar atau salah, lalu baca pembahasannya.</p>
   <ol class="soal">
     {page.soal.map((s, i) => (
@@ -118,7 +123,7 @@ const schema = [
     <>
       <h2>Latihan Soal Lainnya</h2>
       <ul class="related">
-        {related.map((r) => <li><a href={`/${r.slug}/`}>Soal {r.mapel} Kelas {r.kelas}</a></li>)}
+        {related.map((r) => <li><a href={`/${r.slug}/`}>Soal {nameOf(r)}</a></li>)}
       </ul>
     </>
   )}

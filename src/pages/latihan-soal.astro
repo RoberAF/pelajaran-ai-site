@@ -4,15 +4,23 @@ import Base from '../layouts/Base.astro';
 import AppCta from '../components/AppCta.astro';
 
 const pages = (await getCollection('halaman')).map((p) => p.data);
-const kelasList = [...new Set(pages.map((p) => p.kelas))].sort((a, b) => a - b);
+const perKelas = pages.filter((p) => p.jenis === 'kelas');
+const kelasList = [...new Set(perKelas.map((p) => p.kelas))].sort((a, b) => a - b);
+const jenjangOf = (kelas) => (kelas <= 6 ? 'SD' : kelas <= 9 ? 'SMP' : 'SMA');
 const byKelas = kelasList.map((kelas) => ({
   kelas,
-  jenjang: kelas <= 9 ? 'SMP' : 'SMA',
-  items: pages.filter((p) => p.kelas === kelas).sort((a, b) => a.mapel.localeCompare(b.mapel, 'id')),
+  jenjang: jenjangOf(kelas),
+  items: perKelas.filter((p) => p.kelas === kelas).sort((a, b) => a.mapel.localeCompare(b.mapel, 'id')),
 }));
+const groups = [
+  { jenis: 'topik', judul: 'Soal per Topik' },
+  { jenis: 'rumus', judul: 'Rumus + Contoh Soal' },
+  { jenis: 'ujian', judul: 'Soal Ujian (TKA, ASAS, ASAT)' },
+].map((g) => ({ ...g, items: pages.filter((p) => p.jenis === g.jenis).sort((a, b) => a.kelas - b.kelas || (a.label ?? a.mapel).localeCompare(b.label ?? b.mapel, 'id')) }))
+ .filter((g) => g.items.length > 0);
 
-const title = 'Latihan Soal SMP & SMA + Kunci Jawaban dan Rangkuman';
-const description = `Kumpulan ${pages.length} halaman latihan soal SMP dan SMA Kurikulum Merdeka: soal pilihan ganda dengan kunci jawaban, pembahasan, dan rangkuman materi per bab.`;
+const title = 'Latihan Soal SD, SMP & SMA + Kunci Jawaban dan Rangkuman';
+const description = `Kumpulan ${pages.length} halaman latihan soal SD, SMP dan SMA Kurikulum Merdeka: soal pilihan ganda dengan kunci jawaban, pembahasan, dan rangkuman materi per bab.`;
 
 const schema = [{
   '@context': 'https://schema.org',
@@ -24,7 +32,7 @@ const schema = [{
 }];
 ---
 <Base title={title} description={description} schema={schema}>
-  <h1>Latihan Soal SMP &amp; SMA</h1>
+  <h1>Latihan Soal SD, SMP &amp; SMA</h1>
   <p class="lead">Soal pilihan ganda Kurikulum Merdeka per mapel dan kelas, lengkap dengan kunci jawaban, pembahasan, dan rangkuman materi setiap bab. Jawab langsung di halaman dan lihat hasilnya.</p>
 
   {byKelas.map((g) => (
@@ -33,6 +41,17 @@ const schema = [{
       <ul class="grid">
         {g.items.map((p) => (
           <li><a class="card tile" href={`/${p.slug}/`}><strong>{p.mapel}</strong><span class="soft">{p.soal.length} soal · {p.bab.length} bab</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  {groups.map((g) => (
+    <section>
+      <h2>{g.judul}</h2>
+      <ul class="grid">
+        {g.items.map((p) => (
+          <li><a class="card tile" href={`/${p.slug}/`}><strong>{p.label ?? p.mapel}</strong><span class="soft">Kelas {p.kelas} · {p.soal.length} soal</span></a></li>
         ))}
       </ul>
     </section>

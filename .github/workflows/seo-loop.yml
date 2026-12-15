@@ -1,0 +1,70 @@
+name: SEO loop — validate, merge, deploy, IndexNow
+
+# The daily cloud agent (see seo-loop/SEO_LOOP.md) pushes its work to a branch named
+# claude/seo-YYYY-MM-DD. This workflow checks it, merges it into main, deploys the site
+# and notifies IndexNow. A push by GITHUB_TOKEN does not trigger other workflows, so the
+# deploy is dispatched explicitly and awaited.
+
+on:
+  push:
+    branches: ['claude/seo-**']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: seo-loop
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+
+      - name: Validate new and changed pages
+        id: check
+        run: |
+          JSON=$(git diff --name-only --diff-filter=AM origin/main...HEAD -- 'src/content/halaman/*.json')
+          PAGES=""
+          for f in $JSON; do PAGES="$PAGES $(basename "$f" .json)/index.html"; done
+          echo "pages=$PAGES" >> "$GITHUB_OUTPUT"
+          if [ -n "$JSON" ]; then python3 .github/scripts/check_soal.py $JSON; fi
+          python3 .github/scripts/seo_check.py --root dist --site https://pelajaranai.com \
+            --sitemap dist/sitemap-0.xml $PAGES latihan-soal/index.html
+
+      - name: Merge into main
+        run: |
+          git config user.name "seo-loop[bot]"
+          git config user.email "seo-loop@users.noreply.github.com"
+          git checkout main
+          git pull --ff-only origin main
+          git merge --no-ff "origin/${GITHUB_REF_NAME}" -m "seo-loop: merge ${GITHUB_REF_NAME}"
+          git push origin main
+          git push origin --delete "${GITHUB_REF_NAME}"
+
+      - name: Deploy and wait
+        if: steps.check.outputs.pages != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run deploy.yml --ref main
+          sleep 20
+          RUN=$(gh run list --workflow deploy.yml --event workflow_dispatch --limit 1 --json databaseId -q '.[0].databaseId')
+          gh run watch "$RUN" --exit-status --interval 20
+
+      - name: IndexNow
+        if: steps.check.outputs.pages != ''
+        run: |
+          URLS="https://pelajaranai.com/latihan-soal/"
+          for p in ${{ steps.check.outputs.pages }}; do URLS="$URLS https://pelajaranai.com/${p%index.html}"; done
+          python3 .github/scripts/indexnow.py --site https://pelajaranai.com --key c122686b46444f52a6e1bb58a3e4a14c $URLS

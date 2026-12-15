@@ -6,8 +6,11 @@ const halaman = defineCollection({
   schema: z.object({
     slug: z.string(),
     mapel: z.string(),
-    kelas: z.number().int().min(7).max(12),
-    jenjang: z.enum(['SMP', 'SMA']),
+    kelas: z.number().int().min(1).max(12),
+    jenjang: z.enum(['SD', 'SMP', 'SMA']),
+    jenis: z.enum(['kelas', 'topik', 'rumus', 'ujian']).default('kelas'),
+    label: z.string().optional(),
+    h1: z.string().optional(),
     title: z.string(),
     description: z.string(),
     intro: z.string(),
@@ -17,7 +20,7 @@ const halaman = defineCollection({
       ringkasan: z.string(),
       poin: z.array(z.string()),
       contoh: z.string().optional(),
-    })).min(3),
+    })).min(1),
     soal: z.array(z.object({
       bab: z.string(),
       q: z.string(),
