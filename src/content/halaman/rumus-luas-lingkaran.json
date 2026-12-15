@@ -1,0 +1,311 @@
+{
+  "slug": "rumus-luas-lingkaran",
+  "jenis": "rumus",
+  "mapel": "Matematika",
+  "kelas": 6,
+  "jenjang": "SD",
+  "label": "Rumus Luas Lingkaran",
+  "h1": "Rumus Luas Lingkaran + Contoh Soal dan Pembahasan",
+  "title": "Rumus Luas Lingkaran + Contoh Soal, Kunci Jawaban SD",
+  "description": "Rumus luas lingkaran L = π × r² beserta cara memakai π 22/7 dan 3,14. Lengkap 20 contoh soal pilihan ganda, kunci jawaban, dan pembahasan untuk SD kelas 6.",
+  "intro": "Halaman ini menjelaskan rumus luas lingkaran untuk siswa SD kelas 6 Kurikulum Merdeka, mulai dari jari-jari dan diameter, memilih nilai π, hingga luas setengah lingkaran dan bangun gabungan. Ada contoh yang dikerjakan langkah demi langkah, lalu 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Unsur-unsur Lingkaran",
+      "semester": 2,
+      "ringkasan": "Lingkaran adalah bangun datar yang semua titik pada tepinya berjarak sama dari satu titik tetap, yaitu titik pusat. Jarak dari titik pusat ke tepi lingkaran disebut jari-jari (r). Garis lurus yang menghubungkan dua titik di tepi lingkaran dan melalui titik pusat disebut diameter (d). Panjang diameter selalu dua kali panjang jari-jari. Sebelum memakai rumus luas lingkaran, kamu harus tahu dulu apakah soal memberikan jari-jari atau diameter. Jika yang diketahui diameter, bagi dua dulu untuk mendapatkan jari-jari. Bilangan π (dibaca pi) bernilai kira-kira 3,14 atau 22/7. Pakai 22/7 jika jari-jarinya kelipatan 7, dan pakai 3,14 jika jari-jarinya bukan kelipatan 7. Contohnya, roda sepeda, piring, tutup toples, dan koin semuanya berbentuk lingkaran. Dengan memahami jari-jari dan diameter, kamu bisa mengukur benda-benda itu dengan benar. Kesalahan paling umum adalah memakai diameter seolah-olah jari-jari, sehingga hasil luasnya menjadi terlalu besar.",
+      "poin": [
+        "Diameter (d) = 2 × jari-jari (r)",
+        "Jari-jari (r) = d : 2",
+        "π = 22/7 jika r kelipatan 7; π = 3,14 jika r bukan kelipatan 7",
+        "Keliling lingkaran = 2 × π × r, bukan rumus luas"
+      ],
+      "contoh": "Sebuah lingkaran berdiameter 28 cm. Jari-jarinya = 28 : 2 = 14 cm. Karena 14 adalah kelipatan 7, gunakan π = 22/7."
+    },
+    {
+      "judul": "Menghitung Luas Lingkaran",
+      "semester": 2,
+      "ringkasan": "Rumus luas lingkaran adalah L = π × r × r, atau ditulis L = π × r². Artinya, luas lingkaran dihitung dengan mengalikan π dengan jari-jari yang dikalikan dirinya sendiri. Luas dinyatakan dalam satuan persegi, misalnya cm² atau m². Langkah mengerjakannya: pertama, cari jari-jari (bagi dua jika yang diketahui diameter). Kedua, pilih nilai π yang cocok. Ketiga, masukkan ke rumus dan hitung. Jika yang diketahui keliling, cari dahulu jari-jarinya dari rumus K = 2 × π × r. Jika yang diketahui luas dan ditanya jari-jari, hitung r² lebih dulu, lalu cari akar kuadratnya. Jika jari-jari dibuat 2 kali lebih panjang, luasnya menjadi 4 kali lebih besar. Perhatikan juga bahwa jari-jari dikalikan dua kali, bukan dikalikan dengan angka 2. Banyak siswa salah menghitung r² sebagai 2 × r. Misalnya untuk r = 10, r² adalah 10 × 10 = 100, bukan 20. Latihlah perkalian dengan 22/7 dengan cara menyederhanakan lebih dahulu agar hitunganmu lebih cepat dan teliti.",
+      "poin": [
+        "Luas lingkaran: L = π × r × r = π × r²",
+        "Jika diketahui diameter: L = ¼ × π × d × d",
+        "Mencari jari-jari dari luas: r² = L : π, lalu tarik akar",
+        "Satuan luas selalu dipangkatkan dua (cm², m²)",
+        "Jari-jari 2 kali lipat → luas 4 kali lipat"
+      ],
+      "contoh": "Hitung luas lingkaran berjari-jari 21 cm (π = 22/7). Langkah 1: r = 21 cm, kelipatan 7, jadi π = 22/7. Langkah 2: L = 22/7 × 21 × 21. Langkah 3: 22/7 × 21 = 66, lalu 66 × 21 = 1.386. Jadi luasnya 1.386 cm²."
+    },
+    {
+      "judul": "Luas Gabungan dan Bagian Lingkaran",
+      "semester": 2,
+      "ringkasan": "Banyak soal meminta luas bangun yang tersusun dari lingkaran dan bangun lain. Untuk bagian lingkaran, hitung dulu luas lingkaran penuh, lalu ambil bagiannya. Setengah lingkaran luasnya setengah dari luas lingkaran penuh, dan seperempat lingkaran luasnya seperempat dari luas lingkaran penuh. Untuk bangun gabungan, jumlahkan luas semua bagiannya, misalnya persegi ditambah setengah lingkaran. Untuk daerah arsiran, kurangkan luas bagian yang tidak diarsir dari luas keseluruhan, misalnya luas persegi dikurangi luas lingkaran di dalamnya. Gambarlah dulu bangunnya dan beri tanda ukuran yang diketahui agar kamu tidak salah menentukan jari-jari. Bentuk seperti ini sering muncul dalam soal cerita, misalnya lapangan dengan ujung melengkung, taman berbentuk lingkaran di dalam persegi, atau cincin. Ingat selalu memakai satuan luas yang sama pada seluruh bagian sebelum menjumlahkan atau mengurangkan hasilnya.",
+      "poin": [
+        "Luas ½ lingkaran = ½ × π × r²",
+        "Luas ¼ lingkaran = ¼ × π × r²",
+        "Bangun gabungan: jumlahkan luas tiap bagian",
+        "Daerah arsiran: luas keseluruhan − luas bagian yang tidak diarsir"
+      ],
+      "contoh": "Luas setengah lingkaran berjari-jari 14 cm (π = 22/7). Luas lingkaran penuh = 22/7 × 14 × 14 = 616 cm². Setengahnya = 616 : 2 = 308 cm². Jadi luasnya 308 cm²."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Unsur-unsur Lingkaran",
+      "q": "Sebuah lingkaran memiliki jari-jari 14 cm. Panjang diameternya adalah …",
+      "options": [
+        "7 cm",
+        "14 cm",
+        "28 cm",
+        "44 cm"
+      ],
+      "answer": 2,
+      "pembahasan": "Diameter = 2 × jari-jari = 2 × 14 = 28 cm."
+    },
+    {
+      "bab": "Unsur-unsur Lingkaran",
+      "q": "Diameter sebuah roda sepeda adalah 20 cm. Jari-jari roda tersebut adalah …",
+      "options": [
+        "10 cm",
+        "5 cm",
+        "20 cm",
+        "40 cm"
+      ],
+      "answer": 0,
+      "pembahasan": "Jari-jari = diameter : 2 = 20 : 2 = 10 cm."
+    },
+    {
+      "bab": "Unsur-unsur Lingkaran",
+      "q": "Rumus luas lingkaran yang benar adalah …",
+      "options": [
+        "2 × π × r",
+        "π × d",
+        "½ × π × d",
+        "π × r × r"
+      ],
+      "answer": 3,
+      "pembahasan": "Luas lingkaran = π × r × r (π × r²). Rumus 2 × π × r dan π × d adalah rumus keliling."
+    },
+    {
+      "bab": "Unsur-unsur Lingkaran",
+      "q": "Ruas garis dari titik pusat lingkaran ke tepi lingkaran disebut …",
+      "options": [
+        "diameter",
+        "jari-jari",
+        "tali busur",
+        "juring"
+      ],
+      "answer": 1,
+      "pembahasan": "Jarak dari titik pusat ke tepi lingkaran disebut jari-jari. Diameter menghubungkan dua titik di tepi dan melalui pusat."
+    },
+    {
+      "bab": "Unsur-unsur Lingkaran",
+      "q": "Sebuah lingkaran berjari-jari 7 cm. Jika π = 22/7, luasnya adalah …",
+      "options": [
+        "44 cm²",
+        "77 cm²",
+        "154 cm²",
+        "22 cm²"
+      ],
+      "answer": 2,
+      "pembahasan": "L = π × r × r = 22/7 × 7 × 7 = 22 × 7 = 154 cm²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Luas lingkaran dengan jari-jari 21 cm (π = 22/7) adalah …",
+      "options": [
+        "1.386 cm²",
+        "132 cm²",
+        "693 cm²",
+        "2.772 cm²"
+      ],
+      "answer": 0,
+      "pembahasan": "L = 22/7 × 21 × 21 = 22 × 3 × 21 = 1.386 cm²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Luas lingkaran dengan jari-jari 10 cm (π = 3,14) adalah …",
+      "options": [
+        "31,4 cm²",
+        "62,8 cm²",
+        "100 cm²",
+        "314 cm²"
+      ],
+      "answer": 3,
+      "pembahasan": "L = 3,14 × 10 × 10 = 3,14 × 100 = 314 cm²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Sebuah piring berbentuk lingkaran berdiameter 14 cm. Jika π = 22/7, luas piring tersebut adalah …",
+      "options": [
+        "308 cm²",
+        "154 cm²",
+        "616 cm²",
+        "44 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "Jari-jari = 14 : 2 = 7 cm. L = 22/7 × 7 × 7 = 154 cm²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Sebuah meja bundar berdiameter 30 cm. Dengan π = 3,14, luas permukaannya adalah …",
+      "options": [
+        "94,2 cm²",
+        "471 cm²",
+        "706,5 cm²",
+        "2.826 cm²"
+      ],
+      "answer": 2,
+      "pembahasan": "Jari-jari = 15 cm. L = 3,14 × 15 × 15 = 3,14 × 225 = 706,5 cm²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Luas lingkaran yang jari-jarinya 28 cm (π = 22/7) adalah …",
+      "options": [
+        "2.464 cm²",
+        "176 cm²",
+        "1.232 cm²",
+        "4.928 cm²"
+      ],
+      "answer": 0,
+      "pembahasan": "L = 22/7 × 28 × 28 = 22 × 4 × 28 = 2.464 cm²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Keliling sebuah lingkaran adalah 44 cm. Jika π = 22/7, luas lingkaran tersebut adalah …",
+      "options": [
+        "308 cm²",
+        "77 cm²",
+        "616 cm²",
+        "154 cm²"
+      ],
+      "answer": 3,
+      "pembahasan": "K = 2 × π × r → 44 = 2 × 22/7 × r → r = 7 cm. L = 22/7 × 7 × 7 = 154 cm²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Luas sebuah lingkaran adalah 616 cm². Jika π = 22/7, jari-jarinya adalah …",
+      "options": [
+        "7 cm",
+        "14 cm",
+        "28 cm",
+        "196 cm"
+      ],
+      "answer": 1,
+      "pembahasan": "π × r² = 616 → r² = 616 × 7/22 = 196 → r = 14 cm."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Jari-jari sebuah lingkaran diperbesar menjadi 2 kali semula. Luas lingkaran yang baru menjadi … kali luas semula.",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "8"
+      ],
+      "answer": 0,
+      "pembahasan": "Luas sebanding dengan r². Jika r menjadi 2r, luas menjadi π × (2r)² = 4 × π × r², yaitu 4 kali semula."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Sebuah kolam berbentuk lingkaran berdiameter 40 m. Dengan π = 3,14, luas kolam tersebut adalah …",
+      "options": [
+        "628 m²",
+        "2.512 m²",
+        "1.256 m²",
+        "125,6 m²"
+      ],
+      "answer": 2,
+      "pembahasan": "Jari-jari = 20 m. L = 3,14 × 20 × 20 = 3,14 × 400 = 1.256 m²."
+    },
+    {
+      "bab": "Menghitung Luas Lingkaran",
+      "q": "Tutup toples berbentuk lingkaran dengan jari-jari 10,5 cm. Jika π = 22/7, luas tutup toples tersebut adalah …",
+      "options": [
+        "66 cm²",
+        "346,5 cm²",
+        "173,25 cm²",
+        "693 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "L = 22/7 × 10,5 × 10,5 = 22 × 1,5 × 10,5 = 346,5 cm²."
+    },
+    {
+      "bab": "Luas Gabungan dan Bagian Lingkaran",
+      "q": "Luas setengah lingkaran dengan jari-jari 14 cm (π = 22/7) adalah …",
+      "options": [
+        "616 cm²",
+        "154 cm²",
+        "88 cm²",
+        "308 cm²"
+      ],
+      "answer": 3,
+      "pembahasan": "Luas lingkaran penuh = 22/7 × 14 × 14 = 616 cm². Setengahnya = 616 : 2 = 308 cm²."
+    },
+    {
+      "bab": "Luas Gabungan dan Bagian Lingkaran",
+      "q": "Luas seperempat lingkaran dengan jari-jari 14 cm (π = 22/7) adalah …",
+      "options": [
+        "154 cm²",
+        "308 cm²",
+        "77 cm²",
+        "616 cm²"
+      ],
+      "answer": 0,
+      "pembahasan": "Luas lingkaran penuh = 616 cm². Seperempatnya = 616 : 4 = 154 cm²."
+    },
+    {
+      "bab": "Luas Gabungan dan Bagian Lingkaran",
+      "q": "Di dalam persegi bersisi 14 cm terdapat lingkaran terbesar yang menyentuh keempat sisinya. Luas daerah di luar lingkaran tetapi di dalam persegi adalah … (π = 22/7)",
+      "options": [
+        "154 cm²",
+        "196 cm²",
+        "42 cm²",
+        "98 cm²"
+      ],
+      "answer": 2,
+      "pembahasan": "Luas persegi = 14 × 14 = 196 cm². Diameter lingkaran = 14 cm, jari-jari = 7 cm, luasnya 154 cm². Selisihnya 196 − 154 = 42 cm²."
+    },
+    {
+      "bab": "Luas Gabungan dan Bagian Lingkaran",
+      "q": "Sebuah bangun terdiri dari persegi bersisi 14 cm dan setengah lingkaran berdiameter 14 cm yang menempel pada salah satu sisinya. Luas bangun tersebut adalah … (π = 22/7)",
+      "options": [
+        "196 cm²",
+        "273 cm²",
+        "350 cm²",
+        "245 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "Luas persegi = 196 cm². Setengah lingkaran: r = 7 cm, luas = ½ × 154 = 77 cm². Total = 196 + 77 = 273 cm²."
+    },
+    {
+      "bab": "Luas Gabungan dan Bagian Lingkaran",
+      "q": "Sebuah cincin kertas dibuat dari lingkaran besar berjari-jari 14 cm yang bagian tengahnya dilubangi lingkaran berjari-jari 7 cm. Luas cincin tersebut adalah … (π = 22/7)",
+      "options": [
+        "154 cm²",
+        "308 cm²",
+        "770 cm²",
+        "462 cm²"
+      ],
+      "answer": 3,
+      "pembahasan": "Luas lingkaran besar = 22/7 × 14 × 14 = 616 cm². Luas lubang = 22/7 × 7 × 7 = 154 cm². Luas cincin = 616 − 154 = 462 cm²."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa rumus luas lingkaran?",
+      "a": "Rumus luas lingkaran adalah L = π × r × r atau L = π × r², dengan r adalah jari-jari. Jika soal memberi diameter, bagi dua dahulu untuk mendapat jari-jari. Hasil luas ditulis dengan satuan persegi, misalnya cm² atau m². Jangan tertukar dengan rumus keliling, yaitu K = 2 × π × r."
+    },
+    {
+      "q": "Kapan memakai π = 22/7 dan kapan π = 3,14?",
+      "a": "Pakai π = 22/7 jika jari-jari atau diameternya kelipatan 7, seperti 7, 14, 21, atau 28, karena hitungannya jadi lebih mudah. Pakai π = 3,14 jika angkanya bukan kelipatan 7, seperti 10, 15, atau 20. Biasanya soal sudah menyebutkan nilai π yang harus dipakai, jadi baca soal dengan teliti."
+    },
+    {
+      "q": "Apa beda luas dan keliling lingkaran?",
+      "a": "Keliling adalah panjang garis tepi lingkaran, dihitung dengan K = 2 × π × r dan satuannya cm atau m. Luas adalah besar daerah di dalam lingkaran, dihitung dengan L = π × r² dan satuannya cm² atau m². Keliling mengukur panjang, sedangkan luas mengukur daerah."
+    },
+    {
+      "q": "Bagaimana cara belajar luas lingkaran agar cepat paham?",
+      "a": "Mulailah dengan menghafal bahwa diameter dua kali jari-jari, lalu latih rumus L = π × r² dengan jari-jari kelipatan 7 dan angka biasa. Setelah lancar, coba soal cerita dan bangun gabungan seperti setengah lingkaran. Kerjakan 20 soal di halaman ini, lalu cocokkan jawabanmu dengan pembahasan langkah demi langkah."
+    }
+  ]
+}
