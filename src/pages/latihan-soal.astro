@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import AppCta from '../components/AppCta.astro';
 
 const pages = (await getCollection('halaman')).map((p) => p.data);
+const panduan = (await getCollection('panduan')).map((p) => p.data);
 const perKelas = pages.filter((p) => p.jenis === 'kelas');
 const kelasList = [...new Set(perKelas.map((p) => p.kelas))].sort((a, b) => a - b);
 const jenjangOf = (kelas) => (kelas <= 6 ? 'SD' : kelas <= 9 ? 'SMP' : 'SMA');
@@ -56,6 +57,17 @@ const schema = [{
       </ul>
     </section>
   ))}
+
+  {panduan.length > 0 && (
+    <section>
+      <h2>Panduan Aplikasi Belajar</h2>
+      <ul class="grid">
+        {panduan.map((p) => (
+          <li><a class="card tile" href={`/panduan/${p.slug}/`}><strong>{p.h1}</strong><span class="soft">{p.aplikasi.length} aplikasi dibandingkan</span></a></li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <AppCta />
 </Base>

@@ -34,13 +34,18 @@ jobs:
       - name: Validate new and changed pages
         id: check
         run: |
+          BAD=$(git diff --name-only origin/main...HEAD | grep -vE '^(src/content/(halaman|panduan)/[a-z0-9-]+\.json|seo-loop/(backlog\.json|LOG\.md))$' || true)
+          if [ -n "$BAD" ]; then echo "Files outside the loop's scope:"; echo "$BAD"; exit 1; fi
           JSON=$(git diff --name-only --diff-filter=AM origin/main...HEAD -- 'src/content/halaman/*.json')
+          GUIDES=$(git diff --name-only --diff-filter=AM origin/main...HEAD -- 'src/content/panduan/*.json')
           PAGES=""
           for f in $JSON; do PAGES="$PAGES $(basename "$f" .json)/index.html"; done
+          for f in $GUIDES; do PAGES="$PAGES panduan/$(basename "$f" .json)/index.html"; done
           echo "pages=$PAGES" >> "$GITHUB_OUTPUT"
           if [ -n "$JSON" ]; then python3 .github/scripts/check_soal.py $JSON; fi
+          if [ -n "$GUIDES" ]; then python3 .github/scripts/check_panduan.py $GUIDES; fi
           python3 .github/scripts/seo_check.py --root dist --site https://pelajaranai.com \
-            --sitemap dist/sitemap-0.xml $PAGES latihan-soal/index.html
+            --sitemap dist/sitemap-0.xml --forbid seo-loop/forbidden.txt $PAGES latihan-soal/index.html
 
       - name: Merge into main
         run: |

@@ -47,6 +47,7 @@ Qué hacer con los datos:
 ## Paso 2 — Elige la tarea de hoy
 
 - **Domingo**, si hay candidata a mejora: haz el 2b.
+- **Si el primer item `todo` del backlog tiene `jenis: "panduan"`:** haz el 2c.
 - **Cualquier otro caso:** haz el 2a.
 
 ### 2a. Página nueva
@@ -98,11 +99,47 @@ Coge la candidata con más impresiones.
 - No cambies el `slug`.
 - Valida igual que en el 2a.
 
+### 2c. Panduan: guía comparativa de apps (items con `jenis: "panduan"`)
+
+Es el formato «N mejores apps» de vaultaire.app («7 Best Photo Vault Apps»), que según OpenSEO es su página con más tráfico. En Google Indonesia, listados de blogs pequeños aparecen en el puesto 3 para «aplikasi belajar matematika» y en el 7 para «aplikasi jawab soal». La plantilla `src/pages/panduan/[slug].astro` publica la guía en `/panduan/<slug>/`.
+
+1. **Mira la competencia.** Abre los 5 primeros resultados de Google para la keyword (WebSearch) y apunta qué apps salen y qué preguntas responden.
+2. **Escribe `src/content/panduan/<slug>.json`,** en indonesio natural, con estos campos:
+   - `slug`, `title` (65 caracteres como mucho), `description` (de 120 a 160) y `h1`.
+   - `intro`: la respuesta corta, de 40 a 70 palabras.
+   - `diperbarui`: HOY.
+   - `kriteria`: de 3 a 5 criterios concretos.
+   - `aplikasi`: de 5 a 7.
+   - `bagian`: de 2 a 3 secciones extra, por ejemplo «cara memilih» o «tips memakai aplikasi tanpa menyontek».
+   - `faq`: de 4 a 6.
+   - `sumber`.
+3. **Cada app** lleva `nama`, `cocok_untuk`, `harga`, `platform`, `ringkasan` (de 60 a 120 palabras), `kelebihan`, `kekurangan` (al menos una) y `url` oficial.
+   - Precio, plataformas y funciones salen **solo** de la web oficial o de la página de la tienda, abiertas con WebFetch en esta ejecución. Lo que no puedas comprobar no se escribe.
+4. **Pelajaran AI** va en la lista con `"milik_kami": true` y su `nama` exacto «Pelajaran AI», con kekurangan reales.
+   - Sus datos salen de https://apps.apple.com/id/app/id6815807404. Por ejemplo: solo iOS, si lo dice la ficha.
+   - No tiene por qué ser la primera; ordénalas por para quién encaja cada una.
+5. **NUNCA:**
+   - valoraciones, estrellas, número de reseñas ni de descargas;
+   - citas de usuarios;
+   - ataques a otras apps;
+   - recomendar usar apps para copiar en exámenes.
+
+   `check_panduan.py` y `forbidden.txt` bloquean las valoraciones.
+6. **Valida:**
+
+   ```bash
+   npm run build
+   python3 .github/scripts/check_panduan.py src/content/panduan/<slug>.json
+   python3 .github/scripts/seo_check.py --root dist --site https://pelajaranai.com --sitemap dist/sitemap-0.xml --forbid seo-loop/forbidden.txt panduan/<slug>/index.html latihan-soal/index.html
+   ```
+
+7. **Marca el item** como `done` con la fecha.
+
 ## Paso 3 — Publicar
 
 ```bash
 git checkout -b claude/seo-$HOY
-git add src/content/halaman seo-loop
+git add src/content/halaman src/content/panduan seo-loop
 git commit -m "feat(seo): <slug> — <keyword>"
 git push -u origin claude/seo-$HOY
 ```
@@ -126,9 +163,9 @@ Va en el mismo commit.
 
 ## Reglas duras
 
-- **Solo puedes tocar** `src/content/halaman/*.json`, `seo-loop/backlog.json` y `seo-loop/LOG.md`.
+- **Solo puedes tocar** `src/content/halaman/*.json`, `src/content/panduan/*.json`, `seo-loop/backlog.json` y `seo-loop/LOG.md`. El workflow rechaza cualquier otro archivo.
   - Nada de plantillas, configuración, workflows ni dependencias.
   - Si hace falta cambiar una plantilla, escríbelo en el log como «Necesita humano» y para.
 - **Si la validación falla dos veces,** no publiques la página. Sube solo el `LOG.md` con el motivo, por el mismo camino de rama `claude/seo-`.
-- **No escribas nada sobre la app dentro del JSON.** La plantilla ya pone la llamada a Pelajaran AI.
+- **No escribas nada sobre la app dentro de los JSON de `halaman`:** la plantilla ya pone la llamada a Pelajaran AI. En `panduan`, la app aparece solo como una entrada más de la lista, con `milik_kami`.
 - **Una página por ejecución.** Ni lotes ni varias páginas.

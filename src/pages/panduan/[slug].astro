@@ -1,0 +1,135 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import AppCta from '../../components/AppCta.astro';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('panduan');
+  return pages.map((page) => ({ params: { slug: page.data.slug }, props: { page: page.data, all: pages.map((p) => p.data) } }));
+}
+
+const { page, all } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const tanggal = new Date(`${page.diperbarui}T00:00:00Z`).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const idOf = (i) => `app-${i + 1}`;
+const kami = page.aplikasi.find((a) => a.milik_kami);
+const others = all.filter((p) => p.slug !== page.slug);
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Pelajaran AI', item: new URL('/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'Panduan', item: new URL('/latihan-soal/', Astro.site).href },
+      { '@type': 'ListItem', position: 3, name: page.h1, item: url },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: page.h1,
+    description: page.description,
+    inLanguage: 'id',
+    datePublished: page.diperbarui,
+    dateModified: page.diperbarui,
+    mainEntityOfPage: url,
+    author: { '@type': 'Organization', name: 'Pelajaran AI', url: new URL('/', Astro.site).href },
+    publisher: { '@type': 'Organization', name: 'Pelajaran AI', url: new URL('/', Astro.site).href },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: page.h1,
+    itemListElement: page.aplikasi.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.nama, url: `${url}#${idOf(i)}` })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: page.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<Base title={page.title} description={page.description} schema={schema}>
+  <nav class="crumbs soft"><a href="/latihan-soal/">Latihan Soal</a> › Panduan</nav>
+  <h1>{page.h1}</h1>
+  <p class="lead">{page.intro}</p>
+  <p class="soft meta">Diperbarui {tanggal} · {page.aplikasi.length} aplikasi dibandingkan</p>
+  {kami && <p class="note card soft">Catatan: {kami.nama} adalah aplikasi buatan kami. Kami menuliskannya apa adanya, termasuk kekurangannya, dan data aplikasi lain kami ambil dari situs atau halaman toko aplikasinya sendiri.</p>}
+
+  <h2 id="ringkasan">Perbandingan Singkat</h2>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Aplikasi</th><th>Cocok untuk</th><th>Harga</th><th>Platform</th></tr></thead>
+      <tbody>
+        {page.aplikasi.map((a, i) => (
+          <tr><td><a href={`#${idOf(i)}`}>{a.nama}</a></td><td>{a.cocok_untuk}</td><td>{a.harga}</td><td>{a.platform}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="kriteria">Cara Kami Memilih</h2>
+  <ul>{page.kriteria.map((k) => <li>{k}</li>)}</ul>
+
+  {page.aplikasi.map((a, i) => (
+    <section class="app" id={idOf(i)}>
+      <h2>{i + 1}. {a.nama}{a.milik_kami && <span class="mine soft"> (aplikasi kami)</span>}</h2>
+      <p class="soft small">Cocok untuk: {a.cocok_untuk} · {a.harga} · {a.platform}</p>
+      <p>{a.ringkasan}</p>
+      <div class="pc">
+        <div><p class="pc-h">Kelebihan</p><ul>{a.kelebihan.map((k) => <li>{k}</li>)}</ul></div>
+        <div><p class="pc-h">Kekurangan</p><ul>{a.kekurangan.map((k) => <li>{k}</li>)}</ul></div>
+      </div>
+      <p class="small"><a href={a.url} rel="nofollow noopener" target="_blank">Situs resmi {a.nama}</a></p>
+    </section>
+  ))}
+
+  <AppCta />
+
+  {page.bagian.map((b) => (
+    <section>
+      <h2>{b.judul}</h2>
+      <p>{b.isi}</p>
+      {b.poin && <ul>{b.poin.map((p) => <li>{p}</li>)}</ul>}
+    </section>
+  ))}
+
+  <h2 id="faq">Pertanyaan Umum</h2>
+  {page.faq.map((f) => (
+    <section class="faq">
+      <h3>{f.q}</h3>
+      <p>{f.a}</p>
+    </section>
+  ))}
+
+  <h2 id="sumber">Sumber</h2>
+  <ul class="small">{page.sumber.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.nama}</a></li>)}</ul>
+
+  {others.length > 0 && (
+    <>
+      <h2>Panduan Lainnya</h2>
+      <ul class="related">{others.map((r) => <li><a href={`/panduan/${r.slug}/`}>{r.h1}</a></li>)}</ul>
+    </>
+  )}
+  <p><a href="/latihan-soal/">Lihat semua latihan soal SD, SMP &amp; SMA</a></p>
+</Base>
+
+<style>
+  .crumbs { font-size: 14px; margin-top: 20px; }
+  .crumbs a { color: var(--soft); }
+  .crumbs + h1 { margin-top: 8px; }
+  .lead { font-size: 18px; }
+  .meta, .small { font-size: 14px; }
+  .note { font-size: 15px; margin: 16px 0; }
+  .tw { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 480px; font-size: 15px; }
+  th { text-align: left; color: var(--soft); font-weight: 600; padding: 0 14px 8px 0; border-bottom: 1px solid var(--hairline); }
+  td { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+  .mine { font-size: 15px; font-weight: 500; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .pc-h { font-weight: 700; margin-bottom: 2px; }
+  .pc ul, .app ul { padding-left: 20px; margin: 0 0 8px; }
+  .related { columns: 2; padding-left: 20px; }
+  @media (max-width: 480px) { .pc { grid-template-columns: 1fr; } .related { columns: 1; } h1 { font-size: 26px; } }
+</style>

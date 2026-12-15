@@ -27,6 +27,16 @@
    "label": "Rumus Pythagoras"
   },
   {
+   "slug": "aplikasi-belajar-matematika-terbaik",
+   "jenis": "panduan",
+   "keyword": "aplikasi belajar matematika",
+   "volume_id": 720,
+   "kd": 8,
+   "notes": "Cluster: aplikasi belajar gratis 210, aplikasi belajar 1.600 (KD 34). SERP 2026-12-15 (OpenSEO): Duolingo #1, Photomath (Play) #2, listicles from sdwahdah.sch.id #3, unesa.ac.id #4, linkstudycenter #5, telkomsel.com #6, Khan Academy #7. Cover SD to SMA, free vs paid, practice vs answer apps.",
+   "source": "openseo-serp-2026-12-15",
+   "status": "todo"
+  },
+  {
    "slug": "soal-tka-sd",
    "jenis": "ujian",
    "mapel": "TKA SD",
@@ -58,6 +68,16 @@
    "keyword": "soal matematika kelas 5",
    "volume_id": 9900,
    "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "aplikasi-jawab-soal",
+   "jenis": "panduan",
+   "keyword": "aplikasi jawab soal",
+   "volume_id": 140,
+   "kd": 0,
+   "notes": "Cluster: aplikasi ai untuk belajar 110 + aplikasi menjawab soal dengan foto 70 + aplikasi jawab soal matematika 50 + aplikasi scan soal 10. SERP: edubrain.ai, monica.im, QANDA, Brainly, Question.AI, carisinyal.com listicle from 2021 at #7, Roboguru #9. Angle: understand the answer (pembahasan), not copy; include a section on using these apps honestly.",
+   "source": "openseo-serp-2026-12-15",
    "status": "todo"
   },
   {
@@ -116,6 +136,16 @@
    "keyword": "soal bahasa indonesia kelas 6",
    "volume_id": 2400,
    "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "alternatif-photomath",
+   "jenis": "panduan",
+   "keyword": "photomath",
+   "volume_id": 8100,
+   "kd": 0,
+   "notes": "Brand query: photomath.com, stores and Wikipedia own the top; third-party AI sites rank #4, #6, #8 and #9 with 'Photomath online' pages (the vaultaire.app competitor-review pattern). Honest page: what Photomath does well, where it falls short (verify on official pages), and alternatives incl. Pelajaran AI. Lower intent: do it after the two guides above.",
+   "source": "openseo-serp-2026-12-15",
    "status": "todo"
   },
   {
