@@ -12,3 +12,11 @@
 - Search Console: no disponible (sin herramienta OpenSEO en esta ejecución); se siguió el backlog.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Las rutas de enlace interno desde otras páginas no se tocaron (fuera del alcance permitido).
+
+## 2026-12-16 — página nueva
+- Tarea: nueva (`rumus`), miércoles, sin mejora (no es domingo).
+- URL: https://pelajaranai.com/rumus-pythagoras/
+- Keyword: «rumus pythagoras» (volumen ID 33.100).
+- Search Console: usado. Solo 9 filas (marca y home, sin consultas nuevas ni candidatas a mejora); se siguió el backlog.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno.
