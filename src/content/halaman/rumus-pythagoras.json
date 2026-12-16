@@ -1,0 +1,310 @@
+{
+  "slug": "rumus-pythagoras",
+  "jenis": "rumus",
+  "mapel": "Matematika",
+  "kelas": 8,
+  "jenjang": "SMP",
+  "label": "Rumus Pythagoras",
+  "h1": "Rumus Pythagoras + Contoh Soal dan Pembahasan",
+  "title": "Rumus Pythagoras + Contoh Soal dan Kunci Jawaban Kelas 8",
+  "description": "Rumus Pythagoras a² + b² = c² beserta cara mencari sisi miring dan sisi tegak. Ada 20 contoh soal pilihan ganda, kunci jawaban, dan pembahasan SMP kelas 8.",
+  "intro": "Halaman ini menjelaskan rumus Pythagoras untuk siswa SMP kelas 8 Kurikulum Merdeka: cara mencari sisi miring dan sisi tegak, mengenali tripel Pythagoras, menentukan jenis segitiga, hingga memakainya dalam soal cerita. Ada contoh yang dikerjakan langkah demi langkah, lalu 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Rumus Pythagoras dan Sisi Miring",
+      "semester": 1,
+      "ringkasan": "Teorema Pythagoras berlaku pada segitiga siku-siku, yaitu segitiga yang memiliki satu sudut 90°. Sisi di depan sudut siku-siku adalah sisi miring atau hipotenusa, dan merupakan sisi terpanjang. Dua sisi lainnya disebut sisi tegak. Bunyi teorema ini: kuadrat sisi miring sama dengan jumlah kuadrat kedua sisi tegak, ditulis c² = a² + b². Untuk mencari sisi miring, jumlahkan kuadrat kedua sisi tegak lalu tarik akarnya. Untuk mencari salah satu sisi tegak, kurangkan kuadrat sisi tegak yang diketahui dari kuadrat sisi miring, lalu tarik akarnya. Kesalahan yang paling sering terjadi adalah menjumlahkan padahal yang dicari sisi tegak, atau lupa menarik akar di akhir perhitungan. Sebelum menghitung, selalu tentukan dulu sisi mana yang miring, yaitu sisi yang berhadapan langsung dengan sudut siku-siku. Hasil perhitungan juga harus masuk akal: sisi miring selalu lebih panjang daripada sisi tegak mana pun.",
+      "poin": [
+        "Rumus: c² = a² + b², dengan c sisi miring (hipotenusa) dan a, b sisi tegak",
+        "Mencari sisi miring: c = √(a² + b²)",
+        "Mencari sisi tegak: a = √(c² − b²) atau b = √(c² − a²)",
+        "Sisi miring selalu sisi terpanjang dan berhadapan dengan sudut 90°"
+      ],
+      "contoh": "Segitiga siku-siku memiliki sisi tegak 9 cm dan 12 cm. Langkah 1: sisi yang dicari adalah sisi miring (c). Langkah 2: c² = 9² + 12² = 81 + 144 = 225. Langkah 3: c = √225 = 15 cm."
+    },
+    {
+      "judul": "Tripel Pythagoras dan Jenis Segitiga",
+      "semester": 1,
+      "ringkasan": "Tripel Pythagoras adalah tiga bilangan bulat positif a, b, dan c yang memenuhi a² + b² = c². Contoh yang paling terkenal adalah 3, 4, 5 dan 5, 12, 13. Kelipatan dari sebuah tripel juga tripel, misalnya 6, 8, 10 dan 9, 12, 15 yang berasal dari 3, 4, 5. Tripel penting lain adalah 8, 15, 17 dan 7, 24, 25. Menghafalnya membuat kamu bisa menjawab soal dengan cepat tanpa menghitung panjang. Kebalikan teorema Pythagoras juga dipakai untuk menentukan jenis segitiga jika tiga sisinya diketahui. Bandingkan kuadrat sisi terpanjang (c²) dengan jumlah kuadrat dua sisi lainnya (a² + b²). Jika sama, segitiga siku-siku. Jika a² + b² lebih besar dari c², segitiga lancip. Jika a² + b² lebih kecil dari c², segitiga tumpul. Selalu pakai sisi terpanjang sebagai c saat membandingkan, agar hasilnya tidak keliru.",
+      "poin": [
+        "Tripel Pythagoras populer: 3-4-5, 5-12-13, 8-15-17, 7-24-25",
+        "Kelipatan tripel juga tripel, misalnya 6-8-10 dan 9-12-15",
+        "a² + b² = c² → segitiga siku-siku",
+        "a² + b² > c² → lancip; a² + b² < c² → tumpul (c adalah sisi terpanjang)"
+      ],
+      "contoh": "Apakah sisi 20 cm, 21 cm, dan 29 cm membentuk segitiga siku-siku? Langkah 1: sisi terpanjang c = 29. Langkah 2: 20² + 21² = 400 + 441 = 841. Langkah 3: 29² = 841. Karena sama, segitiga tersebut siku-siku."
+    },
+    {
+      "judul": "Penerapan Teorema Pythagoras",
+      "semester": 1,
+      "ringkasan": "Rumus Pythagoras banyak dipakai untuk menyelesaikan soal bangun datar dan soal cerita. Pada persegi panjang, diagonal adalah sisi miring dari segitiga siku-siku yang dibentuk panjang dan lebar. Pada persegi dengan sisi s, diagonalnya s√2. Pada segitiga sama kaki, tinggi membagi alas menjadi dua sama panjang sehingga terbentuk segitiga siku-siku. Pada belah ketupat, kedua diagonal berpotongan tegak lurus dan saling membagi dua, sehingga sisinya adalah sisi miring dari setengah kedua diagonal. Pada bidang koordinat, jarak dua titik dihitung dari selisih x dan selisih y yang menjadi sisi tegak. Dalam soal cerita seperti tangga yang bersandar pada dinding atau orang yang berjalan ke dua arah yang saling tegak lurus, gambarlah dulu sketsa segitiga siku-siku, tandai sisi miringnya, baru masukkan angka ke rumus.",
+      "poin": [
+        "Diagonal persegi panjang = √(p² + l²)",
+        "Diagonal persegi bersisi s = s√2",
+        "Tinggi segitiga sama kaki = √(kaki² − (½ alas)²)",
+        "Jarak dua titik = √((x₂ − x₁)² + (y₂ − y₁)²)"
+      ],
+      "contoh": "Tangga 13 m bersandar pada dinding dan kakinya 5 m dari dinding. Berapa tinggi ujung tangga? Langkah 1: tangga adalah sisi miring, c = 13. Langkah 2: tinggi² = 13² − 5² = 169 − 25 = 144. Langkah 3: tinggi = √144 = 12 m."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Rumus Pythagoras dan Sisi Miring",
+      "q": "Sebuah segitiga siku-siku memiliki sisi tegak 6 cm dan 8 cm. Panjang sisi miringnya adalah …",
+      "options": [
+        "9 cm",
+        "10 cm",
+        "12 cm",
+        "14 cm"
+      ],
+      "answer": 1,
+      "pembahasan": "c² = 6² + 8² = 36 + 64 = 100, sehingga c = √100 = 10 cm."
+    },
+    {
+      "bab": "Rumus Pythagoras dan Sisi Miring",
+      "q": "Sisi tegak sebuah segitiga siku-siku adalah 5 cm dan 12 cm. Panjang hipotenusanya adalah …",
+      "options": [
+        "13 cm",
+        "15 cm",
+        "17 cm",
+        "60 cm"
+      ],
+      "answer": 0,
+      "pembahasan": "c² = 5² + 12² = 25 + 144 = 169, sehingga c = √169 = 13 cm."
+    },
+    {
+      "bab": "Rumus Pythagoras dan Sisi Miring",
+      "q": "Sisi miring segitiga siku-siku 17 cm dan salah satu sisi tegaknya 8 cm. Panjang sisi tegak yang lain adalah …",
+      "options": [
+        "9 cm",
+        "12 cm",
+        "15 cm",
+        "25 cm"
+      ],
+      "answer": 2,
+      "pembahasan": "b² = c² − a² = 17² − 8² = 289 − 64 = 225, sehingga b = √225 = 15 cm."
+    },
+    {
+      "bab": "Rumus Pythagoras dan Sisi Miring",
+      "q": "Sisi miring sebuah segitiga siku-siku 25 cm dan salah satu sisi lainnya 7 cm. Panjang sisi yang belum diketahui adalah …",
+      "options": [
+        "24 cm",
+        "18 cm",
+        "20 cm",
+        "32 cm"
+      ],
+      "answer": 0,
+      "pembahasan": "b² = 25² − 7² = 625 − 49 = 576, sehingga b = √576 = 24 cm."
+    },
+    {
+      "bab": "Tripel Pythagoras dan Jenis Segitiga",
+      "q": "Manakah yang merupakan tripel Pythagoras?",
+      "options": [
+        "4, 5, 6",
+        "6, 8, 10",
+        "5, 6, 7",
+        "7, 8, 9"
+      ],
+      "answer": 1,
+      "pembahasan": "Periksa 6² + 8² = 36 + 64 = 100 = 10². Pasangan lain tidak memenuhi a² + b² = c²."
+    },
+    {
+      "bab": "Tripel Pythagoras dan Jenis Segitiga",
+      "q": "Manakah di antara bilangan berikut yang bukan tripel Pythagoras?",
+      "options": [
+        "3, 4, 5",
+        "5, 12, 13",
+        "9, 12, 15",
+        "6, 7, 8"
+      ],
+      "answer": 3,
+      "pembahasan": "6² + 7² = 36 + 49 = 85, sedangkan 8² = 64. Karena tidak sama, 6, 7, 8 bukan tripel Pythagoras."
+    },
+    {
+      "bab": "Rumus Pythagoras dan Sisi Miring",
+      "q": "Sebuah segitiga siku-siku memiliki sisi tegak 9 cm dan 12 cm. Panjang sisi miringnya adalah …",
+      "options": [
+        "21 cm",
+        "15 cm",
+        "13 cm",
+        "14 cm"
+      ],
+      "answer": 1,
+      "pembahasan": "c² = 9² + 12² = 81 + 144 = 225, sehingga c = 15 cm. Ini kelipatan 3 dari tripel 3, 4, 5."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Sebuah persegi panjang berukuran 24 cm × 7 cm. Panjang diagonalnya adalah …",
+      "options": [
+        "25 cm",
+        "26 cm",
+        "31 cm",
+        "17 cm"
+      ],
+      "answer": 0,
+      "pembahasan": "Diagonal² = 24² + 7² = 576 + 49 = 625, sehingga diagonal = 25 cm."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Sebuah tangga 5 m disandarkan pada dinding. Kaki tangga berjarak 3 m dari dinding. Tinggi ujung tangga dari tanah adalah …",
+      "options": [
+        "2 m",
+        "3 m",
+        "4 m",
+        "8 m"
+      ],
+      "answer": 2,
+      "pembahasan": "Tinggi² = 5² − 3² = 25 − 9 = 16, sehingga tinggi = 4 m."
+    },
+    {
+      "bab": "Tripel Pythagoras dan Jenis Segitiga",
+      "q": "Segitiga dengan panjang sisi 10 cm, 24 cm, dan 26 cm adalah segitiga …",
+      "options": [
+        "lancip",
+        "tumpul",
+        "siku-siku",
+        "sama sisi"
+      ],
+      "answer": 2,
+      "pembahasan": "10² + 24² = 100 + 576 = 676 = 26². Karena memenuhi Pythagoras, segitiga itu siku-siku."
+    },
+    {
+      "bab": "Tripel Pythagoras dan Jenis Segitiga",
+      "q": "Segitiga dengan sisi 7 cm, 9 cm, dan 12 cm adalah segitiga …",
+      "options": [
+        "siku-siku",
+        "tumpul",
+        "lancip",
+        "sama kaki"
+      ],
+      "answer": 1,
+      "pembahasan": "7² + 9² = 49 + 81 = 130, sedangkan 12² = 144. Karena jumlah kuadrat dua sisi lebih kecil dari kuadrat sisi terpanjang, segitiga itu tumpul."
+    },
+    {
+      "bab": "Tripel Pythagoras dan Jenis Segitiga",
+      "q": "Segitiga dengan sisi 6 cm, 7 cm, dan 8 cm adalah segitiga …",
+      "options": [
+        "siku-siku",
+        "tumpul",
+        "sama sisi",
+        "lancip"
+      ],
+      "answer": 3,
+      "pembahasan": "6² + 7² = 85, sedangkan 8² = 64. Karena 85 > 64, semua sudutnya lancip."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Sebuah segitiga sama kaki memiliki alas 16 cm dan panjang kaki 17 cm. Tinggi segitiga tersebut adalah …",
+      "options": [
+        "8 cm",
+        "12 cm",
+        "16 cm",
+        "15 cm"
+      ],
+      "answer": 3,
+      "pembahasan": "Alas dibagi dua menjadi 8 cm. Tinggi² = 17² − 8² = 289 − 64 = 225, sehingga tinggi = 15 cm."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Panjang diagonal sebuah persegi dengan sisi 10 cm adalah …",
+      "options": [
+        "10 cm",
+        "10√2 cm",
+        "20 cm",
+        "20√2 cm"
+      ],
+      "answer": 1,
+      "pembahasan": "Diagonal² = 10² + 10² = 200, sehingga diagonal = √200 = 10√2 cm."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Diagonal-diagonal sebuah belah ketupat adalah 16 cm dan 12 cm. Panjang sisi belah ketupat tersebut adalah …",
+      "options": [
+        "14 cm",
+        "20 cm",
+        "10 cm",
+        "8 cm"
+      ],
+      "answer": 2,
+      "pembahasan": "Setengah diagonal adalah 8 cm dan 6 cm. Sisi² = 8² + 6² = 64 + 36 = 100, sehingga sisi = 10 cm."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Titik A(1, 2) dan B(4, 6) berada pada bidang koordinat. Jarak titik A ke B adalah …",
+      "options": [
+        "5 satuan",
+        "7 satuan",
+        "4 satuan",
+        "25 satuan"
+      ],
+      "answer": 0,
+      "pembahasan": "Selisih x = 3 dan selisih y = 4. Jarak² = 3² + 4² = 25, sehingga jarak = 5 satuan."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Andi berjalan 12 m ke timur, lalu 5 m ke utara. Jarak terdekat Andi dari titik awal adalah …",
+      "options": [
+        "17 m",
+        "13 m",
+        "60 m",
+        "7 m"
+      ],
+      "answer": 1,
+      "pembahasan": "Jarak² = 12² + 5² = 144 + 25 = 169, sehingga jarak = 13 m."
+    },
+    {
+      "bab": "Tripel Pythagoras dan Jenis Segitiga",
+      "q": "Tinggi sebuah segitiga sama sisi dengan panjang sisi 6 cm adalah …",
+      "options": [
+        "3√3 cm",
+        "6√3 cm",
+        "3√2 cm",
+        "9 cm"
+      ],
+      "answer": 0,
+      "pembahasan": "Alas dibagi dua menjadi 3 cm. Tinggi² = 6² − 3² = 36 − 9 = 27, sehingga tinggi = √27 = 3√3 cm."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Sebuah kapal berlayar 8 km ke barat, kemudian 15 km ke selatan. Jarak kapal dari titik keberangkatan adalah …",
+      "options": [
+        "7 km",
+        "23 km",
+        "120 km",
+        "17 km"
+      ],
+      "answer": 3,
+      "pembahasan": "Jarak² = 8² + 15² = 64 + 225 = 289, sehingga jarak = 17 km."
+    },
+    {
+      "bab": "Penerapan Teorema Pythagoras",
+      "q": "Tangga 17 m bersandar di dinding dengan kaki tangga 8 m dari dinding, sehingga ujungnya setinggi 15 m. Jika ujung tangga turun 7 m, kaki tangga bergeser menjauhi dinding sejauh …",
+      "options": [
+        "5 m",
+        "8 m",
+        "7 m",
+        "15 m"
+      ],
+      "answer": 2,
+      "pembahasan": "Tinggi baru = 15 − 7 = 8 m, jadi jarak kaki baru = √(17² − 8²) = √225 = 15 m. Pergeseran = 15 − 8 = 7 m."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa bunyi dan rumus Pythagoras?",
+      "a": "Pada segitiga siku-siku, kuadrat sisi miring sama dengan jumlah kuadrat kedua sisi tegaknya. Rumusnya c² = a² + b², dengan c sisi miring dan a, b sisi tegak. Dari rumus ini kamu bisa mencari sisi miring dengan c = √(a² + b²) atau mencari sisi tegak dengan a = √(c² − b²). Rumus hanya berlaku untuk segitiga yang punya sudut 90°."
+    },
+    {
+      "q": "Bagaimana cara mengetahui mana sisi miring?",
+      "a": "Sisi miring atau hipotenusa adalah sisi yang berhadapan dengan sudut siku-siku (90°), dan selalu sisi terpanjang pada segitiga siku-siku. Jika sudut sikunya tidak digambar, ambil sisi terpanjang sebagai c. Kesalahan paling umum adalah memakai sisi tegak sebagai c, sehingga hasilnya menjadi lebih kecil dari sisi lain, yang tidak mungkin."
+    },
+    {
+      "q": "Apa yang dimaksud tripel Pythagoras dan mana yang perlu dihafal?",
+      "a": "Tripel Pythagoras adalah tiga bilangan bulat yang memenuhi a² + b² = c². Yang paling sering muncul adalah 3-4-5, 5-12-13, 8-15-17, dan 7-24-25, termasuk kelipatannya seperti 6-8-10 dan 9-12-15. Dengan menghafalnya, kamu bisa mengecek jawaban dengan cepat, terutama pada soal pilihan ganda saat PTS, PAS, atau SAS."
+    },
+    {
+      "q": "Bagaimana cara belajar rumus Pythagoras agar cepat paham?",
+      "a": "Mulailah dengan menggambar segitiga siku-siku dan menandai sisi miringnya. Kerjakan soal mencari sisi miring dahulu, lalu soal mencari sisi tegak. Setelah itu lanjutkan ke tripel Pythagoras, jenis segitiga, dan soal cerita. Periksa setiap hasil: sisi miring harus lebih panjang daripada sisi tegak. Ulangi soal yang salah sampai langkahnya lancar."
+    }
+  ]
+}
