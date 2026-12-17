@@ -20,3 +20,10 @@
 - Search Console: usado. Solo 9 filas (marca y home, sin consultas nuevas ni candidatas a mejora); se siguió el backlog.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno.
+
+## 2026-12-17 — bloqueado (sin página)
+- Tarea prevista: panduan `aplikasi-belajar-matematika-terbaik` (primer `todo`, keyword «aplikasi belajar matematika», volumen ID 720).
+- Search Console: usado. 10 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
+- Bloqueo: WebFetch falla con `getaddrinfo ENOTFOUND` para apps.apple.com (ficha de Pelajaran AI) y www.khanacademy.org. Sin acceso a las webs oficiales no se pueden verificar precio, plataformas ni funciones, y el playbook prohíbe escribir lo no comprobado.
+- Necesita humano: permitir en la red del entorno de la tarea apps.apple.com, play.google.com y las webs oficiales de las apps a comparar (Khan Academy, Photomath, Duolingo, etc.).
+- Validación: no aplica; no se publicó ninguna página. El backlog no se ha modificado.
