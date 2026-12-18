@@ -47,7 +47,7 @@ Qué hacer con los datos:
 ## Paso 2 — Elige la tarea de hoy
 
 - **Domingo**, si hay candidata a mejora: haz el 2b.
-- **Si el primer item `todo` del backlog tiene `jenis: "panduan"`:** haz el 2c.
+- **Si el primer item `todo` del backlog tiene `jenis: "panduan"`:** intenta el 2c. Si queda bloqueado, no te pares: haz el 2a con el primer `todo` que no sea `panduan`.
 - **Cualquier otro caso:** haz el 2a.
 
 ### 2a. Página nueva
@@ -113,10 +113,12 @@ Es el formato «N mejores apps» de vaultaire.app («7 Best Photo Vault Apps»),
    - `bagian`: de 2 a 3 secciones extra, por ejemplo «cara memilih» o «tips memakai aplikasi tanpa menyontek».
    - `faq`: de 4 a 6.
    - `sumber`.
-3. **Cada app** lleva `nama`, `cocok_untuk`, `harga`, `platform`, `ringkasan` (de 60 a 120 palabras), `kelebihan`, `kekurangan` (al menos una) y `url` oficial.
-   - Precio, plataformas y funciones salen **solo** de la web oficial o de la página de la tienda, abiertas con WebFetch en esta ejecución. Lo que no puedas comprobar no se escribe.
+3. **Cada app de la competencia** lleva `nama`, `cocok_untuk`, `harga`, `platform`, `ringkasan` (de 60 a 120 palabras), `kelebihan`, `kekurangan` (al menos una) y `url` oficial.
+   - Precio, plataformas y funciones salen **solo** de su web oficial, abierta con WebFetch en esta ejecución. Lo que no puedas comprobar no se escribe.
+   - Si la web oficial de una app no se puede abrir, quita esa app de la lista. Si quedan menos de 4 apps comprobadas, el item queda bloqueado (ver «Bloqueos»).
 4. **Pelajaran AI** va en la lista con `"milik_kami": true` y su `nama` exacto «Pelajaran AI», con kekurangan reales.
-   - Sus datos salen de https://apps.apple.com/id/app/id6815807404. Por ejemplo: solo iOS, si lo dice la ficha.
+   - Sus datos salen de **su propia web** (https://pelajaranai.com/, que ya dice que es para iPhone y iPad) y de lo que tú sepas del producto. No hace falta abrir la App Store.
+   - Si la web propia no dice el precio, escribe en `harga` «Lihat harga en App Store» y enlaza `url` a https://apps.apple.com/id/app/id6815807404. Nunca escribas un precio que no hayas visto.
    - No tiene por qué ser la primera; ordénalas por para quién encaja cada una.
 5. **NUNCA:**
    - valoraciones, estrellas, número de reseñas ni de descargas;
@@ -134,6 +136,13 @@ Es el formato «N mejores apps» de vaultaire.app («7 Best Photo Vault Apps»),
    ```
 
 7. **Marca el item** como `done` con la fecha.
+
+### Bloqueos
+
+- Si una fuente no se puede abrir (error de red, `ENOTFOUND`, 404 o bloqueo), **no la sustituyas por memoria** y **no te pares**.
+- Marca el item en `seo-loop/backlog.json` como `"status": "blocked"` con `"blocked_reason": "<fuente y error>"`.
+- Luego sigue con el primer `todo` que no sea `panduan` (2a) y regístralo todo en `LOG.md`.
+- Un item `blocked` no vuelve a salir hasta que un humano lo ponga en `todo`.
 
 ## Paso 3 — Publicar
 
