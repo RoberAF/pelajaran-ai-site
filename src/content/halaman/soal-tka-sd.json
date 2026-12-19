@@ -1,0 +1,298 @@
+{
+  "slug": "soal-tka-sd",
+  "jenis": "ujian",
+  "mapel": "TKA SD",
+  "kelas": 6,
+  "jenjang": "SD",
+  "label": "TKA SD",
+  "h1": "Latihan Soal TKA SD 2026 + Kunci Jawaban dan Pembahasan",
+  "title": "Soal TKA SD + Kunci Jawaban dan Pembahasan Kelas 6",
+  "description": "Latihan soal TKA SD kelas 6: 20 soal pilihan ganda Matematika (Numerasi) dan Bahasa Indonesia (Literasi) dengan kunci jawaban, pembahasan, dan rangkuman.",
+  "intro": "Halaman ini berisi latihan soal TKA SD untuk siswa kelas 6, dengan dua area utama: Matematika (Numerasi) dan Bahasa Indonesia (Literasi). Setiap area punya rangkuman materi singkat, contoh yang dikerjakan langkah demi langkah, lalu soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Matematika (Numerasi)",
+      "semester": 2,
+      "ringkasan": "Numerasi menguji kemampuan memakai matematika dalam kehidupan sehari-hari, bukan hanya menghitung cepat. Materi yang sering muncul untuk SD meliputi operasi hitung bilangan bulat, pecahan, persen, KPK dan FPB, rata-rata, kecepatan, serta bangun datar dan bangun ruang. Kunci mengerjakannya adalah membaca soal cerita dengan teliti: tandai apa yang diketahui dan apa yang ditanyakan, lalu pilih operasi yang sesuai. Setelah mendapat jawaban, periksa kembali apakah satuannya sudah benar dan hasilnya masuk akal. Pada pecahan, samakan penyebut sebelum menjumlahkan. Pada luas dan keliling, ingat bahwa luas memakai satuan persegi, sedangkan volume memakai satuan kubik. Latihan rutin dengan soal cerita akan membuat kamu lebih tenang saat menghadapi soal yang bentuknya baru.",
+      "poin": [
+        "Luas persegi panjang = panjang × lebar; volume kubus = rusuk × rusuk × rusuk",
+        "Kecepatan = jarak ÷ waktu; rata-rata = jumlah nilai ÷ banyak data",
+        "Pecahan: samakan penyebut dulu sebelum dijumlahkan atau dikurangkan",
+        "Persen: 25% = 1/4, 50% = 1/2, 10% = 1/10"
+      ],
+      "contoh": "Sebuah sepeda menempuh 36 km dalam 2 jam. Langkah 1: yang dicari adalah kecepatan. Langkah 2: kecepatan = jarak ÷ waktu = 36 ÷ 2. Langkah 3: hasilnya 18 km/jam."
+    },
+    {
+      "judul": "Bahasa Indonesia (Literasi)",
+      "semester": 2,
+      "ringkasan": "Literasi menguji kemampuan memahami, memakai, dan menilai isi teks. Soal biasanya berupa teks pendek yang diikuti pertanyaan tentang ide pokok, informasi tersurat, simpulan, makna kata, serta ejaan dan tata bahasa. Cara terbaik adalah membaca teks sampai selesai, baru membaca pertanyaan, lalu kembali ke teks untuk mencari bukti jawabannya. Ide pokok biasanya terdapat di awal atau akhir paragraf, sedangkan kalimat lain menjelaskan atau memberi contoh. Bedakan fakta, yang bisa dibuktikan, dari opini, yang berisi penilaian pribadi. Untuk soal kebahasaan, pelajari kata baku, sinonim, antonim, kata dasar, dan penulisan kata depan seperti \"di\" dan \"ke\" yang ditulis terpisah dari kata sesudahnya. Membaca teks dari berbagai topik setiap hari akan sangat membantu.",
+      "poin": [
+        "Ide pokok biasanya ada di kalimat pertama atau terakhir paragraf",
+        "Fakta dapat dibuktikan; opini berisi penilaian pribadi",
+        "Kata depan \"di\" dan \"ke\" ditulis terpisah dari kata sesudahnya",
+        "Jawaban soal teks harus punya bukti di dalam teks"
+      ],
+      "contoh": "Teks: \"Lina menabung setiap hari agar bisa membeli buku.\" Pertanyaan: mengapa Lina menabung? Langkah 1: cari kata \"agar\" yang menunjukkan tujuan. Langkah 2: tujuannya membeli buku. Jawaban: untuk membeli buku."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Hasil dari 456 + 278 adalah …",
+      "options": [
+        "724",
+        "734",
+        "744",
+        "834"
+      ],
+      "answer": 1,
+      "pembahasan": "456 + 278 = 734. Satuan: 6 + 8 = 14 (tulis 4, simpan 1); puluhan: 5 + 7 + 1 = 13 (tulis 3, simpan 1); ratusan: 4 + 2 + 1 = 7."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Ibu membeli 3 kg apel dengan harga Rp18.000 per kg. Ibu membayar dengan uang Rp100.000. Uang kembalian Ibu adalah …",
+      "options": [
+        "Rp46.000",
+        "Rp54.000",
+        "Rp36.000",
+        "Rp56.000"
+      ],
+      "answer": 0,
+      "pembahasan": "Harga apel = 3 × Rp18.000 = Rp54.000. Kembalian = Rp100.000 − Rp54.000 = Rp46.000."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Hasil dari 12 × 15 adalah …",
+      "options": [
+        "160",
+        "170",
+        "180",
+        "190"
+      ],
+      "answer": 2,
+      "pembahasan": "12 × 15 = (12 × 10) + (12 × 5) = 120 + 60 = 180."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Hasil dari 3/4 + 1/8 adalah …",
+      "options": [
+        "4/12",
+        "3/8",
+        "1/2",
+        "7/8"
+      ],
+      "answer": 3,
+      "pembahasan": "Samakan penyebut: 3/4 = 6/8. Jadi 6/8 + 1/8 = 7/8. Penyebut tidak boleh dijumlahkan."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Sebuah persegi panjang memiliki panjang 14 cm dan lebar 9 cm. Luas persegi panjang tersebut adalah …",
+      "options": [
+        "46 cm²",
+        "126 cm²",
+        "23 cm²",
+        "116 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "Luas = panjang × lebar = 14 × 9 = 126 cm². Angka 46 adalah keliling, bukan luas."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "25% dari 240 adalah …",
+      "options": [
+        "60",
+        "25",
+        "48",
+        "120"
+      ],
+      "answer": 0,
+      "pembahasan": "25% = 1/4. Maka 1/4 × 240 = 60."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Kelipatan Persekutuan Terkecil (KPK) dari 6 dan 8 adalah …",
+      "options": [
+        "12",
+        "14",
+        "24",
+        "48"
+      ],
+      "answer": 2,
+      "pembahasan": "Kelipatan 6: 6, 12, 18, 24. Kelipatan 8: 8, 16, 24. Kelipatan sama terkecil adalah 24."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Nilai ulangan Rani adalah 70, 80, 90, dan 60. Rata-rata nilai Rani adalah …",
+      "options": [
+        "70",
+        "80",
+        "300",
+        "75"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah nilai = 70 + 80 + 90 + 60 = 300. Rata-rata = 300 ÷ 4 = 75."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Sebuah mobil menempuh jarak 150 km dalam waktu 3 jam dengan kecepatan tetap. Kecepatan mobil tersebut adalah …",
+      "options": [
+        "450 km/jam",
+        "50 km/jam",
+        "60 km/jam",
+        "30 km/jam"
+      ],
+      "answer": 1,
+      "pembahasan": "Kecepatan = jarak ÷ waktu = 150 ÷ 3 = 50 km/jam."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Sebuah kubus memiliki panjang rusuk 5 cm. Volume kubus tersebut adalah …",
+      "options": [
+        "15 cm³",
+        "25 cm³",
+        "125 cm³",
+        "150 cm³"
+      ],
+      "answer": 2,
+      "pembahasan": "Volume kubus = rusuk × rusuk × rusuk = 5 × 5 × 5 = 125 cm³."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Sinonim (persamaan kata) dari kata \"gigih\" adalah …",
+      "options": [
+        "mudah marah",
+        "suka bercanda",
+        "cepat lelah",
+        "pantang menyerah"
+      ],
+      "answer": 3,
+      "pembahasan": "Gigih berarti tekun dan tidak mudah putus asa, yaitu pantang menyerah."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Antonim (lawan kata) dari kata \"rajin\" adalah …",
+      "options": [
+        "malas",
+        "tekun",
+        "giat",
+        "pintar"
+      ],
+      "answer": 0,
+      "pembahasan": "Rajin adalah suka bekerja atau belajar dengan sungguh-sungguh. Lawan katanya adalah malas."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kata yang penulisannya baku adalah …",
+      "options": [
+        "apotik",
+        "apotek",
+        "aptek",
+        "apoteek"
+      ],
+      "answer": 1,
+      "pembahasan": "Bentuk baku menurut KBBI adalah \"apotek\"."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Bacalah paragraf berikut.\nSarapan membuat tubuh anak bertenaga sepanjang pagi. Anak yang sarapan lebih mudah memusatkan perhatian saat belajar. Karena itu, sarapan penting bagi anak sekolah.\n\nIde pokok paragraf tersebut adalah …",
+      "options": [
+        "anak sekolah harus belajar pagi",
+        "tubuh anak butuh banyak makanan",
+        "sarapan penting bagi anak sekolah",
+        "perhatian anak mudah terganggu"
+      ],
+      "answer": 2,
+      "pembahasan": "Kalimat pertama dan terakhir menekankan hal yang sama: sarapan penting bagi anak sekolah. Itulah ide pokoknya."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Bacalah teks berikut.\nSetiap pagi Rudi menyiram tanaman cabai di halaman rumah. Ia juga memberi pupuk seminggu sekali. Dua bulan kemudian, tanaman itu berbuah lebat.\n\nTanaman cabai Rudi berbuah lebat karena …",
+      "options": [
+        "dirawat dengan rutin",
+        "ditanam di halaman luas",
+        "dibeli dari toko besar",
+        "dibiarkan tumbuh sendiri"
+      ],
+      "answer": 0,
+      "pembahasan": "Teks menyebut Rudi menyiram setiap pagi dan memupuk seminggu sekali, jadi tanaman dirawat dengan rutin."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kalimat yang penulisan kata depannya benar adalah …",
+      "options": [
+        "Adik pergi kesekolah.",
+        "Adik pergi ke sekolah.",
+        "Adik pergi ke-sekolah.",
+        "Adik pergi ke sekolah-."
+      ],
+      "answer": 1,
+      "pembahasan": "Kata depan \"ke\" ditulis terpisah dari kata yang mengikutinya: \"ke sekolah\"."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kata dasar dari kata \"membaca\" adalah …",
+      "options": [
+        "membac",
+        "mem",
+        "bacaan",
+        "baca"
+      ],
+      "answer": 3,
+      "pembahasan": "Awalan \"mem-\" dilepas, sehingga kata dasarnya \"baca\"."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Ungkapan \"kepala batu\" berarti …",
+      "options": [
+        "keras kepala",
+        "pandai sekali",
+        "sakit kepala",
+        "suka makan batu"
+      ],
+      "answer": 0,
+      "pembahasan": "Kepala batu adalah ungkapan untuk orang yang keras kepala, sulit dinasihati."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kalimat yang merupakan pendapat (opini) adalah …",
+      "options": [
+        "Buku itu setebal 200 halaman.",
+        "Buku itu terbit pada tahun 2020.",
+        "Buku itu sangat menarik.",
+        "Buku itu ditulis oleh seorang guru."
+      ],
+      "answer": 2,
+      "pembahasan": "Kata \"sangat menarik\" adalah penilaian pribadi, jadi itu opini. Pilihan lain berupa fakta yang bisa dibuktikan."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Bacalah teks berikut.\nHujan deras mengguyur kota sejak sore. Banyak jalan tergenang air. Warga diminta berhati-hati saat berkendara.\n\nSimpulan teks tersebut adalah …",
+      "options": [
+        "hujan hanya turun di sore hari",
+        "semua jalan di kota kering",
+        "warga dilarang keluar rumah",
+        "warga perlu waspada saat hujan deras"
+      ],
+      "answer": 3,
+      "pembahasan": "Hujan deras membuat jalan tergenang dan warga diminta berhati-hati, jadi warga perlu waspada."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa itu TKA SD?",
+      "a": "TKA adalah Tes Kemampuan Akademik, yaitu tes yang mengukur kemampuan akademik siswa. Untuk jenjang SD, bahan yang umum dilatih adalah Matematika (Numerasi) dan Bahasa Indonesia (Literasi). Untuk jadwal, format, dan ketentuan resminya, selalu ikuti pengumuman dari sekolah dan Kementerian Pendidikan, karena bisa berubah dari tahun ke tahun."
+    },
+    {
+      "q": "Bagaimana cara belajar untuk TKA SD?",
+      "a": "Mulailah dengan membaca rangkuman materi, lalu kerjakan soal latihan tanpa melihat kunci jawaban. Setelah itu cocokkan jawabanmu dan baca pembahasan untuk soal yang salah. Ulangi soal yang salah beberapa hari kemudian. Latihan 15 sampai 20 menit setiap hari lebih efektif daripada belajar lama hanya sekali."
+    },
+    {
+      "q": "Apa bedanya numerasi dan literasi?",
+      "a": "Numerasi adalah kemampuan memakai konsep matematika untuk menyelesaikan masalah sehari-hari, seperti menghitung kembalian atau kecepatan. Literasi adalah kemampuan memahami dan menilai isi teks, misalnya menemukan ide pokok dan membuat simpulan. Keduanya melatih cara berpikir, bukan sekadar menghafal rumus atau kata."
+    },
+    {
+      "q": "Apakah soal di halaman ini sama dengan soal TKA asli?",
+      "a": "Tidak. Soal di halaman ini dibuat sebagai bahan latihan dengan gaya dan topik yang serupa, bukan soal asli. Gunakan untuk mengukur pemahaman dan membiasakan diri dengan bentuk soal pilihan ganda, bukan untuk menebak isi tes."
+    }
+  ]
+}
