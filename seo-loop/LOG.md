@@ -34,3 +34,11 @@
 - Bloqueo: persiste el del 2026-12-17. WebFetch falla con `getaddrinfo ENOTFOUND` para apps.apple.com; no se pueden verificar los datos de Pelajaran AI ni de las otras apps.
 - Necesita humano: permitir en la red del entorno apps.apple.com, play.google.com y las webs oficiales de las apps a comparar (Khan Academy, Photomath, Duolingo, etc.). Alternativa: mover el item panduan al final del backlog para que el bucle siga con páginas `kelas`/`ujian`.
 - Validación: no aplica; no se publicó ninguna página. El backlog no se ha modificado.
+
+## 2026-12-19 — página nueva
+- Tarea: nueva (`ujian`), sábado, sin mejora. El primer `todo` era panduan `aplikasi-belajar-matematika-terbaik`: WebFetch falla con `ENOTFOUND` (pelajaranai.com, khanacademy.org), por lo que se marcó `blocked` en el backlog y se siguió con el primer `todo` no panduan.
+- URL: https://pelajaranai.com/soal-tka-sd/
+- Keyword: «soal tka sd» (volumen ID 14.800).
+- Search Console: usado. 13 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Necesita humano: permitir en la red del entorno los dominios de las webs oficiales (apps.apple.com, khanacademy.org, etc.) para desbloquear los panduan; luego poner el item en `todo`.
