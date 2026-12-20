@@ -42,3 +42,11 @@
 - Search Console: usado. 13 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Necesita humano: permitir en la red del entorno los dominios de las webs oficiales (apps.apple.com, khanacademy.org, etc.) para desbloquear los panduan; luego poner el item en `todo`.
+
+## 2026-12-20 — página nueva
+- Tarea: nueva (`kelas`), domingo pero sin candidatas a mejora (ninguna página con 300+ impresiones), así que 2a. El panduan sigue `blocked`.
+- URL: https://pelajaranai.com/soal-matematika-kelas-4/
+- Keyword: «soal matematika kelas 4» (volumen ID 12.100).
+- Search Console: usado. 14 filas (marca y home); sin consultas nuevas ni candidatas.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
