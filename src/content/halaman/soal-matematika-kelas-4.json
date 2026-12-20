@@ -1,0 +1,332 @@
+{
+  "slug": "soal-matematika-kelas-4",
+  "jenis": "kelas",
+  "mapel": "Matematika",
+  "kelas": 4,
+  "jenjang": "SD",
+  "title": "Soal Matematika Kelas 4 SD + Kunci Jawaban & Pembahasan",
+  "description": "Latihan 20 soal Matematika kelas 4 SD Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum Matematika kelas 4 SD Kurikulum Merdeka, mulai dari bilangan cacah sampai 100.000, operasi hitung, pecahan, keliling dan luas, hingga waktu dan data. Setiap bab punya ringkasan, poin penting, dan contoh. Uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Bilangan Cacah sampai 100.000",
+      "semester": 1,
+      "ringkasan": "Pada kelas 4, kamu belajar bilangan cacah sampai 100.000. Setiap angka punya nilai tempat: satuan, puluhan, ratusan, ribuan, dan puluh ribuan. Dengan nilai tempat, kamu bisa membaca, menulis, dan membandingkan bilangan. Saat membandingkan, mulailah dari angka dengan nilai tempat paling besar; jika sama, lanjutkan ke angka di sebelah kanannya. Bilangan juga bisa dibulatkan ke puluhan, ratusan, atau ribuan terdekat. Aturannya, jika angka di sebelah kanan tempat pembulatan adalah 5 atau lebih, angka itu dibulatkan ke atas; jika kurang dari 5, tetap. Pembulatan berguna untuk memperkirakan hasil hitungan dengan cepat.",
+      "poin": [
+        "Nilai tempat dari kanan: satuan, puluhan, ratusan, ribuan, puluh ribuan",
+        "Bandingkan bilangan mulai dari nilai tempat terbesar",
+        "Angka 5 atau lebih dibulatkan ke atas, kurang dari 5 dibulatkan ke bawah",
+        "Bilangan dibaca per kelompok tiga angka, misalnya 35.208 = tiga puluh lima ribu dua ratus delapan"
+      ],
+      "contoh": "Bulatkan 23.461 ke ribuan terdekat. Angka ratusannya 4 (kurang dari 5), jadi ribuan tetap 3 dan sisanya menjadi nol. Hasilnya 23.000."
+    },
+    {
+      "judul": "Operasi Hitung dan Faktor",
+      "semester": 1,
+      "ringkasan": "Operasi hitung yang dipelajari meliputi penjumlahan, pengurangan, perkalian, dan pembagian bilangan sampai ribuan. Pada penjumlahan dan pengurangan bersusun, kerjakan dari satuan dan jangan lupa menyimpan atau meminjam. Perkalian bisa dikerjakan dengan menguraikan bilangan, misalnya 24 × 15 = 24 × 10 + 24 × 5. Pembagian adalah kebalikan perkalian, sehingga hasilnya bisa dicek dengan mengalikan kembali. Kamu juga belajar faktor dan kelipatan, termasuk KPK dan FPB. Untuk soal cerita, tentukan dulu apa yang diketahui dan apa yang ditanyakan, lalu pilih operasi yang cocok. Terakhir, periksa apakah jawabannya masuk akal.",
+      "poin": [
+        "Penjumlahan dan pengurangan bersusun dikerjakan mulai dari satuan",
+        "Perkalian: uraikan bilangan, misalnya 24 × 15 = 240 + 120",
+        "Pembagian dicek dengan perkalian: 192 : 6 = 32 karena 32 × 6 = 192",
+        "KPK adalah kelipatan persekutuan terkecil; FPB adalah faktor persekutuan terbesar"
+      ],
+      "contoh": "Sebuah toko menjual 12 bungkus permen, tiap bungkus berisi 25 permen. Jumlah permen = 12 × 25 = 300 butir."
+    },
+    {
+      "judul": "Pecahan",
+      "semester": 2,
+      "ringkasan": "Pecahan menyatakan bagian dari suatu keseluruhan, ditulis pembilang per penyebut. Pecahan senilai diperoleh dengan mengalikan atau membagi pembilang dan penyebut dengan bilangan yang sama. Untuk menjumlahkan atau mengurangkan pecahan berpenyebut berbeda, samakan dulu penyebutnya, lalu operasikan pembilangnya saja. Penyebut tidak ikut dijumlahkan. Pecahan juga dipakai dalam soal cerita, misalnya membagi kue, menakar bahan, atau menghitung sisa. Agar tidak keliru, tulis langkah penyamaan penyebut dengan rapi dan sederhanakan hasil akhirnya bila memungkinkan. Membayangkan pecahan sebagai potongan pizza atau batang cokelat juga membantu.",
+      "poin": [
+        "Pecahan senilai: 1/2 = 2/4 = 3/6",
+        "Samakan penyebut sebelum menjumlahkan atau mengurangkan",
+        "Yang dijumlahkan hanya pembilang: 1/4 + 2/4 = 3/4",
+        "Sederhanakan hasil dengan membagi pembilang dan penyebut dengan FPB-nya"
+      ],
+      "contoh": "2/3 + 1/6: samakan penyebut, 2/3 = 4/6. Lalu 4/6 + 1/6 = 5/6."
+    },
+    {
+      "judul": "Keliling dan Luas",
+      "semester": 2,
+      "ringkasan": "Keliling adalah panjang garis yang mengelilingi suatu bangun datar, sedangkan luas adalah besar daerah yang dibatasi bangun itu. Untuk persegi panjang, keliling = 2 × (panjang + lebar) dan luas = panjang × lebar. Untuk persegi, keliling = 4 × sisi dan luas = sisi × sisi. Satuan keliling adalah satuan panjang seperti cm atau m, sedangkan satuan luas adalah satuan persegi seperti cm² atau m². Jika yang diketahui adalah luas dan salah satu sisi, kamu bisa mencari sisi lainnya dengan pembagian. Gambarlah bangunnya agar soal cerita lebih mudah dipahami.",
+      "poin": [
+        "Persegi panjang: K = 2 × (p + l); L = p × l",
+        "Persegi: K = 4 × s; L = s × s",
+        "Keliling memakai satuan panjang (cm), luas memakai satuan persegi (cm²)",
+        "Sisi yang hilang: p = L : l atau s = K : 4"
+      ],
+      "contoh": "Persegi panjang p = 10 cm, l = 6 cm. Keliling = 2 × (10 + 6) = 32 cm. Luas = 10 × 6 = 60 cm²."
+    },
+    {
+      "judul": "Waktu dan Data",
+      "semester": 2,
+      "ringkasan": "Pada materi waktu, kamu belajar membaca jam dengan format 24 jam dan menghitung lama suatu kegiatan. Ingat bahwa 1 jam sama dengan 60 menit, jadi saat menjumlahkan menit yang lebih dari 60, ubah menjadi jam. Pada materi data, kamu membaca dan menyajikan data dalam tabel atau diagram batang. Dari data, kamu bisa menentukan nilai terbesar, terkecil, dan selisihnya. Langkah pentingnya adalah membaca judul, satuan, dan keterangan tabel sebelum menjawab. Dengan terbiasa membaca data, kamu akan lebih mudah mengerjakan soal cerita yang memakai tabel atau grafik.",
+      "poin": [
+        "1 jam = 60 menit; 1 menit = 60 detik",
+        "Menambah waktu: tambahkan jam dulu, lalu menit, ubah bila lebih dari 60 menit",
+        "Diagram batang: tinggi batang menunjukkan banyak data",
+        "Selisih = nilai terbesar dikurangi nilai terkecil"
+      ],
+      "contoh": "Latihan dimulai pukul 08.45 dan selesai pukul 10.15. Dari 08.45 ke 10.15 ada 1 jam 30 menit."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Cacah sampai 100.000",
+      "q": "Nilai tempat angka 7 pada bilangan 47.352 adalah …",
+      "options": [
+        "70",
+        "700",
+        "7.000",
+        "70.000"
+      ],
+      "answer": 2,
+      "pembahasan": "Bilangan 47.352 terdiri atas 4 puluh ribuan, 7 ribuan, 3 ratusan, 5 puluhan, dan 2 satuan. Jadi angka 7 bernilai 7.000."
+    },
+    {
+      "bab": "Bilangan Cacah sampai 100.000",
+      "q": "Bilangan 35.208 dibaca …",
+      "options": [
+        "tiga puluh lima ribu dua ratus delapan",
+        "tiga puluh lima ribu dua puluh delapan",
+        "tiga ribu lima ratus dua puluh delapan",
+        "tiga puluh lima ribu dua ratus delapan puluh"
+      ],
+      "answer": 0,
+      "pembahasan": "35.208 = 35 ribu + 208, dibaca tiga puluh lima ribu dua ratus delapan."
+    },
+    {
+      "bab": "Bilangan Cacah sampai 100.000",
+      "q": "Urutan bilangan dari yang terkecil ke terbesar yang benar adalah …",
+      "options": [
+        "12.054; 12.450; 12.405; 12.540",
+        "12.054; 12.405; 12.450; 12.540",
+        "12.405; 12.054; 12.450; 12.540",
+        "12.540; 12.450; 12.405; 12.054"
+      ],
+      "answer": 1,
+      "pembahasan": "Semua bilangan diawali 12. Bandingkan ratusannya: 054 < 405 < 450 < 540. Urutannya 12.054; 12.405; 12.450; 12.540."
+    },
+    {
+      "bab": "Bilangan Cacah sampai 100.000",
+      "q": "Hasil pembulatan 45.678 ke ratusan terdekat adalah …",
+      "options": [
+        "45.600",
+        "45.680",
+        "46.000",
+        "45.700"
+      ],
+      "answer": 3,
+      "pembahasan": "Angka puluhan adalah 7 (lebih dari atau sama dengan 5), sehingga ratusan dibulatkan ke atas: 45.678 menjadi 45.700."
+    },
+    {
+      "bab": "Operasi Hitung dan Faktor",
+      "q": "Hasil dari 2.345 + 1.678 adalah …",
+      "options": [
+        "3.913",
+        "4.023",
+        "4.013",
+        "4.123"
+      ],
+      "answer": 1,
+      "pembahasan": "Satuan: 5 + 8 = 13 (tulis 3, simpan 1). Puluhan: 4 + 7 + 1 = 12 (tulis 2, simpan 1). Ratusan: 3 + 6 + 1 = 10 (tulis 0, simpan 1). Ribuan: 2 + 1 + 1 = 4. Hasilnya 4.023."
+    },
+    {
+      "bab": "Operasi Hitung dan Faktor",
+      "q": "Hasil dari 5.000 − 2.386 adalah …",
+      "options": [
+        "2.714",
+        "2.624",
+        "2.614",
+        "3.614"
+      ],
+      "answer": 2,
+      "pembahasan": "5.000 − 2.386 = 2.614. Cek dengan menjumlahkan: 2.614 + 2.386 = 5.000."
+    },
+    {
+      "bab": "Operasi Hitung dan Faktor",
+      "q": "Hasil dari 24 × 15 adalah …",
+      "options": [
+        "360",
+        "340",
+        "350",
+        "390"
+      ],
+      "answer": 0,
+      "pembahasan": "24 × 15 = 24 × 10 + 24 × 5 = 240 + 120 = 360."
+    },
+    {
+      "bab": "Operasi Hitung dan Faktor",
+      "q": "Ada 8 kotak pensil, tiap kotak berisi 24 pensil. Semua pensil dibagi sama banyak kepada 6 anak. Setiap anak mendapat … pensil.",
+      "options": [
+        "24",
+        "28",
+        "36",
+        "32"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah pensil = 8 × 24 = 192. Dibagi 6 anak: 192 : 6 = 32 pensil."
+    },
+    {
+      "bab": "Operasi Hitung dan Faktor",
+      "q": "Rina membeli 3 buku seharga Rp4.500 per buku dan membayar dengan uang Rp20.000. Uang kembaliannya adalah …",
+      "options": [
+        "Rp5.500",
+        "Rp6.500",
+        "Rp7.500",
+        "Rp13.500"
+      ],
+      "answer": 1,
+      "pembahasan": "Harga 3 buku = 3 × 4.500 = 13.500. Kembalian = 20.000 − 13.500 = 6.500. (Rp13.500 adalah total belanja, bukan kembalian.)"
+    },
+    {
+      "bab": "Operasi Hitung dan Faktor",
+      "q": "Kelipatan persekutuan terkecil (KPK) dari 4 dan 6 adalah …",
+      "options": [
+        "12",
+        "10",
+        "18",
+        "24"
+      ],
+      "answer": 0,
+      "pembahasan": "Kelipatan 4: 4, 8, 12, … Kelipatan 6: 6, 12, … Bilangan yang sama dan terkecil adalah 12."
+    },
+    {
+      "bab": "Pecahan",
+      "q": "Hasil dari 1/2 + 1/4 adalah …",
+      "options": [
+        "2/6",
+        "3/4",
+        "2/4",
+        "1/8"
+      ],
+      "answer": 1,
+      "pembahasan": "Samakan penyebut: 1/2 = 2/4. Lalu 2/4 + 1/4 = 3/4. Penyebut tidak ikut dijumlahkan."
+    },
+    {
+      "bab": "Pecahan",
+      "q": "Hasil dari 3/4 − 1/8 adalah …",
+      "options": [
+        "2/4",
+        "2/8",
+        "5/8",
+        "7/8"
+      ],
+      "answer": 2,
+      "pembahasan": "3/4 = 6/8. Lalu 6/8 − 1/8 = 5/8."
+    },
+    {
+      "bab": "Pecahan",
+      "q": "Pecahan yang senilai dengan 2/3 adalah …",
+      "options": [
+        "6/8",
+        "4/9",
+        "5/6",
+        "8/12"
+      ],
+      "answer": 3,
+      "pembahasan": "Kalikan pembilang dan penyebut dengan bilangan yang sama: 2/3 = (2×4)/(3×4) = 8/12. Pecahan 6/8 senilai 3/4, bukan 2/3."
+    },
+    {
+      "bab": "Pecahan",
+      "q": "Ibu memiliki 3/4 kg gula. Sebanyak 1/2 kg dipakai untuk membuat kue. Sisa gula Ibu adalah … kg.",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/8",
+        "5/4"
+      ],
+      "answer": 0,
+      "pembahasan": "Sisa = 3/4 − 1/2 = 3/4 − 2/4 = 1/4 kg."
+    },
+    {
+      "bab": "Keliling dan Luas",
+      "q": "Persegi panjang berukuran panjang 12 cm dan lebar 8 cm. Kelilingnya adalah … cm.",
+      "options": [
+        "20",
+        "96",
+        "40",
+        "32"
+      ],
+      "answer": 2,
+      "pembahasan": "Keliling = 2 × (12 + 8) = 2 × 20 = 40 cm. Angka 96 adalah luasnya."
+    },
+    {
+      "bab": "Keliling dan Luas",
+      "q": "Luas persegi dengan panjang sisi 9 cm adalah … cm².",
+      "options": [
+        "36",
+        "18",
+        "90",
+        "81"
+      ],
+      "answer": 3,
+      "pembahasan": "Luas persegi = sisi × sisi = 9 × 9 = 81 cm²."
+    },
+    {
+      "bab": "Keliling dan Luas",
+      "q": "Keliling sebuah persegi adalah 52 cm. Panjang sisinya adalah … cm.",
+      "options": [
+        "26",
+        "13",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "pembahasan": "Keliling persegi = 4 × sisi, sehingga sisi = 52 : 4 = 13 cm."
+    },
+    {
+      "bab": "Keliling dan Luas",
+      "q": "Sebuah taman berbentuk persegi panjang dengan luas 96 m² dan lebar 8 m. Keliling taman tersebut adalah … m.",
+      "options": [
+        "40",
+        "20",
+        "44",
+        "48"
+      ],
+      "answer": 0,
+      "pembahasan": "Panjang = luas : lebar = 96 : 8 = 12 m. Keliling = 2 × (12 + 8) = 40 m."
+    },
+    {
+      "bab": "Waktu dan Data",
+      "q": "Sebuah film dimulai pukul 15.40 dan berlangsung selama 1 jam 50 menit. Film itu selesai pukul …",
+      "options": [
+        "17.20",
+        "17.40",
+        "17.30",
+        "17.50"
+      ],
+      "answer": 2,
+      "pembahasan": "15.40 + 1 jam = 16.40. Lalu 16.40 + 50 menit = 17.30 (20 menit sampai 17.00, ditambah 30 menit)."
+    },
+    {
+      "bab": "Waktu dan Data",
+      "q": "Tabel jumlah buah: apel 12, jeruk 9, mangga 15, pisang 8. Selisih buah terbanyak dan tersedikit adalah …",
+      "options": [
+        "3",
+        "6",
+        "15",
+        "7"
+      ],
+      "answer": 3,
+      "pembahasan": "Terbanyak adalah mangga (15), tersedikit adalah pisang (8). Selisihnya 15 − 8 = 7."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Materi apa saja yang ada di Matematika kelas 4 SD?",
+      "a": "Pada Kurikulum Merdeka Fase B, Matematika kelas 4 umumnya mencakup bilangan cacah sampai 100.000, operasi hitung, faktor dan kelipatan, pecahan, keliling dan luas, waktu, serta data. Urutan dan kedalaman materi bisa sedikit berbeda antar sekolah dan buku, jadi cocokkan dengan buku pelajaran atau arahan gurumu."
+    },
+    {
+      "q": "Bagaimana cara belajar soal cerita Matematika agar tidak salah?",
+      "a": "Baca soal dua kali. Garis bawahi apa yang diketahui dan apa yang ditanyakan, lalu pilih operasi hitung yang sesuai. Kerjakan langkah demi langkah, tulis satuannya, dan periksa hasil dengan operasi kebalikannya. Misalnya hasil pembagian dicek dengan perkalian. Latihan beberapa soal cerita tiap hari lebih efektif daripada belajar banyak sekaligus."
+    },
+    {
+      "q": "Bagaimana cara menghafal perkalian dengan lebih mudah?",
+      "a": "Mulailah dari perkalian yang mudah, yaitu 2, 5, dan 10, lalu lanjutkan ke 3, 4, dan seterusnya. Pahami bahwa perkalian adalah penjumlahan berulang, dan manfaatkan pola, misalnya hasil kali 9 selalu berjumlah 9 jika angkanya dijumlahkan. Ulangi sedikit demi sedikit setiap hari, bukan menghafal sekaligus menjelang ulangan."
+    },
+    {
+      "q": "Apakah soal ini cocok untuk persiapan PTS dan PAS?",
+      "a": "Ya, soal ini bisa dipakai sebagai latihan tambahan untuk PTS dan PAS karena mencakup materi pokok kelas 4. Namun bentuk soal di sekolah bisa berbeda, misalnya isian atau uraian. Gunakan latihan ini untuk mengukur pemahaman, lalu pelajari kembali bagian yang masih sering salah dan tanyakan ke gurumu."
+    }
+  ]
+}
