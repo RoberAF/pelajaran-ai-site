@@ -1,0 +1,332 @@
+{
+  "slug": "soal-matematika-kelas-5",
+  "jenis": "kelas",
+  "mapel": "Matematika",
+  "kelas": 5,
+  "jenjang": "SD",
+  "title": "Soal Matematika Kelas 5 SD + Kunci Jawaban & Pembahasan",
+  "description": "Latihan 20 soal Matematika kelas 5 SD Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum Matematika kelas 5 SD Kurikulum Merdeka, mulai dari bilangan cacah besar, KPK dan FPB, pecahan, desimal, dan persen, luas bangun datar, volume, hingga perbandingan, skala, dan data. Setiap bab punya ringkasan, poin penting, dan contoh. Uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Bilangan Cacah Besar, KPK, dan FPB",
+      "semester": 1,
+      "ringkasan": "Di kelas 5 kamu bekerja dengan bilangan cacah sampai jutaan, termasuk membaca, menulis, membandingkan, dan menghitungnya. Selain itu kamu belajar KPK dan FPB. KPK (kelipatan persekutuan terkecil) adalah bilangan terkecil yang habis dibagi dua bilangan atau lebih. FPB (faktor persekutuan terbesar) adalah faktor terbesar yang dimiliki bersama. Keduanya dicari dengan mendaftar kelipatan atau faktor, atau dengan faktorisasi prima. KPK dipakai pada soal yang berulang bersamaan, seperti lampu yang menyala bergantian, sedangkan FPB dipakai pada soal membagi sama banyak tanpa sisa, seperti menata barang ke beberapa kotak.",
+      "poin": [
+        "Nilai tempat bilangan besar: satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan",
+        "KPK dicari dari kelipatan persekutuan terkecil, misalnya KPK 4 dan 6 adalah 12",
+        "FPB dicari dari faktor persekutuan terbesar, misalnya FPB 12 dan 18 adalah 6",
+        "KPK untuk kejadian berulang bersamaan; FPB untuk membagi sama banyak"
+      ],
+      "contoh": "KPK dari 4 dan 10. Kelipatan 4: 4, 8, 12, 16, 20. Kelipatan 10: 10, 20. Kelipatan persekutuan terkecilnya 20, jadi KPK = 20."
+    },
+    {
+      "judul": "Pecahan, Desimal, dan Persen",
+      "semester": 1,
+      "ringkasan": "Pecahan, desimal, dan persen adalah tiga cara menuliskan bagian dari keseluruhan. Pecahan bisa diubah ke desimal dengan membagi pembilang oleh penyebut, atau dengan membuat penyebutnya 10, 100, atau 1.000. Persen berarti per seratus, sehingga 3/5 = 60/100 = 60%. Untuk menjumlahkan atau mengurangkan pecahan berpenyebut berbeda, samakan dulu penyebutnya dengan KPK, lalu operasikan pembilangnya. Persen sering dipakai dalam kehidupan sehari-hari, misalnya diskon. Untuk mencari diskon, kalikan persen dengan harga awal, lalu kurangkan dari harga awal untuk mendapat harga akhir.",
+      "poin": [
+        "Pecahan ke persen: ubah penyebut menjadi 100, misalnya 1/4 = 25/100 = 25%",
+        "Persen berarti per seratus: 50% = 50/100 = 0,5",
+        "Samakan penyebut sebelum menjumlah atau mengurangkan pecahan",
+        "Diskon = persen diskon × harga awal; harga akhir = harga awal − diskon"
+      ],
+      "contoh": "1/2 + 1/3: penyebut disamakan 6, jadi 3/6 + 2/6 = 5/6."
+    },
+    {
+      "judul": "Luas Bangun Datar",
+      "semester": 2,
+      "ringkasan": "Luas bangun datar adalah besar daerah yang dibatasi sisi-sisinya, dan satuannya berupa satuan persegi seperti cm² atau m². Luas persegi panjang = panjang × lebar. Luas segitiga = ½ × alas × tinggi, karena segitiga adalah setengah dari persegi panjang atau jajar genjang. Luas jajar genjang = alas × tinggi, dan luas trapesium = ½ × jumlah sisi sejajar × tinggi. Pastikan tinggi yang kamu pakai tegak lurus terhadap alas. Untuk bangun gabungan, hitung luas tiap bagian lalu jumlahkan, atau kurangkan jika ada bagian yang kosong.",
+      "poin": [
+        "Persegi panjang: L = p × l",
+        "Segitiga: L = ½ × a × t",
+        "Jajar genjang: L = a × t",
+        "Trapesium: L = ½ × (a + b) × t, dengan a dan b sisi sejajar"
+      ],
+      "contoh": "Luas segitiga beralas 8 cm dan tinggi 6 cm = ½ × 8 × 6 = 24 cm²."
+    },
+    {
+      "judul": "Volume Bangun Ruang",
+      "semester": 2,
+      "ringkasan": "Volume adalah banyak ruang yang dapat diisi oleh sebuah bangun ruang, dengan satuan kubik seperti cm³ atau m³. Volume kubus = rusuk × rusuk × rusuk, dan volume balok = panjang × lebar × tinggi. Cara lain menghitung volume adalah menghitung banyak kubus satuan yang menyusun bangun itu. Hubungan satuan yang perlu dihafal: 1 liter = 1.000 cm³ dan 1 m³ = 1.000 liter. Pada soal bak air atau akuarium, hitung dulu volumenya dalam cm³, lalu ubah ke liter bila diminta. Jika volume diketahui dan satu ukuran dicari, gunakan pembagian atau akar pangkat tiga untuk kubus.",
+      "poin": [
+        "Kubus: V = s × s × s",
+        "Balok: V = p × l × t",
+        "1 liter = 1.000 cm³ = 1 dm³",
+        "Jika volume kubus diketahui, cari rusuk dengan mencari bilangan yang dipangkatkan tiga hasilnya sama"
+      ],
+      "contoh": "Balok berukuran 8 cm × 5 cm × 3 cm memiliki volume 8 × 5 × 3 = 120 cm³."
+    },
+    {
+      "judul": "Perbandingan, Skala, dan Data",
+      "semester": 2,
+      "ringkasan": "Perbandingan membandingkan dua besaran, ditulis a : b. Perbandingan senilai dapat diselesaikan dengan mencari nilai satu bagian terlebih dahulu. Skala pada peta menyatakan perbandingan jarak pada peta dengan jarak sebenarnya; skala 1 : 500.000 berarti 1 cm pada peta mewakili 500.000 cm di lapangan. Setelah dikalikan, ubah cm ke m atau km dengan membagi 100 atau 100.000. Pada data, rata-rata dicari dengan menjumlahkan semua data lalu membaginya dengan banyak data. Modus adalah data yang paling sering muncul, dan median adalah nilai tengah setelah data diurutkan.",
+      "poin": [
+        "Perbandingan a : b: cari nilai 1 bagian lebih dulu",
+        "Jarak sebenarnya = jarak pada peta × penyebut skala",
+        "1 km = 100.000 cm",
+        "Rata-rata = jumlah data : banyak data; modus = data yang paling sering muncul"
+      ],
+      "contoh": "Perbandingan 2 : 3 dengan bagian pertama 10. Satu bagian = 10 : 2 = 5, sehingga bagian kedua = 3 × 5 = 15."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Cacah Besar, KPK, dan FPB",
+      "q": "KPK dari 12 dan 18 adalah …",
+      "options": [
+        "6",
+        "54",
+        "36",
+        "72"
+      ],
+      "answer": 2,
+      "pembahasan": "Kelipatan 12: 12, 24, 36. Kelipatan 18: 18, 36. KPK-nya 36."
+    },
+    {
+      "bab": "Bilangan Cacah Besar, KPK, dan FPB",
+      "q": "FPB dari 24 dan 36 adalah …",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "72"
+      ],
+      "answer": 0,
+      "pembahasan": "Faktor 24: 1,2,3,4,6,8,12,24. Faktor 36: 1,2,3,4,6,9,12,18,36. Faktor persekutuan terbesar 12."
+    },
+    {
+      "bab": "Bilangan Cacah Besar, KPK, dan FPB",
+      "q": "Lampu A menyala setiap 6 detik dan lampu B setiap 8 detik. Keduanya menyala bersamaan pada detik 0. Keduanya menyala bersamaan lagi pada detik ke …",
+      "options": [
+        "12",
+        "14",
+        "48",
+        "24"
+      ],
+      "answer": 3,
+      "pembahasan": "Yang dicari KPK dari 6 dan 8, yaitu 24. Jadi bersamaan lagi pada detik ke-24."
+    },
+    {
+      "bab": "Bilangan Cacah Besar, KPK, dan FPB",
+      "q": "Hasil dari 45.000 + 28.500 − 13.250 adalah …",
+      "options": [
+        "59.250",
+        "61.250",
+        "86.750",
+        "60.250"
+      ],
+      "answer": 3,
+      "pembahasan": "45.000 + 28.500 = 73.500. Lalu 73.500 − 13.250 = 60.250."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Bentuk desimal dari 3/4 adalah …",
+      "options": [
+        "0,34",
+        "0,75",
+        "0,25",
+        "3,4"
+      ],
+      "answer": 1,
+      "pembahasan": "3/4 = 75/100 = 0,75."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Hasil dari 2/3 + 3/4 adalah …",
+      "options": [
+        "5/7",
+        "1 5/12",
+        "1 1/12",
+        "1 1/7"
+      ],
+      "answer": 1,
+      "pembahasan": "Penyebut disamakan 12: 8/12 + 9/12 = 17/12 = 1 5/12."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Bentuk persen dari 3/5 adalah …",
+      "options": [
+        "35%",
+        "53%",
+        "30%",
+        "60%"
+      ],
+      "answer": 3,
+      "pembahasan": "3/5 = 60/100 = 60%."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Sebuah toko memberi diskon 20% untuk tas seharga Rp150.000. Harga tas setelah diskon adalah …",
+      "options": [
+        "Rp120.000",
+        "Rp130.000",
+        "Rp30.000",
+        "Rp140.000"
+      ],
+      "answer": 0,
+      "pembahasan": "Diskon = 20% × 150.000 = 30.000. Harga akhir = 150.000 − 30.000 = 120.000."
+    },
+    {
+      "bab": "Luas Bangun Datar",
+      "q": "Luas persegi panjang dengan panjang 15 cm dan lebar 8 cm adalah …",
+      "options": [
+        "46 cm²",
+        "23 cm²",
+        "120 cm²",
+        "240 cm²"
+      ],
+      "answer": 2,
+      "pembahasan": "Luas = p × l = 15 × 8 = 120 cm²."
+    },
+    {
+      "bab": "Luas Bangun Datar",
+      "q": "Luas segitiga dengan alas 10 cm dan tinggi 7 cm adalah …",
+      "options": [
+        "70 cm²",
+        "17 cm²",
+        "35 cm",
+        "35 cm²"
+      ],
+      "answer": 3,
+      "pembahasan": "Luas = ½ × alas × tinggi = ½ × 10 × 7 = 35 cm²."
+    },
+    {
+      "bab": "Luas Bangun Datar",
+      "q": "Luas trapesium dengan sisi sejajar 8 cm dan 12 cm serta tinggi 5 cm adalah …",
+      "options": [
+        "100 cm²",
+        "50 cm²",
+        "40 cm²",
+        "60 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "Luas = ½ × (8 + 12) × 5 = ½ × 20 × 5 = 50 cm²."
+    },
+    {
+      "bab": "Luas Bangun Datar",
+      "q": "Sebuah taman berbentuk persegi panjang berukuran 20 m × 12 m. Di dalamnya ada kolam persegi berukuran 4 m × 4 m. Luas taman yang bukan kolam adalah …",
+      "options": [
+        "224 m²",
+        "240 m²",
+        "16 m²",
+        "208 m²"
+      ],
+      "answer": 0,
+      "pembahasan": "Luas taman = 20 × 12 = 240 m². Luas kolam = 16 m². Sisanya 240 − 16 = 224 m²."
+    },
+    {
+      "bab": "Volume Bangun Ruang",
+      "q": "Volume kubus dengan panjang rusuk 6 cm adalah …",
+      "options": [
+        "36 cm³",
+        "108 cm³",
+        "216 cm³",
+        "18 cm³"
+      ],
+      "answer": 2,
+      "pembahasan": "V = s × s × s = 6 × 6 × 6 = 216 cm³."
+    },
+    {
+      "bab": "Volume Bangun Ruang",
+      "q": "Volume balok dengan panjang 10 cm, lebar 5 cm, dan tinggi 4 cm adalah …",
+      "options": [
+        "19 cm³",
+        "200 cm³",
+        "100 cm³",
+        "400 cm³"
+      ],
+      "answer": 1,
+      "pembahasan": "V = p × l × t = 10 × 5 × 4 = 200 cm³."
+    },
+    {
+      "bab": "Volume Bangun Ruang",
+      "q": "Sebuah bak berbentuk balok berukuran 50 cm × 40 cm × 30 cm diisi air sampai penuh. Volume air dalam liter adalah … (1 liter = 1.000 cm³)",
+      "options": [
+        "60 liter",
+        "6 liter",
+        "600 liter",
+        "120 liter"
+      ],
+      "answer": 0,
+      "pembahasan": "V = 50 × 40 × 30 = 60.000 cm³ = 60 liter."
+    },
+    {
+      "bab": "Volume Bangun Ruang",
+      "q": "Volume sebuah kubus 125 cm³. Panjang rusuknya adalah …",
+      "options": [
+        "25 cm",
+        "15 cm",
+        "12,5 cm",
+        "5 cm"
+      ],
+      "answer": 3,
+      "pembahasan": "Karena 5 × 5 × 5 = 125, panjang rusuknya 5 cm."
+    },
+    {
+      "bab": "Perbandingan, Skala, dan Data",
+      "q": "Perbandingan banyak kelereng Ani dan Budi adalah 3 : 5. Jika Ani punya 12 kelereng, kelereng Budi sebanyak …",
+      "options": [
+        "15",
+        "18",
+        "20",
+        "36"
+      ],
+      "answer": 2,
+      "pembahasan": "3 bagian = 12, sehingga 1 bagian = 4. Budi = 5 × 4 = 20 kelereng."
+    },
+    {
+      "bab": "Perbandingan, Skala, dan Data",
+      "q": "Pada peta berskala 1 : 500.000, jarak dua kota pada peta 4 cm. Jarak sebenarnya adalah …",
+      "options": [
+        "2 km",
+        "200 km",
+        "20 km",
+        "2.000 km"
+      ],
+      "answer": 2,
+      "pembahasan": "4 × 500.000 = 2.000.000 cm = 20.000 m = 20 km."
+    },
+    {
+      "bab": "Perbandingan, Skala, dan Data",
+      "q": "Data nilai ulangan 5 siswa: 70, 80, 90, 80, 80. Rata-rata nilainya adalah …",
+      "options": [
+        "80",
+        "78",
+        "82",
+        "90"
+      ],
+      "answer": 0,
+      "pembahasan": "Jumlah = 70 + 80 + 90 + 80 + 80 = 400. Rata-rata = 400 : 5 = 80."
+    },
+    {
+      "bab": "Perbandingan, Skala, dan Data",
+      "q": "Dari data 4, 7, 7, 9, 5, 7, 4, modusnya adalah …",
+      "options": [
+        "4",
+        "7",
+        "9",
+        "6"
+      ],
+      "answer": 1,
+      "pembahasan": "Angka 7 muncul paling sering (3 kali), jadi modus = 7."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Materi apa saja yang biasanya keluar di ujian Matematika kelas 5 SD?",
+      "a": "Ujian semester Matematika kelas 5 biasanya memuat bilangan cacah besar, KPK dan FPB, pecahan, desimal, dan persen, luas bangun datar, volume kubus dan balok, serta perbandingan, skala, dan data. Soal sering berbentuk soal cerita. Latih dulu soal dasar tiap bab, lalu lanjut ke soal cerita agar terbiasa menentukan operasi yang tepat."
+    },
+    {
+      "q": "Bagaimana cara membedakan soal KPK dan FPB?",
+      "a": "Gunakan KPK bila soal membahas kejadian berulang yang bertemu kembali, misalnya dua lampu yang menyala bersamaan lagi. Gunakan FPB bila soal membagi benda sama banyak tanpa sisa, seperti menata barang ke beberapa kotak. Kata kunci KPK: bersamaan lagi, paling cepat. Kata kunci FPB: dibagi sama rata, paling banyak."
+    },
+    {
+      "q": "Bagaimana cara belajar soal cerita Matematika agar tidak salah?",
+      "a": "Baca soal pelan-pelan, tandai apa yang diketahui dan apa yang ditanyakan, lalu pilih operasi atau rumus yang cocok. Tulis langkah pengerjaan dengan rapi, bukan hanya jawaban akhir. Setelah selesai, cek apakah satuan dan hasilnya masuk akal. Latihan soal setiap hari 15 sampai 20 menit lebih efektif daripada belajar sekaligus."
+    },
+    {
+      "q": "Apa perbedaan keliling, luas, dan volume?",
+      "a": "Keliling adalah panjang garis di sekeliling bangun datar dengan satuan panjang seperti cm. Luas adalah besar daerah di dalam bangun datar dengan satuan persegi seperti cm². Volume adalah ruang di dalam bangun ruang dengan satuan kubik seperti cm³. Perhatikan satuan jawaban agar kamu tahu besaran mana yang diminta."
+    }
+  ]
+}
