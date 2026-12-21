@@ -8,7 +8,7 @@ import json, re, sys
 from datetime import date, datetime
 from pathlib import Path
 
-RATING = re.compile(r"(★|⭐|\bbintang\s*[1-5]\b|\b[1-5]([.,]\d)?\s*(/\s*5|dari\s*5|bintang|stars?)\b|\brating\s*[1-5]([.,]\d)?\b|\b\d+([.,]\d+)?\s*(juta|ribu|rb|k|m)?\s*(ulasan|review)\b)", re.I)
+RATING = re.compile(r"(★|⭐|\bbintang\s*[1-5]\b|\b[1-5][.,]\d\s*(/\s*5|dari\s*5)\b|\b[1-5]\s*(bintang|stars?)\b|\bdari\s*5\s*bintang\b|\brating\s*[1-5]([.,]\d)?\b|\b\d+([.,]\d+)?\s*(juta|ribu|rb|k|m)?\s*(ulasan|review)\b)", re.I)
 BRAND_IN_TEXT = "Pelajaran AI"
 
 def strings(o):

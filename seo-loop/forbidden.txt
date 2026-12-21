@@ -1,6 +1,8 @@
 # One regex per line, case-insensitive, on the visible text. "raw:" = matched against the raw HTML.
 # No ratings, stars or review counts for any app (ours included), no invented testimonials.
 (★|⭐)
-\b[1-5]([.,]\d)?\s*(/\s*5|dari\s*5|bintang|stars?)\b
+\b[1-5][.,]\d\s*(/\s*5|dari\s*5)\b
+\b[1-5]\s*(bintang|stars?)\b
+\bdari\s*5\s*bintang\b
 \b(testimoni|testimonial)\b
 raw:"@type"\s*:\s*"AggregateRating"
