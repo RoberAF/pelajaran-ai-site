@@ -1,0 +1,344 @@
+{
+  "slug": "soal-matematika-kelas-5",
+  "jenis": "kelas",
+  "mapel": "Matematika",
+  "kelas": 5,
+  "jenjang": "SD",
+  "title": "Soal Matematika Kelas 5 SD + Kunci Jawaban & Pembahasan",
+  "description": "Latihan 20 soal Matematika kelas 5 SD Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum Matematika kelas 5 SD Kurikulum Merdeka: bilangan cacah sampai 1.000.000, KPK dan FPB, pecahan, desimal dan persen, luas bangun datar, volume bangun ruang, serta data dan rata-rata. Setiap bab punya ringkasan, poin penting, dan contoh. Uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Bilangan Cacah sampai 1.000.000",
+      "semester": 1,
+      "ringkasan": "Di kelas 5, kamu bekerja dengan bilangan cacah sampai 1.000.000. Setiap angka punya nilai tempat: satuan, puluhan, ratusan, ribuan, puluh ribuan, dan ratus ribuan. Nilai tempat membantu kamu membaca, menulis, dan membandingkan bilangan besar. Saat membandingkan, mulailah dari angka dengan nilai tempat terbesar, lalu lanjut ke kanan jika angkanya sama. Bilangan juga bisa dibulatkan, misalnya ke ribuan terdekat. Lihat angka tepat di sebelah kanan tempat pembulatan: jika 5 atau lebih, naikkan satu; jika kurang dari 5, biarkan. Operasi tambah dan kurang bersusun dikerjakan dari satuan, dengan menyimpan dan meminjam bila perlu. Pembulatan berguna untuk memperkirakan hasil.",
+      "poin": [
+        "Nilai tempat dari kanan: satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan",
+        "Bandingkan bilangan mulai dari nilai tempat terbesar",
+        "Angka 5 atau lebih dibulatkan ke atas, kurang dari 5 dibulatkan ke bawah",
+        "Penjumlahan dan pengurangan bersusun dikerjakan mulai dari satuan"
+      ],
+      "contoh": "Bulatkan 347.650 ke ribuan terdekat. Angka ratusannya 6 (5 atau lebih), jadi ribuan naik dari 7 menjadi 8. Hasilnya 348.000."
+    },
+    {
+      "judul": "KPK dan FPB",
+      "semester": 1,
+      "ringkasan": "KPK adalah kelipatan persekutuan terkecil, yaitu bilangan terkecil yang menjadi kelipatan dua bilangan atau lebih. FPB adalah faktor persekutuan terbesar, yaitu bilangan terbesar yang bisa membagi habis dua bilangan atau lebih. Cara paling mudah mencarinya adalah dengan faktorisasi prima, yaitu menguraikan bilangan menjadi perkalian bilangan prima memakai pohon faktor. Untuk KPK, ambil semua faktor prima dengan pangkat terbesar. Untuk FPB, ambil hanya faktor prima yang sama dengan pangkat terkecil. KPK dipakai pada soal tentang kejadian yang berulang bersamaan, sedangkan FPB dipakai pada soal tentang membagi sama rata menjadi kelompok sebanyak-banyaknya.",
+      "poin": [
+        "KPK = kelipatan persekutuan terkecil",
+        "FPB = faktor persekutuan terbesar",
+        "Faktorisasi prima: 12 = 2² × 3 dan 18 = 2 × 3²",
+        "KPK memakai pangkat terbesar, FPB memakai pangkat terkecil dari faktor yang sama"
+      ],
+      "contoh": "12 = 2² × 3 dan 18 = 2 × 3². KPK = 2² × 3² = 36. FPB = 2 × 3 = 6."
+    },
+    {
+      "judul": "Pecahan, Desimal, dan Persen",
+      "semester": 1,
+      "ringkasan": "Pecahan, desimal, dan persen adalah tiga cara menyatakan bagian dari keseluruhan, dan ketiganya bisa saling diubah. Untuk mengubah pecahan ke persen, ubah penyebut menjadi 100 atau kalikan dengan 100%. Misalnya 1/2 sama dengan 0,5 dan sama dengan 50%. Pada penjumlahan dan pengurangan pecahan berpenyebut berbeda, samakan dulu penyebutnya memakai KPK, lalu operasikan pembilangnya saja. Penyebut tidak ikut dijumlahkan. Sederhanakan hasil akhir dengan membagi pembilang dan penyebut dengan FPB-nya. Pada soal cerita, tulis dulu apa yang diketahui dan ditanyakan agar operasinya tepat.",
+      "poin": [
+        "Persen berarti per seratus: 25% = 25/100 = 1/4",
+        "Pecahan ke desimal: bagi pembilang dengan penyebut",
+        "Samakan penyebut sebelum menjumlah atau mengurangkan pecahan",
+        "Sederhanakan hasil dengan FPB pembilang dan penyebut"
+      ],
+      "contoh": "1/2 + 1/3: penyebut disamakan menjadi 6. 3/6 + 2/6 = 5/6."
+    },
+    {
+      "judul": "Luas Bangun Datar",
+      "semester": 2,
+      "ringkasan": "Luas adalah besar daerah yang dibatasi sebuah bangun datar, dengan satuan persegi seperti cm² atau m². Luas segitiga = 1/2 × alas × tinggi. Luas jajar genjang = alas × tinggi. Luas trapesium = 1/2 × jumlah sisi sejajar × tinggi. Tinggi selalu tegak lurus terhadap alas, bukan sisi miring. Banyak soal memberi bangun gabungan, sehingga kamu perlu memecahnya menjadi bangun-bangun sederhana, menghitung luas masing-masing, lalu menjumlahkannya. Gambarlah bangunnya dan beri tanda ukuran supaya tidak ada yang terlewat. Periksa selalu satuan sebelum menulis jawaban akhir.",
+      "poin": [
+        "Segitiga: L = 1/2 × a × t",
+        "Jajar genjang: L = a × t",
+        "Trapesium: L = 1/2 × (a + b) × t",
+        "Tinggi tegak lurus terhadap alas"
+      ],
+      "contoh": "Segitiga dengan alas 10 cm dan tinggi 6 cm. Luas = 1/2 × 10 × 6 = 30 cm²."
+    },
+    {
+      "judul": "Volume Bangun Ruang",
+      "semester": 2,
+      "ringkasan": "Volume adalah banyaknya ruang yang dapat diisi oleh sebuah bangun ruang, dengan satuan kubik seperti cm³ atau m³. Volume kubus = rusuk × rusuk × rusuk. Volume balok = panjang × lebar × tinggi. Satuan volume bisa diubah ke liter: 1 liter sama dengan 1.000 cm³, dan 1 m³ sama dengan 1.000 liter. Pada soal cerita seperti bak mandi atau akuarium, hitung volumenya dulu dalam cm³, lalu ubah ke liter. Pastikan semua ukuran memakai satuan yang sama sebelum dikalikan, dan jangan lupa menuliskan satuan kubik pada jawabanmu.",
+      "poin": [
+        "Kubus: V = s × s × s",
+        "Balok: V = p × l × t",
+        "1 liter = 1.000 cm³",
+        "Samakan satuan sebelum menghitung"
+      ],
+      "contoh": "Balok p = 10 cm, l = 5 cm, t = 4 cm. Volume = 10 × 5 × 4 = 200 cm³."
+    },
+    {
+      "judul": "Data dan Rata-rata",
+      "semester": 2,
+      "ringkasan": "Data adalah kumpulan keterangan yang bisa disajikan dalam tabel, diagram batang, atau diagram garis. Rata-rata (mean) dihitung dengan menjumlahkan semua nilai lalu membaginya dengan banyak data. Rata-rata membantu kita menggambarkan sekumpulan data dengan satu angka. Jika rata-rata dan banyak data diketahui, jumlah seluruh data dapat dicari dengan mengalikan keduanya. Cara ini berguna saat mencari satu nilai yang hilang. Sebelum menjawab soal data, baca judul, satuan, dan keterangan pada tabel atau diagram dengan teliti agar tidak salah membaca.",
+      "poin": [
+        "Rata-rata = jumlah data : banyak data",
+        "Jumlah data = rata-rata × banyak data",
+        "Baca judul dan satuan tabel sebelum menjawab",
+        "Diagram batang memudahkan membandingkan nilai"
+      ],
+      "contoh": "Nilai 6, 8, 10: jumlah = 24, banyak data = 3, rata-rata = 24 : 3 = 8."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Cacah sampai 1.000.000",
+      "q": "Nilai tempat angka 6 pada bilangan 462.815 adalah …",
+      "options": [
+        "6.000",
+        "60.000",
+        "600.000",
+        "600"
+      ],
+      "answer": 1,
+      "pembahasan": "Angka 4 di ratus ribuan, angka 6 di puluh ribuan. Jadi nilainya 60.000."
+    },
+    {
+      "bab": "Bilangan Cacah sampai 1.000.000",
+      "q": "Hasil pembulatan 568.472 ke ribuan terdekat adalah …",
+      "options": [
+        "569.000",
+        "568.000",
+        "570.000",
+        "568.500"
+      ],
+      "answer": 1,
+      "pembahasan": "Angka ratusannya 4 (kurang dari 5), jadi ribuan tetap. Hasilnya 568.000."
+    },
+    {
+      "bab": "Bilangan Cacah sampai 1.000.000",
+      "q": "Hasil dari 125.000 + 238.500 − 90.750 adalah …",
+      "options": [
+        "272.750",
+        "273.750",
+        "262.750",
+        "282.750"
+      ],
+      "answer": 0,
+      "pembahasan": "125.000 + 238.500 = 363.500. Lalu 363.500 − 90.750 = 272.750."
+    },
+    {
+      "bab": "Bilangan Cacah sampai 1.000.000",
+      "q": "Bilangan terbesar di antara 405.210; 450.012; 405.120; 450.021 adalah …",
+      "options": [
+        "405.210",
+        "450.012",
+        "405.120",
+        "450.021"
+      ],
+      "answer": 3,
+      "pembahasan": "Keempat bilangan diawali angka 4 di ratus ribuan. Puluh ribuannya: 0 dan 5, jadi bilangan 450.xxx lebih besar. Bandingkan 450.012 dan 450.021: 450.021 lebih besar."
+    },
+    {
+      "bab": "KPK dan FPB",
+      "q": "KPK dari 12 dan 18 adalah …",
+      "options": [
+        "6",
+        "36",
+        "72",
+        "24"
+      ],
+      "answer": 1,
+      "pembahasan": "12 = 2² × 3 dan 18 = 2 × 3². KPK = 2² × 3² = 36."
+    },
+    {
+      "bab": "KPK dan FPB",
+      "q": "FPB dari 24 dan 36 adalah …",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "72"
+      ],
+      "answer": 2,
+      "pembahasan": "24 = 2³ × 3 dan 36 = 2² × 3². FPB = 2² × 3 = 12."
+    },
+    {
+      "bab": "KPK dan FPB",
+      "q": "Lampu A menyala setiap 6 detik dan lampu B setiap 8 detik. Jika keduanya menyala bersamaan pada detik ke-0, keduanya menyala bersamaan lagi pada detik ke …",
+      "options": [
+        "12",
+        "14",
+        "48",
+        "24"
+      ],
+      "answer": 3,
+      "pembahasan": "Dicari KPK 6 dan 8. KPK = 24, jadi keduanya menyala bersamaan lagi pada detik ke-24."
+    },
+    {
+      "bab": "KPK dan FPB",
+      "q": "Bu Rini punya 48 pensil dan 72 penghapus. Semuanya dibagi sama rata ke dalam kelompok sebanyak mungkin tanpa sisa. Banyak kelompok paling banyak adalah …",
+      "options": [
+        "12",
+        "24",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "pembahasan": "Dicari FPB 48 dan 72. 48 = 2⁴ × 3 dan 72 = 2³ × 3², sehingga FPB = 2³ × 3 = 24 kelompok."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Pecahan 3/4 jika dinyatakan dalam persen adalah …",
+      "options": [
+        "34%",
+        "60%",
+        "75%",
+        "80%"
+      ],
+      "answer": 2,
+      "pembahasan": "3/4 = 75/100 = 75%."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Hasil dari 2/5 + 1/2 adalah …",
+      "options": [
+        "3/7",
+        "9/10",
+        "1/10",
+        "3/10"
+      ],
+      "answer": 1,
+      "pembahasan": "Samakan penyebut: 2/5 = 4/10 dan 1/2 = 5/10. Jumlahnya 9/10."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Bentuk pecahan paling sederhana dari 0,25 adalah …",
+      "options": [
+        "1/4",
+        "1/2",
+        "25/10",
+        "2/5"
+      ],
+      "answer": 0,
+      "pembahasan": "0,25 = 25/100. Bagi pembilang dan penyebut dengan 25, hasilnya 1/4."
+    },
+    {
+      "bab": "Pecahan, Desimal, dan Persen",
+      "q": "Ibu punya 3/4 kg gula dan memakai 1/3 kg. Sisa gula Ibu adalah … kg.",
+      "options": [
+        "2/7",
+        "7/12",
+        "1/12",
+        "5/12"
+      ],
+      "answer": 3,
+      "pembahasan": "Samakan penyebut: 3/4 = 9/12 dan 1/3 = 4/12. Sisanya 9/12 − 4/12 = 5/12 kg."
+    },
+    {
+      "bab": "Luas Bangun Datar",
+      "q": "Sebuah segitiga memiliki alas 12 cm dan tinggi 8 cm. Luasnya adalah …",
+      "options": [
+        "96 cm²",
+        "48 cm²",
+        "40 cm²",
+        "20 cm²"
+      ],
+      "answer": 1,
+      "pembahasan": "L = 1/2 × 12 × 8 = 48 cm²."
+    },
+    {
+      "bab": "Luas Bangun Datar",
+      "q": "Sebuah jajar genjang memiliki alas 15 cm dan tinggi 6 cm. Luasnya adalah …",
+      "options": [
+        "45 cm²",
+        "21 cm²",
+        "180 cm²",
+        "90 cm²"
+      ],
+      "answer": 3,
+      "pembahasan": "L = alas × tinggi = 15 × 6 = 90 cm²."
+    },
+    {
+      "bab": "Luas Bangun Datar",
+      "q": "Trapesium memiliki sisi sejajar 10 cm dan 14 cm dengan tinggi 8 cm. Luasnya adalah …",
+      "options": [
+        "112 cm²",
+        "192 cm²",
+        "96 cm²",
+        "24 cm²"
+      ],
+      "answer": 2,
+      "pembahasan": "L = 1/2 × (10 + 14) × 8 = 1/2 × 24 × 8 = 96 cm²."
+    },
+    {
+      "bab": "Volume Bangun Ruang",
+      "q": "Volume balok dengan panjang 12 cm, lebar 5 cm, dan tinggi 4 cm adalah …",
+      "options": [
+        "240 cm³",
+        "120 cm³",
+        "60 cm³",
+        "21 cm³"
+      ],
+      "answer": 0,
+      "pembahasan": "V = 12 × 5 × 4 = 240 cm³."
+    },
+    {
+      "bab": "Volume Bangun Ruang",
+      "q": "Sebuah kubus memiliki panjang rusuk 6 cm. Volumenya adalah …",
+      "options": [
+        "36 cm³",
+        "18 cm³",
+        "216 cm³",
+        "72 cm³"
+      ],
+      "answer": 2,
+      "pembahasan": "V = 6 × 6 × 6 = 216 cm³."
+    },
+    {
+      "bab": "Volume Bangun Ruang",
+      "q": "Bak mandi berbentuk balok berukuran 80 cm × 50 cm × 60 cm. Jika terisi penuh, banyak air di dalamnya adalah … liter.",
+      "options": [
+        "24",
+        "240",
+        "2.400",
+        "24.000"
+      ],
+      "answer": 1,
+      "pembahasan": "V = 80 × 50 × 60 = 240.000 cm³. Karena 1 liter = 1.000 cm³, volumenya 240 liter."
+    },
+    {
+      "bab": "Data dan Rata-rata",
+      "q": "Nilai ulangan Dina: 70, 80, 90, 60, dan 100. Rata-rata nilainya adalah …",
+      "options": [
+        "75",
+        "85",
+        "80",
+        "90"
+      ],
+      "answer": 2,
+      "pembahasan": "Jumlah = 400, banyak data = 5. Rata-rata = 400 : 5 = 80."
+    },
+    {
+      "bab": "Data dan Rata-rata",
+      "q": "Rata-rata empat nilai ulangan Raka adalah 78. Agar rata-rata lima nilai menjadi 80, nilai kelima harus …",
+      "options": [
+        "90",
+        "92",
+        "85",
+        "88"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah empat nilai = 4 × 78 = 312. Jumlah lima nilai harus 5 × 80 = 400. Nilai kelima = 400 − 312 = 88."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa saja materi Matematika kelas 5 SD di Kurikulum Merdeka?",
+      "a": "Materi Matematika kelas 5 SD (Fase C) mencakup bilangan cacah sampai 1.000.000, KPK dan FPB, pecahan, desimal dan persen, luas bangun datar, volume bangun ruang, serta data dan rata-rata. Urutan dan kedalaman materi bisa sedikit berbeda antar buku dan sekolah, jadi cocokkan dengan buku pelajaranmu."
+    },
+    {
+      "q": "Bagaimana cara belajar Matematika kelas 5 agar cepat paham?",
+      "a": "Pahami konsep dulu sebelum menghafal rumus. Baca ringkasan tiap bab, pelajari contoh yang sudah diselesaikan, lalu kerjakan soal sendiri sebelum melihat kunci jawaban. Setelah itu baca pembahasan untuk memeriksa langkahmu. Ulangi bab yang masih sering salah, dan latihan sedikit tetapi rutin setiap hari lebih efektif daripada belajar menumpuk."
+    },
+    {
+      "q": "Apa perbedaan KPK dan FPB, dan kapan memakainya?",
+      "a": "KPK adalah kelipatan persekutuan terkecil, dipakai pada soal kejadian yang berulang dan bertemu bersamaan, seperti lampu yang menyala bergantian. FPB adalah faktor persekutuan terbesar, dipakai pada soal membagi sama rata menjadi kelompok sebanyak mungkin. Keduanya bisa dicari dengan faktorisasi prima."
+    },
+    {
+      "q": "Bagaimana cara mengubah satuan volume ke liter?",
+      "a": "Ingat bahwa 1 liter sama dengan 1.000 cm³, dan 1 m³ sama dengan 1.000 liter. Hitung volume dalam cm³ lebih dulu, lalu bagi dengan 1.000 untuk mendapat liter. Pastikan semua ukuran sudah memakai satuan yang sama sebelum dikalikan, supaya hasilnya tidak keliru."
+    }
+  ]
+}
