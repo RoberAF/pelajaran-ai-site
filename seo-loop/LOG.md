@@ -58,3 +58,11 @@
 - Search Console: usado. 14 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
+
+## 2026-12-23 — página nueva
+- Tarea: nueva (`kelas`), miércoles, sin mejora. El panduan sigue `blocked`.
+- URL: https://pelajaranai.com/soal-matematika-kelas-6/
+- Keyword: «soal matematika kelas 6» (volumen ID 9.900).
+- Search Console: usado. 15 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.

@@ -1,0 +1,348 @@
+{
+  "slug": "soal-matematika-kelas-6",
+  "jenis": "kelas",
+  "mapel": "Matematika",
+  "kelas": 6,
+  "jenjang": "SD",
+  "title": "Soal Matematika Kelas 6 SD + Kunci Jawaban & Pembahasan",
+  "description": "Latihan 20 soal Matematika kelas 6 SD Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum Matematika kelas 6 SD Kurikulum Merdeka: bilangan bulat, perbandingan dan skala, lingkaran, volume dan luas permukaan bangun ruang, data (rata-rata, median, modus), serta kecepatan dan debit. Setiap bab punya ringkasan, poin penting, dan contoh. Uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Bilangan Bulat",
+      "semester": 1,
+      "ringkasan": "Bilangan bulat terdiri atas bilangan positif, nol, dan bilangan negatif. Pada garis bilangan, bilangan di kanan selalu lebih besar daripada bilangan di kirinya. Menambah bilangan positif berarti bergerak ke kanan, sedangkan menambah bilangan negatif berarti bergerak ke kiri. Mengurangi suatu bilangan sama dengan menambah lawannya, sehingga 6 - (-9) menjadi 6 + 9. Pada perkalian dan pembagian, dua bilangan bertanda sama menghasilkan bilangan positif, sedangkan dua bilangan bertanda berbeda menghasilkan bilangan negatif. Jika ada beberapa operasi sekaligus, kerjakan kurung lebih dulu, lalu perkalian atau pembagian, baru penjumlahan atau pengurangan.",
+      "poin": [
+        "Mengurangi bilangan sama dengan menambah lawannya: a - (-b) = a + b",
+        "Positif × positif = positif, negatif × negatif = positif",
+        "Positif × negatif = negatif, dan berlaku juga untuk pembagian",
+        "Urutan operasi: kurung, kali/bagi, lalu tambah/kurang"
+      ],
+      "contoh": "Hitung (-6) × 3 + 20 ÷ (-4). Perkalian: (-6) × 3 = -18. Pembagian: 20 ÷ (-4) = -5. Jumlahkan: -18 + (-5) = -23."
+    },
+    {
+      "judul": "Perbandingan dan Skala",
+      "semester": 1,
+      "ringkasan": "Perbandingan membandingkan dua besaran sejenis, misalnya 3 : 5. Perbandingan senilai terjadi jika satu besaran naik, besaran lain ikut naik dengan kelipatan yang sama, seperti banyak porsi dan banyak bahan. Untuk membagi suatu jumlah menurut perbandingan, jumlahkan dulu bagian perbandingannya, lalu kalikan pecahan tiap bagian dengan jumlah total. Skala menyatakan perbandingan jarak pada peta dengan jarak sebenarnya. Skala 1 : 500.000 berarti 1 cm pada peta mewakili 500.000 cm, yaitu 5 km, pada jarak sebenarnya. Selalu ubah satuan cm ke km dengan membagi 100.000.",
+      "poin": [
+        "Perbandingan a : b dapat disederhanakan seperti pecahan",
+        "Bagian = (bagian perbandingan ÷ jumlah perbandingan) × total",
+        "Jarak sebenarnya = jarak peta × penyebut skala",
+        "Jarak peta = jarak sebenarnya ÷ penyebut skala",
+        "1 km = 100.000 cm"
+      ],
+      "contoh": "Uang Rina dan Sita berbanding 2 : 3 dengan jumlah Rp50.000. Jumlah perbandingan 5. Uang Rina = 2/5 × 50.000 = Rp20.000, uang Sita = Rp30.000."
+    },
+    {
+      "judul": "Lingkaran",
+      "semester": 1,
+      "ringkasan": "Lingkaran adalah bangun datar yang semua titik pada tepinya berjarak sama dari titik pusat. Jarak itu disebut jari-jari (r), dan diameter (d) adalah dua kali jari-jari. Keliling lingkaran adalah panjang tepinya, dihitung dengan K = π × d atau K = 2 × π × r. Luas lingkaran dihitung dengan L = π × r × r. Nilai π dipakai 22/7 jika jari-jari atau diameter kelipatan 7, dan 3,14 untuk bilangan lain. Perhatikan apakah soal memberi diameter atau jari-jari agar tidak keliru memasukkan angka ke rumus.",
+      "poin": [
+        "Diameter d = 2 × r",
+        "Keliling K = π × d = 2 × π × r",
+        "Luas L = π × r × r",
+        "π = 22/7 atau 3,14, sesuai petunjuk soal",
+        "Banyak putaran roda = jarak tempuh ÷ keliling roda"
+      ],
+      "contoh": "Lingkaran berjari-jari 7 cm. Keliling = 2 × 22/7 × 7 = 44 cm. Luas = 22/7 × 7 × 7 = 154 cm²."
+    },
+    {
+      "judul": "Bangun Ruang",
+      "semester": 2,
+      "ringkasan": "Bangun ruang yang dipelajari di kelas 6 antara lain kubus dan balok. Volume menyatakan banyaknya ruang yang dapat diisi, dengan satuan kubik seperti cm³ atau m³. Volume kubus = rusuk × rusuk × rusuk, sedangkan volume balok = panjang × lebar × tinggi. Luas permukaan adalah jumlah luas seluruh sisinya, dengan satuan persegi. Kubus memiliki 6 sisi persegi yang sama. Untuk soal cerita tentang air, ingat bahwa 1 liter sama dengan 1.000 cm³ dan 1 m³ sama dengan 1.000 liter. Pastikan semua ukuran memakai satuan yang sama sebelum dihitung.",
+      "poin": [
+        "Volume kubus = s × s × s",
+        "Volume balok = p × l × t",
+        "Luas permukaan kubus = 6 × s × s",
+        "1 liter = 1.000 cm³ dan 1 m³ = 1.000 liter",
+        "Volume bangun ruang gabungan = jumlah volume bagian-bagiannya"
+      ],
+      "contoh": "Balok berukuran 10 cm × 6 cm × 5 cm. Volumenya 10 × 6 × 5 = 300 cm³, yaitu 0,3 liter."
+    },
+    {
+      "judul": "Data: Rata-rata, Median, dan Modus",
+      "semester": 2,
+      "ringkasan": "Data dapat dirangkum dengan rata-rata, median, dan modus. Rata-rata (mean) adalah jumlah semua data dibagi banyaknya data. Median adalah nilai tengah setelah data diurutkan dari kecil ke besar. Jika banyak data genap, median adalah rata-rata dua data tengah. Modus adalah nilai yang paling sering muncul. Dari rata-rata kita bisa mencari jumlah data: jumlah = rata-rata × banyak data. Cara ini berguna saat ada data tambahan yang mengubah rata-rata. Data juga bisa disajikan dalam tabel, diagram batang, atau diagram lingkaran untuk memudahkan pembacaan.",
+      "poin": [
+        "Rata-rata = jumlah data ÷ banyak data",
+        "Median: urutkan data dulu, lalu ambil nilai tengah",
+        "Modus = data yang paling sering muncul",
+        "Jumlah data = rata-rata × banyak data"
+      ],
+      "contoh": "Data 4, 6, 6, 8, 11. Rata-rata = 35 ÷ 5 = 7. Median = 6 (data ketiga). Modus = 6 karena muncul dua kali."
+    },
+    {
+      "judul": "Kecepatan dan Debit",
+      "semester": 2,
+      "ringkasan": "Kecepatan menyatakan jarak yang ditempuh dalam satu satuan waktu. Rumusnya kecepatan = jarak ÷ waktu, sehingga jarak = kecepatan × waktu dan waktu = jarak ÷ kecepatan. Satuan umum adalah km/jam dan m/detik. Debit menyatakan banyaknya zat cair yang mengalir tiap satuan waktu, misalnya liter/menit. Rumusnya debit = volume ÷ waktu, sehingga volume = debit × waktu. Sebelum menghitung, samakan satuan waktu. Satu jam sama dengan 60 menit, dan setengah jam sama dengan 30 menit. Hasil waktu desimal seperti 1,5 jam diubah menjadi 1 jam 30 menit.",
+      "poin": [
+        "Kecepatan = jarak ÷ waktu",
+        "Jarak = kecepatan × waktu, waktu = jarak ÷ kecepatan",
+        "Debit = volume ÷ waktu",
+        "1 jam = 60 menit, 1 menit = 60 detik",
+        "0,5 jam = 30 menit"
+      ],
+      "contoh": "Sepeda motor melaju 40 km/jam selama 2,5 jam. Jarak = 40 × 2,5 = 100 km."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Hasil dari (-8) + 15 adalah …",
+      "options": [
+        "-23",
+        "-7",
+        "7",
+        "23"
+      ],
+      "answer": 2,
+      "pembahasan": "Menambah 15 pada -8 berarti bergerak 15 satuan ke kanan dari -8 pada garis bilangan. (-8) + 15 = 7."
+    },
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Hasil dari 6 - (-9) adalah …",
+      "options": [
+        "-15",
+        "-3",
+        "3",
+        "15"
+      ],
+      "answer": 3,
+      "pembahasan": "Mengurangi bilangan negatif sama dengan menambah lawannya: 6 - (-9) = 6 + 9 = 15."
+    },
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Suhu pagi hari -4°C. Siang hari naik 11°C, lalu malam hari turun 9°C. Suhu pada malam hari adalah …",
+      "options": [
+        "-2°C",
+        "2°C",
+        "-6°C",
+        "16°C"
+      ],
+      "answer": 0,
+      "pembahasan": "Siang: -4 + 11 = 7°C. Malam: 7 - 9 = -2°C. Jadi suhu malam hari -2°C."
+    },
+    {
+      "bab": "Bilangan Bulat",
+      "q": "Hasil dari (-5) × 4 + 18 ÷ (-3) adalah …",
+      "options": [
+        "-14",
+        "-26",
+        "26",
+        "-34"
+      ],
+      "answer": 1,
+      "pembahasan": "Kerjakan perkalian dan pembagian lebih dulu: (-5) × 4 = -20 dan 18 ÷ (-3) = -6. Lalu -20 + (-6) = -26."
+    },
+    {
+      "bab": "Perbandingan dan Skala",
+      "q": "Perbandingan kelereng Ani dan Budi adalah 3 : 5. Jika jumlah kelereng mereka 40, kelereng Ani sebanyak …",
+      "options": [
+        "15",
+        "8",
+        "24",
+        "25"
+      ],
+      "answer": 0,
+      "pembahasan": "Jumlah perbandingan 3 + 5 = 8. Kelereng Ani = 3/8 × 40 = 15 butir."
+    },
+    {
+      "bab": "Perbandingan dan Skala",
+      "q": "Jarak dua kota pada peta 6 cm. Skala peta 1 : 500.000. Jarak sebenarnya kedua kota adalah …",
+      "options": [
+        "3 km",
+        "300 km",
+        "60 km",
+        "30 km"
+      ],
+      "answer": 3,
+      "pembahasan": "Jarak sebenarnya = 6 × 500.000 = 3.000.000 cm. Karena 100.000 cm = 1 km, jaraknya 30 km."
+    },
+    {
+      "bab": "Perbandingan dan Skala",
+      "q": "Resep kue untuk 4 porsi memerlukan 300 gram tepung. Untuk membuat 10 porsi, tepung yang diperlukan adalah …",
+      "options": [
+        "750 gram",
+        "600 gram",
+        "1.200 gram",
+        "700 gram"
+      ],
+      "answer": 0,
+      "pembahasan": "Tepung per porsi = 300 ÷ 4 = 75 gram. Untuk 10 porsi: 10 × 75 = 750 gram."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "Keliling lingkaran dengan diameter 14 cm (π = 22/7) adalah …",
+      "options": [
+        "22 cm",
+        "88 cm",
+        "154 cm",
+        "44 cm"
+      ],
+      "answer": 3,
+      "pembahasan": "Keliling = π × d = 22/7 × 14 = 44 cm."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "Luas lingkaran dengan jari-jari 10 cm (π = 3,14) adalah …",
+      "options": [
+        "314 cm²",
+        "62,8 cm²",
+        "31,4 cm²",
+        "1.256 cm²"
+      ],
+      "answer": 0,
+      "pembahasan": "Luas = π × r × r = 3,14 × 10 × 10 = 314 cm²."
+    },
+    {
+      "bab": "Lingkaran",
+      "q": "Keliling sebuah roda 220 cm (π = 22/7). Jari-jari roda tersebut adalah …",
+      "options": [
+        "70 cm",
+        "110 cm",
+        "17,5 cm",
+        "35 cm"
+      ],
+      "answer": 3,
+      "pembahasan": "Keliling = 2 × π × r, sehingga 220 = 2 × 22/7 × r = 44/7 × r. Maka r = 220 × 7/44 = 35 cm."
+    },
+    {
+      "bab": "Bangun Ruang",
+      "q": "Volume kubus dengan panjang rusuk 9 cm adalah …",
+      "options": [
+        "81 cm³",
+        "243 cm³",
+        "486 cm³",
+        "729 cm³"
+      ],
+      "answer": 3,
+      "pembahasan": "Volume kubus = rusuk × rusuk × rusuk = 9 × 9 × 9 = 729 cm³."
+    },
+    {
+      "bab": "Bangun Ruang",
+      "q": "Sebuah balok berukuran panjang 12 cm, lebar 5 cm, dan tinggi 4 cm. Volumenya adalah …",
+      "options": [
+        "21 cm³",
+        "120 cm³",
+        "240 cm³",
+        "480 cm³"
+      ],
+      "answer": 2,
+      "pembahasan": "Volume balok = p × l × t = 12 × 5 × 4 = 240 cm³."
+    },
+    {
+      "bab": "Bangun Ruang",
+      "q": "Luas permukaan kubus dengan panjang rusuk 6 cm adalah …",
+      "options": [
+        "216 cm²",
+        "36 cm²",
+        "144 cm²",
+        "1.296 cm²"
+      ],
+      "answer": 0,
+      "pembahasan": "Kubus punya 6 sisi berbentuk persegi. Luas satu sisi 6 × 6 = 36 cm², jadi luas permukaan = 6 × 36 = 216 cm²."
+    },
+    {
+      "bab": "Bangun Ruang",
+      "q": "Akuarium berbentuk balok berukuran 60 cm × 40 cm × 50 cm diisi air setinggi 3/4 tingginya. Volume air dalam akuarium adalah …",
+      "options": [
+        "72 liter",
+        "120 liter",
+        "90 liter",
+        "67,5 liter"
+      ],
+      "answer": 2,
+      "pembahasan": "Tinggi air = 3/4 × 50 = 37,5 cm. Volume air = 60 × 40 × 37,5 = 90.000 cm³. Karena 1.000 cm³ = 1 liter, volumenya 90 liter."
+    },
+    {
+      "bab": "Data: Rata-rata, Median, dan Modus",
+      "q": "Nilai ulangan sekelompok siswa: 5, 7, 6, 7, 8, 7, 9, 6. Modus data tersebut adalah …",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 3,
+      "pembahasan": "Modus adalah nilai yang paling sering muncul. Angka 7 muncul 3 kali, lebih banyak dari angka lain. Modusnya 7."
+    },
+    {
+      "bab": "Data: Rata-rata, Median, dan Modus",
+      "q": "Median dari data 3, 8, 5, 9, 6, 7 adalah …",
+      "options": [
+        "5,5",
+        "6",
+        "6,5",
+        "7"
+      ],
+      "answer": 2,
+      "pembahasan": "Urutkan: 3, 5, 6, 7, 8, 9. Banyak data genap, jadi median = rata-rata dua data tengah = (6 + 7) ÷ 2 = 6,5."
+    },
+    {
+      "bab": "Data: Rata-rata, Median, dan Modus",
+      "q": "Rata-rata nilai 5 siswa adalah 80. Setelah satu siswa baru ikut, rata-rata menjadi 82. Nilai siswa baru tersebut adalah …",
+      "options": [
+        "84",
+        "92",
+        "90",
+        "96"
+      ],
+      "answer": 1,
+      "pembahasan": "Jumlah nilai awal = 5 × 80 = 400. Jumlah nilai sekarang = 6 × 82 = 492. Nilai siswa baru = 492 - 400 = 92."
+    },
+    {
+      "bab": "Kecepatan dan Debit",
+      "q": "Mobil menempuh jarak 180 km dalam waktu 3 jam. Kecepatan rata-rata mobil tersebut adalah …",
+      "options": [
+        "60 km/jam",
+        "54 km/jam",
+        "90 km/jam",
+        "540 km/jam"
+      ],
+      "answer": 0,
+      "pembahasan": "Kecepatan = jarak ÷ waktu = 180 ÷ 3 = 60 km/jam."
+    },
+    {
+      "bab": "Kecepatan dan Debit",
+      "q": "Debit air dari sebuah keran 15 liter/menit. Air yang mengalir selama 2 jam adalah …",
+      "options": [
+        "150 liter",
+        "1.800 liter",
+        "30 liter",
+        "18.000 liter"
+      ],
+      "answer": 1,
+      "pembahasan": "2 jam = 120 menit. Volume = debit × waktu = 15 × 120 = 1.800 liter."
+    },
+    {
+      "bab": "Kecepatan dan Debit",
+      "q": "Andi berangkat pukul 06.30 bersepeda dengan kecepatan 12 km/jam menuju rumah nenek sejauh 18 km. Andi tiba pukul …",
+      "options": [
+        "08.30",
+        "07.30",
+        "09.00",
+        "08.00"
+      ],
+      "answer": 3,
+      "pembahasan": "Waktu tempuh = jarak ÷ kecepatan = 18 ÷ 12 = 1,5 jam = 1 jam 30 menit. Berangkat 06.30, tiba pukul 08.00."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa saja materi Matematika kelas 6 SD di Kurikulum Merdeka?",
+      "a": "Materi Matematika kelas 6 SD (Fase C) mencakup operasi bilangan bulat, perbandingan dan skala, lingkaran, volume dan luas permukaan bangun ruang, penyajian dan analisis data, serta kecepatan dan debit. Urutan bab dapat berbeda antar buku dan sekolah, jadi sesuaikan dengan buku pelajaran dan arahan gurumu."
+    },
+    {
+      "q": "Bagaimana cara belajar Matematika kelas 6 untuk persiapan ujian sekolah?",
+      "a": "Mulailah dengan membaca ringkasan tiap bab dan memahami contoh. Setelah itu kerjakan soal tanpa melihat kunci jawaban, lalu cek pembahasan untuk memeriksa langkahmu. Catat bab yang masih sering salah dan ulangi beberapa hari kemudian. Latihan rutin 20 sampai 30 menit setiap hari lebih efektif daripada belajar menumpuk sehari sebelum ujian."
+    },
+    {
+      "q": "Kapan memakai π = 22/7 dan kapan π = 3,14?",
+      "a": "Pakai π = 22/7 jika jari-jari atau diameter berupa kelipatan 7, seperti 7, 14, atau 21 cm, karena hitungannya bisa disederhanakan. Pakai π = 3,14 jika angkanya bukan kelipatan 7, misalnya 10 atau 20 cm. Soal biasanya menyebut nilai π yang harus dipakai, jadi ikuti petunjuk di soal."
+    },
+    {
+      "q": "Bagaimana cara mengubah satuan volume ke liter?",
+      "a": "Ingat bahwa 1 liter sama dengan 1.000 cm³, dan 1 m³ sama dengan 1.000 liter. Hitung volume dalam cm³ lebih dulu, lalu bagi dengan 1.000 untuk mendapat liter. Pastikan semua ukuran sudah dalam satuan yang sama sebelum dikalikan, supaya hasilnya tidak keliru."
+    }
+  ]
+}
