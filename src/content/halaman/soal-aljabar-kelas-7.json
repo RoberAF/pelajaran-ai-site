@@ -1,0 +1,313 @@
+{
+  "slug": "soal-aljabar-kelas-7",
+  "jenis": "topik",
+  "mapel": "Matematika",
+  "kelas": 7,
+  "jenjang": "SMP",
+  "label": "Aljabar Kelas 7",
+  "h1": "Soal Aljabar Kelas 7 + Kunci Jawaban dan Pembahasan",
+  "title": "Soal Aljabar Kelas 7 + Kunci Jawaban dan Pembahasan",
+  "description": "Soal aljabar kelas 7 SMP: 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan, plus rangkuman bentuk aljabar, operasi hitung, dan PLSV.",
+  "intro": "Halaman ini berisi latihan soal aljabar kelas 7 SMP Kurikulum Merdeka, mulai dari unsur-unsur bentuk aljabar, operasi hitung, hingga persamaan dan pertidaksamaan linear satu variabel. Ada contoh yang dikerjakan langkah demi langkah, lalu 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Bentuk Aljabar dan Unsur-unsurnya",
+      "semester": 1,
+      "ringkasan": "Aljabar adalah cara menulis bilangan yang belum diketahui atau bisa berubah-ubah dengan huruf, misalnya x, y, atau p. Huruf itu disebut variabel. Bentuk aljabar tersusun dari beberapa unsur. Suku adalah bagian yang dipisahkan oleh tanda tambah atau kurang, misalnya 3x dan 5 pada 3x + 5. Koefisien adalah angka yang menempel di depan variabel, jadi koefisien x pada 3x adalah 3. Konstanta adalah suku yang hanya berisi angka tanpa variabel. Suku sejenis memiliki variabel dan pangkat yang sama, misalnya 4x dan −7x, sedangkan 4x dan 4x² bukan suku sejenis. Aljabar sangat berguna untuk menyusun model dari soal cerita. Kalimat 'harga dua buku ditambah ongkos kirim' dapat ditulis 2b + k. Untuk mencari nilai bentuk aljabar, ganti variabel dengan bilangan yang diberikan, lalu hitung sesuai urutan operasi: perkalian dan pembagian lebih dulu, baru penjumlahan dan pengurangan. Teliti membaca tanda negatif karena itu sumber kesalahan paling sering.",
+      "poin": [
+        "Variabel: huruf pengganti bilangan, misalnya x, y, p",
+        "Koefisien: angka di depan variabel (pada −3x, koefisiennya −3)",
+        "Konstanta: suku tanpa variabel (pada 2x + 9, konstantanya 9)",
+        "Suku sejenis: variabel dan pangkatnya sama, misalnya 5ab dan −2ab",
+        "Substitusi: ganti variabel dengan bilangan, lalu hitung"
+      ],
+      "contoh": "Tentukan nilai 2a² − 3b + 4 untuk a = 3 dan b = 5. Langkah 1: ganti a dan b, sehingga 2 × 3² − 3 × 5 + 4. Langkah 2: hitung pangkat, 3² = 9, jadi 2 × 9 − 15 + 4. Langkah 3: 18 − 15 + 4 = 7. Jadi nilainya 7."
+    },
+    {
+      "judul": "Operasi Hitung Bentuk Aljabar",
+      "semester": 1,
+      "ringkasan": "Penjumlahan dan pengurangan bentuk aljabar hanya boleh dilakukan pada suku sejenis. Caranya, kelompokkan suku yang sejenis, lalu jumlahkan atau kurangkan koefisiennya, sedangkan variabelnya tetap. Misalnya 5x + 3x = 8x, tetapi 5x + 3y tidak dapat disederhanakan lagi. Saat mengurangkan bentuk yang memakai kurung, tanda setiap suku di dalam kurung berubah: −(2x − 4) menjadi −2x + 4. Perkalian memakai sifat distributif, yaitu a(b + c) = ab + ac. Perkalian dua suku dua dikerjakan dengan mengalikan setiap suku di kurung pertama dengan setiap suku di kurung kedua, lalu menyederhanakan suku sejenis. Saat mengalikan variabel yang sama, pangkatnya dijumlahkan, jadi x × x = x². Setelah selesai, selalu periksa apakah masih ada suku sejenis yang bisa digabung. Cara mengeceknya mudah: masukkan satu bilangan, misalnya x = 1, ke bentuk awal dan bentuk akhir. Kalau hasilnya sama, kemungkinan besar pengerjaanmu sudah benar.",
+      "poin": [
+        "Jumlah dan selisih hanya pada suku sejenis: 6x + 2x = 8x",
+        "Tanda kurung didahului minus: semua tanda di dalamnya berubah",
+        "Distributif: a(b + c) = ab + ac",
+        "(x + a)(x + b) = x² + (a + b)x + ab",
+        "Variabel sama dikalikan: pangkat dijumlahkan"
+      ],
+      "contoh": "Sederhanakan (3x + 2)(x − 4). Langkah 1: kalikan 3x dengan (x − 4), hasilnya 3x² − 12x. Langkah 2: kalikan 2 dengan (x − 4), hasilnya 2x − 8. Langkah 3: gabungkan, 3x² − 12x + 2x − 8 = 3x² − 10x − 8."
+    },
+    {
+      "judul": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "semester": 1,
+      "ringkasan": "Persamaan linear satu variabel (PLSV) adalah kalimat terbuka yang memakai tanda sama dengan, hanya memiliki satu variabel, dan pangkat variabelnya satu. Contohnya 3x + 7 = 22. Menyelesaikannya berarti mencari nilai x yang membuat persamaan benar. Prinsipnya seperti timbangan seimbang: apa pun yang dilakukan pada ruas kiri, harus dilakukan juga pada ruas kanan. Kamu boleh menambah, mengurangi, mengalikan, atau membagi kedua ruas dengan bilangan yang sama, asal bukan dibagi nol. Pertidaksamaan linear satu variabel memakai tanda <, >, ≤, atau ≥ dan dikerjakan dengan cara serupa. Bedanya, jika kedua ruas dikalikan atau dibagi bilangan negatif, arah tanda pertidaksamaan harus dibalik. Penyelesaian pertidaksamaan berupa banyak nilai, bukan satu nilai. Untuk soal cerita, tulis dulu bentuk aljabarnya dari informasi yang diberikan, selesaikan, lalu cek jawabanmu dengan memasukkannya kembali ke soal. Langkah pengecekan ini sering menyelamatkan nilai.",
+      "poin": [
+        "Ruas kiri dan kanan diperlakukan sama agar tetap seimbang",
+        "Pindah ruas: tanda berubah (+ menjadi −, × menjadi ÷)",
+        "Pertidaksamaan: tanda dibalik jika dikali atau dibagi bilangan negatif",
+        "Bilangan asli: 1, 2, 3, …; bilangan bulat: …, −1, 0, 1, …",
+        "Cek jawaban dengan memasukkan nilai ke persamaan awal"
+      ],
+      "contoh": "Selesaikan 4(x − 2) = 2x + 6. Langkah 1: buka kurung, 4x − 8 = 2x + 6. Langkah 2: pindahkan 2x ke kiri dan −8 ke kanan, 4x − 2x = 6 + 8. Langkah 3: 2x = 14, jadi x = 7. Cek: 4(5) = 20 dan 2(7) + 6 = 20, cocok."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bentuk Aljabar dan Unsur-unsurnya",
+      "q": "Pada bentuk aljabar 5x² − 3x + 7, koefisien dari x adalah …",
+      "options": [
+        "5",
+        "−3",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "pembahasan": "Suku yang memuat x adalah −3x, sehingga koefisiennya −3. Jawaban: −3."
+    },
+    {
+      "bab": "Bentuk Aljabar dan Unsur-unsurnya",
+      "q": "Konstanta pada bentuk aljabar 2x² + 9x − 11 adalah …",
+      "options": [
+        "2",
+        "9",
+        "11",
+        "−11"
+      ],
+      "answer": 3,
+      "pembahasan": "Konstanta adalah suku tanpa variabel, yaitu −11 (tandanya ikut). Jawaban: −11."
+    },
+    {
+      "bab": "Bentuk Aljabar dan Unsur-unsurnya",
+      "q": "Suku yang sejenis dengan 3xy adalah …",
+      "options": [
+        "−5xy",
+        "3x",
+        "3y",
+        "3x²y"
+      ],
+      "answer": 0,
+      "pembahasan": "Suku sejenis memiliki variabel dan pangkat yang sama. Hanya −5xy yang memuat xy. Jawaban: −5xy."
+    },
+    {
+      "bab": "Bentuk Aljabar dan Unsur-unsurnya",
+      "q": "Bentuk aljabar 7p − 2q + 5 memiliki … suku.",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "pembahasan": "Suku-sukunya adalah 7p, −2q, dan 5, jadi ada 3 suku. Jawaban: 3."
+    },
+    {
+      "bab": "Bentuk Aljabar dan Unsur-unsurnya",
+      "q": "Nilai dari 3x − 2y + 5 untuk x = 4 dan y = 3 adalah …",
+      "options": [
+        "9",
+        "11",
+        "13",
+        "17"
+      ],
+      "answer": 1,
+      "pembahasan": "3(4) − 2(3) + 5 = 12 − 6 + 5 = 11. Jawaban: 11."
+    },
+    {
+      "bab": "Bentuk Aljabar dan Unsur-unsurnya",
+      "q": "Harga sebuah buku tulis Rp2.000 lebih mahal daripada dua kali harga sebuah pensil. Jika harga pensil p rupiah, harga buku tulis dapat dinyatakan sebagai …",
+      "options": [
+        "2p − 2.000",
+        "p + 4.000",
+        "2p + 2.000",
+        "2.000p + 2"
+      ],
+      "answer": 2,
+      "pembahasan": "Dua kali harga pensil adalah 2p, lalu ditambah Rp2.000 karena lebih mahal. Modelnya 2p + 2.000."
+    },
+    {
+      "bab": "Operasi Hitung Bentuk Aljabar",
+      "q": "Hasil dari (5a + 3) + (2a − 7) adalah …",
+      "options": [
+        "7a − 4",
+        "7a + 10",
+        "3a − 4",
+        "7a² − 4"
+      ],
+      "answer": 0,
+      "pembahasan": "Jumlahkan suku sejenis: 5a + 2a = 7a dan 3 − 7 = −4. Jawaban: 7a − 4."
+    },
+    {
+      "bab": "Operasi Hitung Bentuk Aljabar",
+      "q": "Hasil dari (9x − 4) − (3x − 6) adalah …",
+      "options": [
+        "6x − 10",
+        "6x − 2",
+        "12x + 2",
+        "6x + 2"
+      ],
+      "answer": 3,
+      "pembahasan": "Tanda di kurung kedua berubah: 9x − 4 − 3x + 6 = 6x + 2. Jawaban: 6x + 2."
+    },
+    {
+      "bab": "Operasi Hitung Bentuk Aljabar",
+      "q": "Hasil dari 4(2x − 3) adalah …",
+      "options": [
+        "8x − 3",
+        "6x − 12",
+        "8x − 12",
+        "8x + 12"
+      ],
+      "answer": 2,
+      "pembahasan": "4 × 2x = 8x dan 4 × (−3) = −12. Jawaban: 8x − 12."
+    },
+    {
+      "bab": "Operasi Hitung Bentuk Aljabar",
+      "q": "Bentuk paling sederhana dari 3x + 5y − x + 2y adalah …",
+      "options": [
+        "4x + 7y",
+        "2x + 7y",
+        "2x + 3y",
+        "4x + 3y"
+      ],
+      "answer": 1,
+      "pembahasan": "Suku x: 3x − x = 2x. Suku y: 5y + 2y = 7y. Jawaban: 2x + 7y."
+    },
+    {
+      "bab": "Operasi Hitung Bentuk Aljabar",
+      "q": "Hasil dari (x + 3)(x + 5) adalah …",
+      "options": [
+        "x² + 8x + 15",
+        "x² + 15x + 8",
+        "x² + 8x + 8",
+        "2x + 8"
+      ],
+      "answer": 0,
+      "pembahasan": "x² + 5x + 3x + 15 = x² + 8x + 15. Jawaban: x² + 8x + 15."
+    },
+    {
+      "bab": "Operasi Hitung Bentuk Aljabar",
+      "q": "Hasil dari (2x − 1)(x + 4) adalah …",
+      "options": [
+        "2x² + 9x − 4",
+        "2x² + 7x + 4",
+        "2x² − 7x − 4",
+        "2x² + 7x − 4"
+      ],
+      "answer": 3,
+      "pembahasan": "2x² + 8x − x − 4 = 2x² + 7x − 4. Jawaban: 2x² + 7x − 4."
+    },
+    {
+      "bab": "Operasi Hitung Bentuk Aljabar",
+      "q": "Jumlah dari 3x² + 2x dan 5x² − 6x adalah …",
+      "options": [
+        "8x² + 4x",
+        "8x² − 4x",
+        "8x⁴ − 4x",
+        "−2x² − 4x"
+      ],
+      "answer": 1,
+      "pembahasan": "Suku x²: 3 + 5 = 8. Suku x: 2 − 6 = −4. Jawaban: 8x² − 4x."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Penyelesaian dari persamaan 3x + 7 = 22 adalah x = …",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "pembahasan": "3x = 22 − 7 = 15, maka x = 15 : 3 = 5. Jawaban: 5."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Nilai x yang memenuhi 2(x − 3) = 10 adalah …",
+      "options": [
+        "8",
+        "2",
+        "7",
+        "13"
+      ],
+      "answer": 0,
+      "pembahasan": "x − 3 = 5, maka x = 8. Cek: 2(8 − 3) = 10. Jawaban: 8."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Penyelesaian dari 5x − 8 = 3x + 6 adalah x = …",
+      "options": [
+        "1",
+        "3",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "pembahasan": "5x − 3x = 6 + 8, maka 2x = 14 dan x = 7. Jawaban: 7."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Jika x/3 + 2 = 7, maka nilai x adalah …",
+      "options": [
+        "5",
+        "15",
+        "21",
+        "27"
+      ],
+      "answer": 1,
+      "pembahasan": "x/3 = 7 − 2 = 5, maka x = 5 × 3 = 15. Jawaban: 15."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Bilangan bulat terkecil yang memenuhi pertidaksamaan 2x − 5 > 7 adalah …",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "pembahasan": "2x > 12, maka x > 6. Bilangan bulat terkecil yang lebih besar dari 6 adalah 7. Jawaban: 7."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Bilangan asli terbesar yang memenuhi 4x + 3 ≤ 19 adalah …",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "16"
+      ],
+      "answer": 0,
+      "pembahasan": "4x ≤ 16, maka x ≤ 4. Bilangan asli terbesarnya 4. Jawaban: 4."
+    },
+    {
+      "bab": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+      "q": "Panjang sebuah persegi panjang 5 cm lebih dari lebarnya. Jika kelilingnya 46 cm, luas persegi panjang tersebut adalah …",
+      "options": [
+        "81 cm²",
+        "115 cm²",
+        "143 cm²",
+        "126 cm²"
+      ],
+      "answer": 3,
+      "pembahasan": "Misalkan lebar x, panjang x + 5. Keliling: 2(2x + 5) = 46, maka 2x + 5 = 23 dan x = 9. Panjang 14 cm, luas 14 × 9 = 126 cm²."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa saja yang dipelajari dalam aljabar kelas 7?",
+      "a": "Aljabar kelas 7 mencakup unsur-unsur bentuk aljabar (variabel, koefisien, konstanta, suku), operasi penjumlahan, pengurangan, dan perkalian bentuk aljabar, serta persamaan dan pertidaksamaan linear satu variabel. Materi ini menjadi dasar untuk aljabar kelas 8 dan 9, jadi sebaiknya dipahami sungguh-sungguh sejak awal, bukan sekadar dihafal."
+    },
+    {
+      "q": "Apa bedanya koefisien, variabel, dan konstanta?",
+      "a": "Variabel adalah huruf yang mewakili bilangan yang belum diketahui, misalnya x. Koefisien adalah angka di depan variabel, misalnya 5 pada 5x. Konstanta adalah suku yang hanya berisi angka tanpa variabel. Pada 5x + 3, variabelnya x, koefisiennya 5, dan konstantanya 3. Tanda negatif di depan suku ikut menjadi bagian koefisien atau konstanta."
+    },
+    {
+      "q": "Bagaimana cara menyelesaikan persamaan linear satu variabel?",
+      "a": "Buat kedua ruas tetap seimbang. Kumpulkan suku yang memuat variabel di satu ruas dan konstanta di ruas lain dengan menambah atau mengurangi kedua ruas. Setelah itu bagi kedua ruas dengan koefisien variabel. Terakhir, masukkan hasilnya ke persamaan awal untuk memastikan kedua ruas bernilai sama. Pada pertidaksamaan, balik tanda jika membagi dengan bilangan negatif."
+    },
+    {
+      "q": "Bagaimana cara belajar aljabar agar cepat paham untuk PTS dan PAS?",
+      "a": "Mulailah dari mengenali suku sejenis, lalu latihan menjumlah dan mengurangkan sebelum beralih ke perkalian. Kerjakan soal langkah demi langkah tanpa melompat, dan biasakan mengecek hasil dengan memasukkan satu bilangan. Untuk PTS dan PAS, perbanyak latihan persamaan dan soal cerita, karena keduanya paling sering muncul. Ulangi soal yang salah sampai langkahnya lancar."
+    }
+  ]
+}

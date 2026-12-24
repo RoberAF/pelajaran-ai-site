@@ -66,3 +66,11 @@
 - Search Console: usado. 15 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
+
+## 2026-12-24 — página nueva
+- Tarea: nueva (`topik`), jueves, sin mejora. El panduan sigue `blocked`.
+- URL: https://pelajaranai.com/soal-aljabar-kelas-7/
+- Keyword: «soal aljabar kelas 7» (volumen ID 8.100).
+- Search Console: usado. 17 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
