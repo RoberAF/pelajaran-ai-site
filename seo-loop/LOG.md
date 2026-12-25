@@ -74,3 +74,11 @@
 - Search Console: usado. 17 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
+
+## 2026-12-25 — página nueva
+- Tarea: nueva (`topik`), viernes, sin mejora. El panduan sigue `blocked`.
+- URL: https://pelajaranai.com/soal-bilangan-bulat-kelas-7/
+- Keyword: «soal bilangan bulat kelas 7» (volumen ID 3.600).
+- Search Console: usado. 17 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.

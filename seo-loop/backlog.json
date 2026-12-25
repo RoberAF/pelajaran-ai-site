@@ -98,8 +98,9 @@
       "keyword": "soal bilangan bulat kelas 7",
       "volume_id": 3600,
       "source": "dataforseo-2026-12-15",
-      "status": "todo",
-      "label": "Bilangan Bulat Kelas 7"
+      "status": "done",
+      "label": "Bilangan Bulat Kelas 7",
+      "date": "2026-12-25"
     },
     {
       "slug": "soal-tka-sma",
