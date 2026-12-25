@@ -1,0 +1,313 @@
+{
+  "slug": "soal-bilangan-bulat-kelas-7",
+  "jenis": "topik",
+  "mapel": "Matematika",
+  "kelas": 7,
+  "jenjang": "SMP",
+  "label": "Bilangan Bulat Kelas 7",
+  "h1": "Soal Bilangan Bulat Kelas 7 + Kunci Jawaban dan Pembahasan",
+  "title": "Soal Bilangan Bulat Kelas 7 + Kunci Jawaban dan Pembahasan",
+  "description": "Soal bilangan bulat kelas 7 SMP: 20 soal pilihan ganda dengan kunci jawaban dan pembahasan, plus rangkuman garis bilangan, operasi hitung, dan pangkat.",
+  "intro": "Halaman ini berisi latihan soal bilangan bulat kelas 7 SMP Kurikulum Merdeka, mulai dari garis bilangan, penjumlahan dan pengurangan, hingga perkalian, pembagian, dan pangkat. Ada contoh yang dikerjakan langkah demi langkah, lalu 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Bilangan Bulat dan Garis Bilangan",
+      "semester": 1,
+      "ringkasan": "Bilangan bulat terdiri dari bilangan bulat negatif, nol, dan bilangan bulat positif, yaitu … −3, −2, −1, 0, 1, 2, 3 …. Bilangan ini digambarkan pada garis bilangan. Semakin ke kanan nilainya semakin besar, dan semakin ke kiri nilainya semakin kecil. Karena itu −2 lebih besar daripada −7, walaupun angka 7 lebih besar daripada 2. Setiap bilangan punya lawan, yaitu bilangan dengan jarak yang sama dari nol tetapi di sisi berlawanan, misalnya lawan dari 5 adalah −5. Nilai mutlak sebuah bilangan adalah jaraknya dari nol, ditulis |a|, sehingga |−6| = 6 dan |6| = 6. Bilangan bulat sering muncul dalam kehidupan sehari-hari: suhu di bawah nol derajat, kedalaman laut di bawah permukaan, lantai basement, hingga saldo utang. Untuk mengurutkan bilangan bulat, letakkan semuanya pada garis bilangan atau bandingkan dulu tandanya. Bilangan negatif selalu lebih kecil daripada nol dan semua bilangan positif.",
+      "poin": [
+        "Bilangan bulat: …, −2, −1, 0, 1, 2, …",
+        "Pada garis bilangan, bilangan di kanan selalu lebih besar daripada bilangan di kirinya",
+        "Lawan dari a adalah −a, dan lawan dari −a adalah a",
+        "Nilai mutlak |a| adalah jarak a dari nol, jadi selalu bernilai nol atau positif",
+        "Selisih dua bilangan dihitung dengan bilangan besar dikurangi bilangan kecil"
+      ],
+      "contoh": "Urutkan dari yang terkecil: 4, −7, 0, −2. Langkah 1: pisahkan bilangan negatif, yaitu −7 dan −2. Langkah 2: di antara bilangan negatif, −7 lebih jauh di kiri sehingga lebih kecil daripada −2. Langkah 3: susun dari kiri ke kanan pada garis bilangan. Urutannya −7, −2, 0, 4."
+    },
+    {
+      "judul": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "semester": 1,
+      "ringkasan": "Pada penjumlahan dua bilangan bulat bertanda sama, jumlahkan nilai mutlaknya lalu pakai tanda yang sama, misalnya (−4) + (−3) = −7. Jika tandanya berbeda, kurangkan nilai mutlak yang besar dengan yang kecil, lalu pakai tanda bilangan yang nilai mutlaknya lebih besar, misalnya (−9) + 5 = −4. Pengurangan sama dengan menambah lawannya, yaitu a − b = a + (−b). Itu sebabnya mengurangi bilangan negatif sama dengan menambah bilangan positif: 8 − (−3) = 8 + 3 = 11. Di garis bilangan, menambah bilangan positif berarti bergerak ke kanan, sedangkan menambah bilangan negatif berarti bergerak ke kiri. Penjumlahan bersifat komutatif (a + b = b + a) dan asosiatif, tetapi pengurangan tidak. Dalam soal cerita, kenaikan suhu atau naik lantai ditulis sebagai bilangan positif, sedangkan penurunan atau turun lantai ditulis sebagai bilangan negatif. Kerjakan dari kiri ke kanan dan perhatikan setiap tanda dengan teliti.",
+      "poin": [
+        "Tanda sama: jumlahkan nilai mutlak, pakai tanda yang sama",
+        "Tanda berbeda: kurangkan nilai mutlak, pakai tanda bilangan yang nilai mutlaknya lebih besar",
+        "a − b = a + (−b), sehingga a − (−b) = a + b",
+        "Penjumlahan bersifat komutatif dan asosiatif, pengurangan tidak",
+        "Selisih bilangan terbesar dan terkecil = terbesar − terkecil"
+      ],
+      "contoh": "Hitung (−15) + 9 − (−4). Langkah 1: ubah pengurangan menjadi penjumlahan lawan, sehingga (−15) + 9 + 4. Langkah 2: (−15) + 9 = −6. Langkah 3: (−6) + 4 = −2. Jadi hasilnya −2."
+    },
+    {
+      "judul": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "semester": 1,
+      "ringkasan": "Pada perkalian dan pembagian, tanda hasil ditentukan oleh tanda kedua bilangan. Dua bilangan bertanda sama menghasilkan bilangan positif, sedangkan dua bilangan bertanda berbeda menghasilkan bilangan negatif. Jadi (−6) × (−4) = 24, tetapi (−6) × 4 = −24. Aturan yang sama berlaku untuk pembagian: (−56) : (−8) = 7 dan 56 : (−8) = −7. Pembagian dengan nol tidak terdefinisi, sedangkan nol dibagi bilangan apa pun (selain nol) hasilnya nol. Pangkat adalah perkalian berulang, misalnya (−3)⁴ = (−3) × (−3) × (−3) × (−3) = 81. Bilangan negatif berpangkat genap hasilnya positif, dan berpangkat ganjil hasilnya negatif. Hati-hati dengan kurung: (−3)² = 9, tetapi −3² = −9. Pada operasi campuran, urutannya adalah kurung, pangkat, perkalian dan pembagian dari kiri ke kanan, lalu penjumlahan dan pengurangan dari kiri ke kanan. Menaksir tanda hasil lebih dulu membantu mengecek jawabanmu.",
+      "poin": [
+        "Tanda sama → hasil positif, tanda berbeda → hasil negatif (kali dan bagi)",
+        "Pangkat genap pada bilangan negatif menghasilkan positif, pangkat ganjil menghasilkan negatif",
+        "(−a)² berbeda dengan −a², karena kurung menentukan apa yang dipangkatkan",
+        "Urutan operasi: kurung, pangkat, kali/bagi, tambah/kurang",
+        "Bagi dengan nol tidak terdefinisi"
+      ],
+      "contoh": "Hitung 5 + (−4) × 6. Langkah 1: kerjakan perkalian lebih dulu, (−4) × 6 = −24. Langkah 2: 5 + (−24) = −19. Jadi hasilnya −19."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Bilangan Bulat dan Garis Bilangan",
+      "q": "Lawan dari −8 adalah …",
+      "options": [
+        "−8",
+        "0",
+        "8",
+        "1/8"
+      ],
+      "answer": 2,
+      "pembahasan": "Lawan suatu bilangan memiliki jarak yang sama dari nol tetapi di sisi berlawanan. Lawan dari −8 adalah 8."
+    },
+    {
+      "bab": "Bilangan Bulat dan Garis Bilangan",
+      "q": "Urutan bilangan dari yang terkecil ke terbesar untuk −5, 3, −1, 0, −8 adalah …",
+      "options": [
+        "−8, −5, −1, 0, 3",
+        "−1, −5, −8, 0, 3",
+        "3, 0, −1, −5, −8",
+        "0, −1, −5, −8, 3"
+      ],
+      "answer": 0,
+      "pembahasan": "Pada garis bilangan, semakin ke kiri semakin kecil. Urutannya −8, −5, −1, 0, 3."
+    },
+    {
+      "bab": "Bilangan Bulat dan Garis Bilangan",
+      "q": "Suhu di puncak gunung −12°C dan suhu di kota 25°C. Selisih suhu keduanya adalah …",
+      "options": [
+        "13°C",
+        "37°C",
+        "27°C",
+        "47°C"
+      ],
+      "answer": 1,
+      "pembahasan": "Selisih = 25 − (−12) = 25 + 12 = 37°C."
+    },
+    {
+      "bab": "Bilangan Bulat dan Garis Bilangan",
+      "q": "Bilangan bulat terbesar yang kurang dari −3 adalah …",
+      "options": [
+        "−2",
+        "−3",
+        "−5",
+        "−4"
+      ],
+      "answer": 3,
+      "pembahasan": "Bilangan yang kurang dari −3 berada di sebelah kirinya: −4, −5, dan seterusnya. Yang terbesar adalah −4. Bilangan −2 lebih besar dari −3, jadi bukan jawabannya."
+    },
+    {
+      "bab": "Bilangan Bulat dan Garis Bilangan",
+      "q": "Nilai dari |−9| + |4| adalah …",
+      "options": [
+        "5",
+        "13",
+        "−5",
+        "−13"
+      ],
+      "answer": 1,
+      "pembahasan": "|−9| = 9 dan |4| = 4, sehingga 9 + 4 = 13."
+    },
+    {
+      "bab": "Bilangan Bulat dan Garis Bilangan",
+      "q": "Pernyataan yang benar adalah …",
+      "options": [
+        "−2 < −6",
+        "−9 > −4",
+        "0 > −1",
+        "−5 > 0"
+      ],
+      "answer": 2,
+      "pembahasan": "Pada garis bilangan, 0 berada di kanan −1, jadi 0 > −1. Pernyataan lain salah: −9 lebih kecil daripada −4, dan −5 lebih kecil daripada 0. Selain itu −2 lebih besar, bukan lebih kecil, daripada −6."
+    },
+    {
+      "bab": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "q": "Hasil dari (−15) + 9 − (−4) adalah …",
+      "options": [
+        "−2",
+        "−10",
+        "2",
+        "−20"
+      ],
+      "answer": 0,
+      "pembahasan": "(−15) + 9 = −6, lalu −6 − (−4) = −6 + 4 = −2."
+    },
+    {
+      "bab": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "q": "Hasil dari 24 − (−18) adalah …",
+      "options": [
+        "6",
+        "42",
+        "−6",
+        "−42"
+      ],
+      "answer": 1,
+      "pembahasan": "Mengurangi bilangan negatif sama dengan menambah lawannya: 24 + 18 = 42."
+    },
+    {
+      "bab": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "q": "Hasil dari −35 + 48 − 20 adalah …",
+      "options": [
+        "7",
+        "−63",
+        "33",
+        "−7"
+      ],
+      "answer": 3,
+      "pembahasan": "−35 + 48 = 13, lalu 13 − 20 = −7."
+    },
+    {
+      "bab": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "q": "Sebuah lift berada di lantai 8, turun 11 lantai, lalu naik 4 lantai. Lift berhenti di lantai …",
+      "options": [
+        "Lantai −1",
+        "Lantai 3",
+        "Lantai 1",
+        "Lantai 7"
+      ],
+      "answer": 2,
+      "pembahasan": "8 − 11 + 4 = −3 + 4 = 1. Jadi lift berhenti di lantai 1."
+    },
+    {
+      "bab": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "q": "Suhu sebuah ruangan −6°C, naik 15°C, kemudian turun 11°C. Suhu akhirnya adalah …",
+      "options": [
+        "−2°C",
+        "2°C",
+        "−32°C",
+        "20°C"
+      ],
+      "answer": 0,
+      "pembahasan": "−6 + 15 = 9, lalu 9 − 11 = −2. Suhu akhirnya −2°C."
+    },
+    {
+      "bab": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "q": "Nilai x yang memenuhi x + 14 = −6 adalah …",
+      "options": [
+        "−8",
+        "8",
+        "20",
+        "−20"
+      ],
+      "answer": 3,
+      "pembahasan": "Kurangkan 14 dari kedua ruas: x = −6 − 14 = −20."
+    },
+    {
+      "bab": "Penjumlahan dan Pengurangan Bilangan Bulat",
+      "q": "Diketahui himpunan bilangan {−7, 4, −11, 9, 0}. Selisih bilangan terbesar dan terkecilnya adalah …",
+      "options": [
+        "2",
+        "16",
+        "20",
+        "18"
+      ],
+      "answer": 2,
+      "pembahasan": "Terbesar 9, terkecil −11. Selisih = 9 − (−11) = 9 + 11 = 20."
+    },
+    {
+      "bab": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "q": "Hasil dari (−6) × 7 adalah …",
+      "options": [
+        "42",
+        "−42",
+        "−13",
+        "13"
+      ],
+      "answer": 1,
+      "pembahasan": "Bilangan bertanda berbeda dikalikan menghasilkan bilangan negatif: 6 × 7 = 42, jadi hasilnya −42."
+    },
+    {
+      "bab": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "q": "Hasil dari (−56) : (−8) adalah …",
+      "options": [
+        "7",
+        "−7",
+        "8",
+        "−8"
+      ],
+      "answer": 0,
+      "pembahasan": "Dua bilangan negatif dibagi menghasilkan bilangan positif: 56 : 8 = 7."
+    },
+    {
+      "bab": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "q": "Hasil dari (−3)⁴ adalah …",
+      "options": [
+        "−81",
+        "81",
+        "−12",
+        "12"
+      ],
+      "answer": 1,
+      "pembahasan": "(−3)⁴ = (−3) × (−3) × (−3) × (−3) = 9 × 9 = 81. Pangkat genap membuat hasilnya positif."
+    },
+    {
+      "bab": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "q": "Hasil dari 5 + (−4) × 6 adalah …",
+      "options": [
+        "−6",
+        "19",
+        "6",
+        "−19"
+      ],
+      "answer": 3,
+      "pembahasan": "Kerjakan perkalian dulu: (−4) × 6 = −24. Lalu 5 + (−24) = −19."
+    },
+    {
+      "bab": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "q": "Hasil dari (−48) : 6 × (−2) adalah …",
+      "options": [
+        "−16",
+        "4",
+        "16",
+        "−4"
+      ],
+      "answer": 2,
+      "pembahasan": "Kerjakan dari kiri: (−48) : 6 = −8, lalu (−8) × (−2) = 16."
+    },
+    {
+      "bab": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "q": "Hasil dari (−2)³ × (−5) adalah …",
+      "options": [
+        "40",
+        "−40",
+        "30",
+        "−30"
+      ],
+      "answer": 0,
+      "pembahasan": "(−2)³ = −8, lalu (−8) × (−5) = 40."
+    },
+    {
+      "bab": "Perkalian, Pembagian, dan Pangkat Bilangan Bulat",
+      "q": "Dalam sebuah kuis 30 soal, jawaban benar bernilai +4, salah −2, dan tidak dijawab 0. Rani menjawab benar 18 soal, salah 7 soal, dan sisanya kosong. Skor Rani adalah …",
+      "options": [
+        "72",
+        "44",
+        "65",
+        "58"
+      ],
+      "answer": 3,
+      "pembahasan": "Skor = 18 × 4 + 7 × (−2) + 5 × 0 = 72 − 14 = 58."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa saja yang dipelajari dalam bilangan bulat kelas 7?",
+      "a": "Bilangan bulat kelas 7 mencakup pengenalan bilangan negatif, nol, dan positif pada garis bilangan, membandingkan dan mengurutkan bilangan, nilai mutlak, penjumlahan dan pengurangan, perkalian dan pembagian, serta pangkat bilangan bulat. Materi ini menjadi dasar untuk aljabar, persamaan linear, dan perbandingan di kelas selanjutnya."
+    },
+    {
+      "q": "Mengapa mengurangi bilangan negatif sama dengan menambah?",
+      "a": "Karena pengurangan berarti menambah lawan bilangan itu. Lawan dari −3 adalah 3, sehingga 8 − (−3) = 8 + 3 = 11. Kamu bisa membayangkannya di garis bilangan: mengurangi bilangan negatif berarti bergerak berlawanan arah dengan menambah bilangan negatif, yaitu bergerak ke kanan."
+    },
+    {
+      "q": "Bagaimana cara cepat menentukan tanda hasil perkalian bilangan bulat?",
+      "a": "Hitung banyaknya bilangan negatif. Jika jumlahnya genap, hasil perkalian positif, dan jika ganjil, hasilnya negatif. Aturan yang sama berlaku untuk pembagian. Misalnya (−2) × (−3) × (−4) memuat tiga bilangan negatif, sehingga hasilnya negatif, yaitu −24. Cara ini membantu mengecek jawabanmu sebelum menghitung angkanya."
+    },
+    {
+      "q": "Bagaimana cara belajar bilangan bulat agar siap PTS dan PAS?",
+      "a": "Mulailah dari garis bilangan agar konsep tanda benar-benar paham, lalu latih penjumlahan dan pengurangan sebelum perkalian dan pembagian. Kerjakan soal cerita tentang suhu, lantai, dan skor kuis, karena sering muncul di PTS dan PAS semester 1. Setelah itu, periksa pembahasan setiap soal yang salah untuk mengetahui letak kesalahanmu."
+    }
+  ]
+}
