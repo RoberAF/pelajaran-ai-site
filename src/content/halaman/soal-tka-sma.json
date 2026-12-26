@@ -1,0 +1,300 @@
+{
+  "slug": "soal-tka-sma",
+  "jenis": "ujian",
+  "mapel": "TKA SMA",
+  "kelas": 12,
+  "jenjang": "SMA",
+  "label": "TKA SMA",
+  "h1": "Latihan Soal TKA SMA 2026 + Kunci Jawaban dan Pembahasan",
+  "title": "Soal TKA SMA + Kunci Jawaban dan Pembahasan Kelas 12",
+  "description": "Latihan soal TKA SMA kelas 12: 20 soal pilihan ganda Matematika (Numerasi) dan Bahasa Indonesia (Literasi) dengan kunci jawaban, pembahasan, dan rangkuman.",
+  "intro": "Halaman ini berisi latihan soal TKA SMA untuk siswa kelas 12, dengan dua area utama: Matematika (Numerasi) dan Bahasa Indonesia (Literasi). Setiap area punya rangkuman materi singkat, contoh yang dikerjakan langkah demi langkah, lalu soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Matematika (Numerasi)",
+      "semester": 2,
+      "ringkasan": "Numerasi pada tes akademik SMA menguji kemampuan memakai matematika untuk menalar dan menyelesaikan masalah, bukan sekadar menghafal rumus. Topik yang sering dilatih meliputi persamaan dan fungsi, persamaan kuadrat, logaritma, barisan dan deret, statistika, peluang, serta soal cerita tentang persen dan diskon. Mulailah dengan menuliskan apa yang diketahui dan apa yang ditanyakan. Pilih rumus yang sesuai, kerjakan langkah demi langkah, lalu periksa hasilnya dengan memasukkannya kembali ke soal. Pada soal cerita, ubah kalimat menjadi model matematika yang sederhana. Latihan rutin dengan variasi soal akan membuat kamu lebih cepat mengenali pola dan lebih teliti saat menghitung.",
+      "poin": [
+        "Persamaan kuadrat ax² + bx + c = 0: jumlah akar = −b/a, hasil kali akar = c/a",
+        "Barisan aritmetika: Un = a + (n − 1)b, dengan a suku pertama dan b beda",
+        "Logaritma: ᵃlog b = c berarti aᶜ = b",
+        "Peluang = banyak kejadian yang diharapkan ÷ banyak seluruh kemungkinan",
+        "Rata-rata = jumlah seluruh data ÷ banyak data"
+      ],
+      "contoh": "Persamaan x² − 7x + 12 = 0, tentukan akar-akarnya. Langkah 1: cari dua bilangan yang hasil kalinya 12 dan jumlahnya 7, yaitu 3 dan 4. Langkah 2: faktorkan menjadi (x − 3)(x − 4) = 0. Langkah 3: akar-akarnya x = 3 atau x = 4."
+    },
+    {
+      "judul": "Bahasa Indonesia (Literasi)",
+      "semester": 2,
+      "ringkasan": "Literasi menguji kemampuan memahami, menganalisis, dan menilai isi teks serta ketepatan berbahasa. Soal biasanya berupa teks pendek yang diikuti pertanyaan tentang ide pokok, informasi tersurat dan tersirat, simpulan, serta fakta dan opini. Ada juga soal kebahasaan seperti kata baku, sinonim, antonim, imbuhan, kalimat efektif, dan majas. Bacalah teks sampai selesai, lalu baca pertanyaan dan cari bukti jawabannya di dalam teks. Jangan memilih jawaban hanya karena terdengar masuk akal; pastikan ada dasarnya. Untuk soal kebahasaan, biasakan mengecek ejaan dan pola kalimat dengan teliti. Membaca artikel dari berbagai topik secara rutin akan melatih kecepatan dan ketepatan.",
+      "poin": [
+        "Ide pokok biasanya ada di awal atau akhir paragraf",
+        "Fakta dapat dibuktikan, opini berisi penilaian pribadi",
+        "Kalimat efektif hemat kata dan tidak mengandung pemborosan seperti \"para siswa-siswa\"",
+        "Kata depan \"di\" dan \"ke\" ditulis terpisah dari kata sesudahnya",
+        "Simpulan harus didukung bukti dalam teks"
+      ],
+      "contoh": "Teks: \"Hutan bakau melindungi pantai dari abrasi dan menjadi tempat hidup banyak ikan.\" Pertanyaan: apa manfaat hutan bakau? Langkah 1: temukan kata yang menunjukkan manfaat. Langkah 2: manfaatnya melindungi pantai dari abrasi dan menjadi habitat ikan."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Nilai x yang memenuhi persamaan 3x − 7 = 2x + 5 adalah …",
+      "options": [
+        "5",
+        "7",
+        "12",
+        "17"
+      ],
+      "answer": 2,
+      "pembahasan": "3x − 2x = 5 + 7, sehingga x = 12."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Jika f(x) = 2x² − 3x + 1, maka nilai f(3) adalah …",
+      "options": [
+        "4",
+        "10",
+        "13",
+        "16"
+      ],
+      "answer": 1,
+      "pembahasan": "f(3) = 2(9) − 3(3) + 1 = 18 − 9 + 1 = 10."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Gradien garis yang melalui titik (1, 2) dan (3, 8) adalah …",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "pembahasan": "Gradien = (8 − 2) ÷ (3 − 1) = 6 ÷ 2 = 3."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Jumlah kedua akar persamaan x² − 5x + 6 = 0 adalah …",
+      "options": [
+        "−5",
+        "−6",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "pembahasan": "Faktorkan: (x − 2)(x − 3) = 0, akarnya 2 dan 3. Jumlahnya 2 + 3 = 5."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Nilai dari ²log 8 + ²log 4 adalah …",
+      "options": [
+        "5",
+        "6",
+        "12",
+        "32"
+      ],
+      "answer": 0,
+      "pembahasan": "²log 8 = 3 karena 2³ = 8, dan ²log 4 = 2 karena 2² = 4. Jumlahnya 3 + 2 = 5."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Suku pertama suatu barisan aritmetika adalah 3 dan bedanya 4. Suku ke-10 barisan itu adalah …",
+      "options": [
+        "43",
+        "40",
+        "36",
+        "39"
+      ],
+      "answer": 3,
+      "pembahasan": "Un = a + (n − 1)b = 3 + 9 × 4 = 3 + 36 = 39."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Dua dadu dilempar bersamaan. Peluang munculnya jumlah mata dadu 7 adalah …",
+      "options": [
+        "1/6",
+        "1/12",
+        "1/9",
+        "1/4"
+      ],
+      "answer": 0,
+      "pembahasan": "Pasangan berjumlah 7 ada 6: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Dari 36 kemungkinan, peluangnya 6/36 = 1/6."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Rata-rata dari 5 bilangan adalah 8. Jika ditambahkan bilangan 14, rata-rata yang baru adalah …",
+      "options": [
+        "8,5",
+        "9,5",
+        "10",
+        "9"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah awal = 5 × 8 = 40. Jumlah baru = 40 + 14 = 54, dibagi 6 bilangan = 9."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Harga sebuah tas Rp200.000 mendapat diskon 25%, lalu diskon tambahan 10% dari harga setelah diskon pertama. Harga yang dibayar adalah …",
+      "options": [
+        "Rp130.000",
+        "Rp135.000",
+        "Rp140.000",
+        "Rp150.000"
+      ],
+      "answer": 1,
+      "pembahasan": "Setelah diskon 25%: 200.000 × 0,75 = 150.000. Setelah diskon 10%: 150.000 × 0,9 = 135.000."
+    },
+    {
+      "bab": "Matematika (Numerasi)",
+      "q": "Jika x + y = 10 dan x − y = 4, maka nilai xy adalah …",
+      "options": [
+        "21",
+        "10",
+        "24",
+        "40"
+      ],
+      "answer": 0,
+      "pembahasan": "Jumlahkan kedua persamaan: 2x = 14, x = 7. Maka y = 3 dan xy = 7 × 3 = 21."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Teks: \"Banyak siswa kini belajar dengan bantuan video dan aplikasi. Cara ini membuat materi lebih mudah dibayangkan. Namun, siswa tetap perlu membaca buku agar pemahamannya mendalam.\" Ide pokok teks tersebut adalah …",
+      "options": [
+        "Video lebih baik daripada buku.",
+        "Belajar dengan video dan aplikasi membantu, tetapi buku tetap diperlukan.",
+        "Siswa tidak perlu membaca buku lagi.",
+        "Aplikasi sulit dipakai oleh siswa."
+      ],
+      "answer": 1,
+      "pembahasan": "Kalimat pertama dan terakhir menunjukkan gagasan utama: media digital membantu, tetapi membaca buku tetap perlu untuk pemahaman yang mendalam."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Sinonim dari kata \"efektif\" adalah …",
+      "options": [
+        "berhasil guna",
+        "mahal",
+        "lambat",
+        "rumit"
+      ],
+      "answer": 0,
+      "pembahasan": "Efektif berarti mencapai hasil yang diinginkan, sepadan dengan berhasil guna."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kata baku yang tepat terdapat pada pilihan …",
+      "options": [
+        "analisa",
+        "apotik",
+        "praktik",
+        "resiko"
+      ],
+      "answer": 2,
+      "pembahasan": "Bentuk bakunya adalah analisis, apotek, praktik, dan risiko. Dari pilihan yang ada, hanya \"praktik\" yang sudah baku."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kalimat dengan penulisan kata depan yang benar adalah …",
+      "options": [
+        "Adik berlari kehalaman rumah.",
+        "Ibu menaruh gula didalam toples.",
+        "Kami menunggu di depan sekolah.",
+        "Dia berangkat kekota pagi tadi."
+      ],
+      "answer": 2,
+      "pembahasan": "Kata depan \"di\" dan \"ke\" ditulis terpisah dari kata sesudahnya: \"di depan\", bukan \"kehalaman\", \"didalam\", atau \"kekota\"."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Antonim dari kata \"optimis\" adalah …",
+      "options": [
+        "realistis",
+        "pesimis",
+        "antusias",
+        "ambisius"
+      ],
+      "answer": 1,
+      "pembahasan": "Optimis berarti penuh harapan, lawannya pesimis yang mudah putus asa."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kalimat yang berisi opini adalah …",
+      "options": [
+        "Air mendidih pada suhu 100 °C di permukaan laut.",
+        "Sungai Nil terletak di benua Afrika.",
+        "Bola basket adalah olahraga paling seru di dunia.",
+        "Matahari terbit dari arah timur."
+      ],
+      "answer": 2,
+      "pembahasan": "Opini berisi penilaian pribadi yang tidak bisa dibuktikan. Kata \"paling seru\" adalah penilaian, sedangkan tiga kalimat lain adalah fakta."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kata \"penjelasan\" terbentuk dari kata dasar \"jelas\" dengan imbuhan …",
+      "options": [
+        "me-...-kan",
+        "pen-...-an",
+        "per-...-an",
+        "ke-...-an"
+      ],
+      "answer": 1,
+      "pembahasan": "Penjelasan = pen- + jelas + -an. Imbuhan ini membentuk kata benda dari kata dasar."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Teks: \"Rina belajar setiap malam selama sebulan, mengerjakan banyak latihan soal, dan bertanya kepada gurunya saat mengalami kesulitan. Hasil ujiannya meningkat.\" Simpulan yang tepat adalah …",
+      "options": [
+        "Rina pintar sejak lahir.",
+        "Ujian menjadi lebih mudah.",
+        "Guru Rina memberi nilai tinggi.",
+        "Belajar rutin dan bertanya saat kesulitan membantu meningkatkan hasil."
+      ],
+      "answer": 3,
+      "pembahasan": "Hasil ujian meningkat setelah Rina belajar rutin, berlatih, dan bertanya. Simpulan harus berdasarkan bukti di teks, dan hanya pilihan terakhir yang sesuai."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Kalimat yang efektif adalah …",
+      "options": [
+        "Para siswa sedang belajar di perpustakaan.",
+        "Para siswa-siswa sedang belajar di perpustakaan.",
+        "Siswa-siswa banyak sedang belajar di perpustakaan.",
+        "Banyak para siswa sedang belajar di perpustakaan."
+      ],
+      "answer": 0,
+      "pembahasan": "\"Para\" sudah menunjukkan jamak, jadi tidak boleh digabung dengan bentuk ulang (siswa-siswa) atau \"banyak\". Kalimat pertama paling hemat dan tepat."
+    },
+    {
+      "bab": "Bahasa Indonesia (Literasi)",
+      "q": "Majas yang digunakan dalam kalimat \"Kata-katanya setajam silet\" adalah …",
+      "options": [
+        "hiperbola",
+        "litotes",
+        "personifikasi",
+        "simile"
+      ],
+      "answer": 3,
+      "pembahasan": "Kata-kata dibandingkan dengan silet menggunakan ungkapan \"se-\" yang menyatakan perbandingan langsung. Itulah simile atau perumpamaan."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa itu TKA SMA?",
+      "a": "TKA adalah Tes Kemampuan Akademik, yaitu tes yang mengukur kemampuan akademik siswa. Untuk jenjang SMA, bahan yang umum dilatih adalah Matematika (Numerasi) dan Bahasa Indonesia (Literasi). Untuk jadwal, format, dan ketentuan resminya, selalu ikuti pengumuman dari sekolah dan Kementerian Pendidikan, karena bisa berubah dari tahun ke tahun."
+    },
+    {
+      "q": "Bagaimana cara belajar untuk TKA SMA?",
+      "a": "Mulailah dengan membaca rangkuman materi, lalu kerjakan soal latihan tanpa melihat kunci jawaban. Setelah itu cocokkan jawabanmu dan baca pembahasan untuk soal yang salah. Catat jenis soal yang sering salah, lalu ulangi beberapa hari kemudian. Latihan 20 sampai 30 menit setiap hari lebih efektif daripada belajar lama hanya sekali."
+    },
+    {
+      "q": "Apa bedanya numerasi dan literasi?",
+      "a": "Numerasi adalah kemampuan memakai konsep matematika untuk menyelesaikan masalah sehari-hari, seperti menghitung diskon atau peluang. Literasi adalah kemampuan memahami dan menilai isi teks, misalnya menemukan ide pokok, membedakan fakta dan opini, dan membuat simpulan. Keduanya melatih cara berpikir, bukan sekadar menghafal."
+    },
+    {
+      "q": "Apakah soal di halaman ini sama dengan soal TKA asli?",
+      "a": "Tidak. Soal di halaman ini dibuat sebagai bahan latihan dengan gaya dan topik yang serupa, bukan soal asli. Gunakan untuk mengukur pemahaman dan membiasakan diri dengan soal pilihan ganda, bukan untuk menebak isi tes."
+    }
+  ]
+}
