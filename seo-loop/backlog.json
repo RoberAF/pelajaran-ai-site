@@ -111,8 +111,9 @@
       "keyword": "soal tka sma",
       "volume_id": 2900,
       "source": "dataforseo-2026-12-15",
-      "status": "todo",
-      "label": "TKA SMA"
+      "status": "done",
+      "label": "TKA SMA",
+      "date": "2026-12-26"
     },
     {
       "slug": "soal-bahasa-indonesia-kelas-6",
