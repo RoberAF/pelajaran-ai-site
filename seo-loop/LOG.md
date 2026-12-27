@@ -90,3 +90,11 @@
 - Search Console: usado. 21 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
+
+## 2026-12-27 — página nueva
+- Tarea: nueva (`kelas`), domingo pero sin candidatas a mejora (ninguna página con 300+ impresiones), así que 2a. El panduan sigue `blocked`.
+- URL: https://pelajaranai.com/soal-bahasa-indonesia-kelas-6/
+- Keyword: «soal bahasa indonesia kelas 6» (volumen ID 2.400).
+- Search Console: usado. 24 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
