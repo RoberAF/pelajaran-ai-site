@@ -1,0 +1,334 @@
+{
+  "slug": "soal-ipas-kelas-6",
+  "jenis": "kelas",
+  "mapel": "IPAS",
+  "kelas": 6,
+  "jenjang": "SD",
+  "title": "Soal IPAS Kelas 6 SD + Kunci Jawaban & Pembahasan",
+  "description": "Latihan 20 soal IPAS kelas 6 SD Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum IPAS kelas 6 SD Kurikulum Merdeka: listrik dan rangkaian, pemanasan global, Bumi dan Tata Surya, ekosistem, sumber daya dan energi, serta keragaman Indonesia. Setiap bab punya ringkasan, poin penting, dan contoh. Uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Listrik dan Rangkaian Listrik",
+      "semester": 1,
+      "ringkasan": "Listrik mengalir dalam rangkaian tertutup yang terdiri atas sumber energi (baterai), penghantar (kabel), saklar, dan beban seperti lampu. Pada rangkaian seri, komponen disusun berurutan sehingga hanya ada satu jalur arus; jika satu lampu dicabut, semua lampu padam. Pada rangkaian paralel, komponen disusun bercabang sehingga jika satu lampu dicabut, lampu lain tetap menyala. Bahan konduktor, misalnya tembaga dan besi, menghantarkan listrik dengan baik. Bahan isolator, misalnya karet dan plastik, tidak menghantarkan listrik sehingga dipakai sebagai pelindung kabel.",
+      "poin": [
+        "Rangkaian listrik harus tertutup agar arus mengalir",
+        "Rangkaian seri: satu jalur, satu lampu putus membuat semua padam",
+        "Rangkaian paralel: bercabang, lampu lain tetap menyala",
+        "Konduktor menghantarkan listrik, isolator tidak"
+      ],
+      "contoh": "Tiga lampu dipasang seri dengan satu baterai. Saat lampu kedua dilepas, jalur arus terputus sehingga lampu pertama dan ketiga ikut padam. Jika dipasang paralel, lampu pertama dan ketiga tetap menyala."
+    },
+    {
+      "judul": "Pemanasan Global dan Perubahan Iklim",
+      "semester": 1,
+      "ringkasan": "Efek rumah kaca adalah peristiwa alami ketika gas-gas tertentu di atmosfer, seperti karbon dioksida dan metana, menahan sebagian panas Matahari sehingga Bumi tetap hangat. Namun, pembakaran bahan bakar fosil, penebangan hutan, dan sampah yang menumpuk menambah jumlah gas tersebut. Akibatnya suhu rata-rata Bumi naik perlahan, yang disebut pemanasan global. Dampaknya antara lain es di kutub mencair, permukaan air laut naik, serta musim menjadi tidak menentu. Kita dapat membantu dengan menanam pohon, menghemat listrik, mengurangi sampah, dan memilih berjalan kaki atau bersepeda untuk jarak dekat.",
+      "poin": [
+        "Gas rumah kaca: karbon dioksida, metana, dan lainnya",
+        "Pemanasan global = kenaikan suhu rata-rata Bumi secara bertahap",
+        "Dampak: es kutub mencair dan permukaan laut naik",
+        "Aksi: tanam pohon, hemat energi, kurangi sampah"
+      ]
+    },
+    {
+      "judul": "Bumi, Bulan, dan Tata Surya",
+      "semester": 2,
+      "ringkasan": "Tata Surya terdiri atas Matahari sebagai pusat dan benda-benda langit yang mengitarinya, termasuk delapan planet. Bumi berputar pada porosnya, disebut rotasi, selama sekitar 24 jam sehingga terjadi siang dan malam. Bumi juga mengelilingi Matahari, disebut revolusi, selama sekitar 365 hari atau satu tahun. Kemiringan sumbu Bumi bersama revolusi menyebabkan pergantian musim di banyak tempat. Bulan mengelilingi Bumi dan memantulkan cahaya Matahari. Gerhana Matahari terjadi saat Bulan berada di antara Matahari dan Bumi pada satu garis lurus, sedangkan gerhana Bulan terjadi saat Bumi berada di antara Matahari dan Bulan.",
+      "poin": [
+        "Matahari adalah pusat Tata Surya",
+        "Rotasi Bumi (±24 jam) menyebabkan siang dan malam",
+        "Revolusi Bumi (±365 hari) membentuk satu tahun",
+        "Gerhana Matahari: Bulan di antara Matahari dan Bumi"
+      ]
+    },
+    {
+      "judul": "Ekosistem dan Rantai Makanan",
+      "semester": 2,
+      "ringkasan": "Ekosistem adalah hubungan saling memengaruhi antara makhluk hidup dan lingkungannya. Dalam rantai makanan, tumbuhan hijau berperan sebagai produsen karena membuat makanan sendiri melalui fotosintesis. Hewan pemakan tumbuhan disebut konsumen tingkat I, hewan pemakan konsumen tingkat I disebut konsumen tingkat II, dan seterusnya. Dekomposer seperti jamur dan bakteri menguraikan sisa makhluk hidup menjadi zat hara bagi tanah. Panah dalam rantai makanan menunjukkan arah perpindahan energi. Jika satu mata rantai hilang, keseimbangan ekosistem terganggu, misalnya mangsa menjadi terlalu banyak.",
+      "poin": [
+        "Produsen: tumbuhan hijau pembuat makanan",
+        "Konsumen tingkat I memakan produsen",
+        "Dekomposer mengurai sisa makhluk hidup",
+        "Hilangnya satu mata rantai mengganggu keseimbangan"
+      ],
+      "contoh": "Rantai makanan: padi → tikus → ular. Padi adalah produsen, tikus konsumen tingkat I, ular konsumen tingkat II. Jika ular berkurang, jumlah tikus cenderung bertambah."
+    },
+    {
+      "judul": "Sumber Daya Alam dan Energi",
+      "semester": 2,
+      "ringkasan": "Sumber daya alam adalah benda di alam yang dimanfaatkan manusia. Sumber daya yang dapat diperbarui, seperti air, hutan, dan ikan, bisa tersedia kembali jika dijaga. Sumber daya yang tidak dapat diperbarui, seperti minyak bumi, gas alam, dan batu bara, butuh jutaan tahun untuk terbentuk sehingga bisa habis. Karena itu kita perlu energi terbarukan, misalnya tenaga surya, angin, air, dan panas bumi, yang lebih ramah lingkungan. Barang dari alam diolah dalam kegiatan produksi, disalurkan lewat distribusi, lalu dipakai dalam kegiatan konsumsi.",
+      "poin": [
+        "Tidak dapat diperbarui: minyak bumi, gas alam, batu bara",
+        "Energi terbarukan: surya, angin, air, panas bumi",
+        "Produksi membuat barang, distribusi menyalurkan, konsumsi memakai"
+      ]
+    },
+    {
+      "judul": "Keragaman Indonesia",
+      "semester": 2,
+      "ringkasan": "Indonesia memiliki banyak suku, bahasa daerah, agama, dan budaya yang tersebar di ribuan pulau. Keberagaman ini adalah kekayaan bangsa yang dipersatukan oleh semboyan Bhinneka Tunggal Ika, artinya berbeda-beda tetapi tetap satu. Setiap daerah punya ciri khas, misalnya rumah adat Joglo dari Jawa Tengah dan Rumah Gadang dari Sumatra Barat. Sikap yang perlu dimiliki adalah saling menghargai, bekerja sama, dan tidak membeda-bedakan teman berdasarkan suku, agama, atau asal daerah. Dengan toleransi, perbedaan justru memperkuat persatuan.",
+      "poin": [
+        "Semboyan: Bhinneka Tunggal Ika",
+        "Contoh rumah adat: Joglo (Jawa Tengah), Rumah Gadang (Sumatra Barat)",
+        "Sikap: menghargai, bekerja sama, tidak membeda-bedakan"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Listrik dan Rangkaian Listrik",
+      "q": "Komponen yang berfungsi sebagai sumber energi listrik pada rangkaian sederhana adalah …",
+      "options": [
+        "Saklar",
+        "Kabel",
+        "Baterai",
+        "Lampu"
+      ],
+      "answer": 2,
+      "pembahasan": "Baterai menyediakan energi listrik. Saklar menghubungkan atau memutus arus, kabel menghantarkan, dan lampu adalah beban."
+    },
+    {
+      "bab": "Listrik dan Rangkaian Listrik",
+      "q": "Tiga lampu dipasang secara seri. Jika lampu kedua dicabut, yang terjadi adalah …",
+      "options": [
+        "Semua lampu padam",
+        "Dua lampu lain menyala lebih terang",
+        "Dua lampu lain tetap menyala",
+        "Baterai langsung rusak"
+      ],
+      "answer": 0,
+      "pembahasan": "Pada rangkaian seri hanya ada satu jalur arus. Jika satu lampu dicabut, jalur terputus sehingga semua lampu padam."
+    },
+    {
+      "bab": "Listrik dan Rangkaian Listrik",
+      "q": "Kelebihan rangkaian paralel dibandingkan rangkaian seri adalah …",
+      "options": [
+        "Memerlukan baterai lebih sedikit",
+        "Lampu selalu lebih redup",
+        "Arus tidak pernah mengalir",
+        "Jika satu lampu putus, lampu lain tetap menyala"
+      ],
+      "answer": 3,
+      "pembahasan": "Rangkaian paralel punya jalur bercabang, sehingga lampu lain tetap mendapat arus ketika satu lampu putus."
+    },
+    {
+      "bab": "Listrik dan Rangkaian Listrik",
+      "q": "Bahan berikut yang termasuk konduktor adalah …",
+      "options": [
+        "Karet",
+        "Tembaga",
+        "Plastik",
+        "Kayu kering"
+      ],
+      "answer": 1,
+      "pembahasan": "Tembaga adalah logam yang menghantarkan listrik dengan baik. Karet, plastik, dan kayu kering adalah isolator."
+    },
+    {
+      "bab": "Pemanasan Global dan Perubahan Iklim",
+      "q": "Gas yang paling dikenal sebagai penyebab efek rumah kaca berlebih adalah …",
+      "options": [
+        "Oksigen",
+        "Nitrogen",
+        "Karbon dioksida",
+        "Helium"
+      ],
+      "answer": 2,
+      "pembahasan": "Karbon dioksida dari pembakaran bahan bakar fosil menahan panas di atmosfer sehingga memperkuat efek rumah kaca."
+    },
+    {
+      "bab": "Pemanasan Global dan Perubahan Iklim",
+      "q": "Pemanasan global adalah …",
+      "options": [
+        "Turunnya suhu rata-rata Bumi",
+        "Naiknya suhu rata-rata Bumi secara bertahap dalam waktu lama",
+        "Berkurangnya jumlah siang hari",
+        "Bertambahnya jumlah bintang di langit"
+      ],
+      "answer": 1,
+      "pembahasan": "Pemanasan global berarti suhu rata-rata Bumi naik perlahan akibat bertambahnya gas rumah kaca."
+    },
+    {
+      "bab": "Pemanasan Global dan Perubahan Iklim",
+      "q": "Tindakan yang membantu mengurangi pemanasan global adalah …",
+      "options": [
+        "Menanam pohon dan menghemat listrik",
+        "Membakar sampah plastik",
+        "Menebang hutan untuk lahan",
+        "Menyalakan semua lampu sepanjang hari"
+      ],
+      "answer": 0,
+      "pembahasan": "Pohon menyerap karbon dioksida dan hemat listrik mengurangi pembakaran bahan bakar. Pilihan lain menambah gas dan polusi."
+    },
+    {
+      "bab": "Bumi, Bulan, dan Tata Surya",
+      "q": "Pusat Tata Surya adalah …",
+      "options": [
+        "Bumi",
+        "Bulan",
+        "Jupiter",
+        "Matahari"
+      ],
+      "answer": 3,
+      "pembahasan": "Semua planet mengitari Matahari, sehingga Matahari adalah pusat Tata Surya."
+    },
+    {
+      "bab": "Bumi, Bulan, dan Tata Surya",
+      "q": "Pergantian siang dan malam disebabkan oleh …",
+      "options": [
+        "Revolusi Bumi",
+        "Rotasi Bumi",
+        "Revolusi Bulan",
+        "Rotasi Bulan"
+      ],
+      "answer": 1,
+      "pembahasan": "Bumi berputar pada porosnya (rotasi) sekitar 24 jam, sehingga bagian yang menghadap Matahari mengalami siang."
+    },
+    {
+      "bab": "Bumi, Bulan, dan Tata Surya",
+      "q": "Waktu yang dibutuhkan Bumi untuk satu kali revolusi adalah sekitar …",
+      "options": [
+        "24 jam",
+        "30 hari",
+        "365 hari",
+        "7 hari"
+      ],
+      "answer": 2,
+      "pembahasan": "Satu kali mengelilingi Matahari memerlukan sekitar 365 hari, yaitu satu tahun."
+    },
+    {
+      "bab": "Bumi, Bulan, dan Tata Surya",
+      "q": "Gerhana Matahari terjadi ketika …",
+      "options": [
+        "Bulan berada di antara Matahari dan Bumi pada satu garis lurus",
+        "Bumi berada di antara Matahari dan Bulan",
+        "Matahari berada di antara Bumi dan Bulan",
+        "Bulan menjauh dari Bumi"
+      ],
+      "answer": 0,
+      "pembahasan": "Bulan menutupi cahaya Matahari ketika berada di antara Matahari dan Bumi. Jika Bumi di tengah, terjadi gerhana Bulan."
+    },
+    {
+      "bab": "Ekosistem dan Rantai Makanan",
+      "q": "Pada rantai makanan rumput → belalang → katak → ular, belalang berperan sebagai …",
+      "options": [
+        "Produsen",
+        "Dekomposer",
+        "Konsumen tingkat II",
+        "Konsumen tingkat I"
+      ],
+      "answer": 3,
+      "pembahasan": "Belalang memakan produsen (rumput), sehingga ia adalah konsumen tingkat I."
+    },
+    {
+      "bab": "Ekosistem dan Rantai Makanan",
+      "q": "Contoh dekomposer adalah …",
+      "options": [
+        "Singa",
+        "Rumput",
+        "Jamur",
+        "Kupu-kupu"
+      ],
+      "answer": 2,
+      "pembahasan": "Jamur dan bakteri menguraikan sisa makhluk hidup menjadi zat hara."
+    },
+    {
+      "bab": "Ekosistem dan Rantai Makanan",
+      "q": "Pada rantai makanan rumput → belalang → katak → ular, jika semua katak punah, jumlah belalang cenderung …",
+      "options": [
+        "Berkurang drastis",
+        "Bertambah",
+        "Tidak berubah sama sekali",
+        "Berubah menjadi katak"
+      ],
+      "answer": 1,
+      "pembahasan": "Katak adalah pemangsa belalang. Tanpa katak, belalang tidak banyak dimakan sehingga cenderung bertambah."
+    },
+    {
+      "bab": "Sumber Daya Alam dan Energi",
+      "q": "Sumber daya alam yang tidak dapat diperbarui adalah …",
+      "options": [
+        "Minyak bumi",
+        "Air",
+        "Hutan",
+        "Ikan"
+      ],
+      "answer": 0,
+      "pembahasan": "Minyak bumi terbentuk jutaan tahun sehingga bisa habis. Air, hutan, dan ikan dapat diperbarui bila dijaga."
+    },
+    {
+      "bab": "Sumber Daya Alam dan Energi",
+      "q": "Contoh energi terbarukan adalah …",
+      "options": [
+        "Batu bara",
+        "Minyak bumi",
+        "Gas alam",
+        "Tenaga surya"
+      ],
+      "answer": 3,
+      "pembahasan": "Cahaya Matahari tidak habis dipakai, sehingga tenaga surya termasuk energi terbarukan."
+    },
+    {
+      "bab": "Sumber Daya Alam dan Energi",
+      "q": "Kegiatan menyalurkan barang dari produsen ke konsumen disebut …",
+      "options": [
+        "Produksi",
+        "Distribusi",
+        "Konsumsi",
+        "Reduksi"
+      ],
+      "answer": 1,
+      "pembahasan": "Menyalurkan barang dari pembuat ke pemakai disebut distribusi."
+    },
+    {
+      "bab": "Keragaman Indonesia",
+      "q": "Semboyan Indonesia yang berarti berbeda-beda tetapi tetap satu adalah …",
+      "options": [
+        "Pancasila",
+        "Merdeka",
+        "Bhinneka Tunggal Ika",
+        "Gotong royong"
+      ],
+      "answer": 2,
+      "pembahasan": "Bhinneka Tunggal Ika menggambarkan persatuan dalam keberagaman."
+    },
+    {
+      "bab": "Keragaman Indonesia",
+      "q": "Sikap yang tepat terhadap teman yang berbeda suku adalah …",
+      "options": [
+        "Menghargai dan bekerja sama",
+        "Menjauhinya",
+        "Mengejek logatnya",
+        "Memilih-milih teman"
+      ],
+      "answer": 0,
+      "pembahasan": "Menghargai dan bekerja sama menjaga persatuan di tengah perbedaan."
+    },
+    {
+      "bab": "Keragaman Indonesia",
+      "q": "Rumah adat Joglo berasal dari daerah …",
+      "options": [
+        "Sumatra Barat",
+        "Jawa Tengah",
+        "Sulawesi Selatan",
+        "Papua"
+      ],
+      "answer": 1,
+      "pembahasan": "Joglo adalah rumah adat Jawa Tengah. Sumatra Barat dikenal dengan Rumah Gadang."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa saja materi IPAS kelas 6 SD di Kurikulum Merdeka?",
+      "a": "IPAS kelas 6 SD (Fase C) menggabungkan sains dan ilmu sosial. Materi yang umum dibahas meliputi listrik dan rangkaian, perubahan iklim, Bumi dan Tata Surya, ekosistem, sumber daya dan energi, serta keragaman Indonesia. Urutan bab dapat berbeda antar buku dan sekolah, jadi sesuaikan dengan buku pelajaran dan arahan gurumu."
+    },
+    {
+      "q": "Bagaimana cara belajar IPAS agar mudah paham?",
+      "a": "Mulai dengan membaca ringkasan tiap bab, lalu hubungkan dengan contoh sehari-hari, misalnya rangkaian lampu di rumah. Gambar bagan sederhana seperti rantai makanan atau posisi Bumi, Bulan, dan Matahari. Setelah itu kerjakan soal latihan, baca pembahasan untuk jawaban yang salah, dan ulangi bab yang masih terasa sulit."
+    },
+    {
+      "q": "Apakah soal di halaman ini cocok untuk persiapan ulangan dan asesmen?",
+      "a": "Soal-soal ini cocok sebagai latihan mandiri sebelum ulangan harian, asesmen tengah semester, atau asesmen akhir semester. Cakupan dan tingkat kesulitan soal di sekolahmu bisa berbeda, jadi gunakan halaman ini bersama catatan, buku paket, dan latihan dari gurumu."
+    }
+  ]
+}
