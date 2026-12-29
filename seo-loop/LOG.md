@@ -106,3 +106,11 @@
 - Search Console: usado. 25 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
+
+## 2026-12-29 — página nueva
+- Tarea: nueva (`topik`), martes, sin mejora. El panduan sigue `blocked`.
+- URL: https://pelajaranai.com/soal-persamaan-linear-satu-variabel/
+- Keyword: «soal persamaan linear satu variabel» (volumen ID 2.400).
+- Search Console: usado. 25 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.

@@ -1,0 +1,313 @@
+{
+  "slug": "soal-persamaan-linear-satu-variabel",
+  "jenis": "topik",
+  "mapel": "Matematika",
+  "kelas": 7,
+  "jenjang": "SMP",
+  "label": "Persamaan Linear Satu Variabel (PLSV)",
+  "h1": "Soal Persamaan Linear Satu Variabel (PLSV) + Kunci Jawaban dan Pembahasan",
+  "title": "Soal Persamaan Linear Satu Variabel + Kunci Jawaban",
+  "description": "Soal persamaan linear satu variabel kelas 7 SMP: 20 soal pilihan ganda dengan kunci jawaban, pembahasan, rangkuman materi PLSV, dan contoh soal cerita.",
+  "intro": "Halaman ini berisi latihan soal persamaan linear satu variabel (PLSV) untuk kelas 7 SMP Kurikulum Merdeka. Kamu akan belajar konsep dan penyelesaian PLSV, cara menyelesaikan berbagai bentuknya, hingga mengubah soal cerita menjadi persamaan. Ada contoh yang dikerjakan langkah demi langkah, lalu 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Konsep dan Penyelesaian PLSV",
+      "semester": 1,
+      "ringkasan": "Persamaan linear satu variabel, disingkat PLSV, adalah kalimat terbuka yang memakai tanda sama dengan, hanya memuat satu variabel, dan variabel itu berpangkat satu. Contohnya 2x + 3 = 9. Kalimat x + y = 5 bukan PLSV karena memuat dua variabel, dan x² = 16 bukan PLSV karena pangkatnya dua. Nilai variabel yang membuat persamaan menjadi pernyataan benar disebut penyelesaian atau akar persamaan. Pada 2x + 3 = 9, penyelesaiannya x = 3 karena 2 × 3 + 3 = 9. Kumpulan semua penyelesaian ditulis sebagai himpunan penyelesaian, misalnya {3}. Dua persamaan disebut ekuivalen jika himpunan penyelesaiannya sama, dan persamaan ekuivalen dapat dibuat dengan menambah, mengurangi, mengalikan, atau membagi kedua ruas dengan bilangan yang sama (bukan nol). Ingat juga bahwa semesta pembicaraan menentukan jawaban: jika x harus bilangan asli, penyelesaian negatif tidak dipakai.",
+      "poin": [
+        "PLSV: ada tanda =, satu variabel, pangkat variabel satu",
+        "Penyelesaian (akar): nilai variabel yang membuat persamaan bernilai benar",
+        "Himpunan penyelesaian ditulis dengan kurung kurawal, misalnya {5}",
+        "Persamaan ekuivalen punya himpunan penyelesaian yang sama",
+        "Perhatikan semesta pembicaraan: asli, cacah, atau bulat"
+      ],
+      "contoh": "Periksa apakah x = 4 penyelesaian dari 3x − 5 = 7. Langkah 1: ganti x dengan 4, sehingga 3 × 4 − 5. Langkah 2: hitung, 12 − 5 = 7. Langkah 3: hasilnya sama dengan ruas kanan (7), jadi x = 4 adalah penyelesaian."
+    },
+    {
+      "judul": "Menyelesaikan PLSV",
+      "semester": 1,
+      "ringkasan": "Menyelesaikan PLSV berarti mencari nilai variabel dengan menjaga kedua ruas tetap seimbang, seperti timbangan. Apa pun yang dilakukan pada ruas kiri harus dilakukan juga pada ruas kanan. Langkahnya: pertama, buka tanda kurung dengan sifat distributif jika ada. Kedua, kumpulkan suku yang memuat variabel di satu ruas dan konstanta di ruas lain, dengan cara menambah atau mengurangi kedua ruas. Ketiga, bagi kedua ruas dengan koefisien variabel. Untuk persamaan berbentuk pecahan, kalikan kedua ruas dengan penyebutnya agar pecahan hilang. Saat memindahkan suku ke ruas seberang, tandanya berubah: tambah menjadi kurang, kurang menjadi tambah, kali menjadi bagi. Setelah mendapat jawaban, lakukan pengecekan dengan menyubstitusikan hasilnya ke persamaan awal. Langkah ini singkat tetapi sangat membantu menangkap kesalahan tanda, terutama pada bilangan negatif.",
+      "poin": [
+        "Jaga keseimbangan: operasi yang sama pada kedua ruas",
+        "Bentuk x + a = b menjadi x = b − a; bentuk ax = b menjadi x = b ÷ a",
+        "Variabel di dua ruas: kumpulkan dulu di satu ruas",
+        "Persamaan pecahan: kalikan kedua ruas dengan penyebut",
+        "Cek jawaban dengan substitusi ke persamaan awal"
+      ],
+      "contoh": "Selesaikan 2(x + 3) = 3x − 4. Langkah 1: buka kurung, 2x + 6 = 3x − 4. Langkah 2: kurangi kedua ruas dengan 2x, sehingga 6 = x − 4. Langkah 3: tambahkan 4 pada kedua ruas, sehingga x = 10. Cek: 2(10 + 3) = 26 dan 3 × 10 − 4 = 26, jadi benar."
+    },
+    {
+      "judul": "PLSV dalam Soal Cerita",
+      "semester": 1,
+      "ringkasan": "Banyak masalah sehari-hari bisa diselesaikan dengan PLSV. Kuncinya adalah mengubah cerita menjadi model matematika. Mulailah dengan memilih huruf untuk besaran yang ditanyakan, misalnya x untuk umur atau harga satu barang. Selanjutnya cari kalimat dalam soal yang menyatakan kesamaan, seperti 'totalnya', 'jumlahnya', atau 'sama dengan', lalu tulis persamaannya. Setelah itu selesaikan persamaan dengan langkah yang sudah dipelajari. Terakhir, jawab sesuai pertanyaan dan cek apakah nilainya masuk akal; umur atau jarak tidak mungkin negatif. Untuk soal tarif atau tabungan, biasanya ada biaya tetap dan biaya yang bertambah per satuan, sehingga modelnya berbentuk tetap + satuan × x = total. Pada soal bilangan berurutan, bilangan asli berurutan dapat ditulis n dan n + 1. Latihan membaca soal dengan teliti jauh lebih penting daripada menghafal rumus.",
+      "poin": [
+        "Tentukan dulu apa yang dimisalkan dengan variabel",
+        "Cari kata kunci kesamaan: total, jumlah, sama dengan",
+        "Model tarif/tabungan: biaya tetap + biaya per satuan × x = total",
+        "Bilangan berurutan: n, n + 1, n + 2",
+        "Jawab sesuai pertanyaan dan cek kewajaran nilai"
+      ],
+      "contoh": "Umur Dina 4 tahun lebih tua dari dua kali umur adiknya. Jika Dina 14 tahun, berapa umur adiknya? Langkah 1: misalkan umur adik = a, sehingga 2a + 4 = 14. Langkah 2: kurangi 4, 2a = 10. Langkah 3: bagi 2, a = 5. Jadi umur adik 5 tahun."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Konsep dan Penyelesaian PLSV",
+      "q": "Kalimat berikut yang merupakan persamaan linear satu variabel adalah …",
+      "options": [
+        "x + y = 5",
+        "2x + 3 = 9",
+        "x² = 16",
+        "7 + 2 = 9"
+      ],
+      "answer": 1,
+      "pembahasan": "PLSV punya satu variabel berpangkat satu dan tanda sama dengan. Hanya 2x + 3 = 9 yang memenuhi. Jawaban: 2x + 3 = 9."
+    },
+    {
+      "bab": "Konsep dan Penyelesaian PLSV",
+      "q": "Nilai x yang memenuhi persamaan x + 7 = 15 adalah …",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "22"
+      ],
+      "answer": 2,
+      "pembahasan": "x = 15 − 7 = 8. Jawaban: 8."
+    },
+    {
+      "bab": "Konsep dan Penyelesaian PLSV",
+      "q": "Koefisien x pada persamaan 5x − 8 = 12 adalah …",
+      "options": [
+        "5",
+        "−8",
+        "12",
+        "−5"
+      ],
+      "answer": 0,
+      "pembahasan": "Koefisien adalah angka di depan variabel, yaitu 5. Jawaban: 5."
+    },
+    {
+      "bab": "Konsep dan Penyelesaian PLSV",
+      "q": "Penyelesaian dari 4x = 28 adalah …",
+      "options": [
+        "24",
+        "32",
+        "7",
+        "112"
+      ],
+      "answer": 2,
+      "pembahasan": "x = 28 ÷ 4 = 7. Jawaban: 7."
+    },
+    {
+      "bab": "Konsep dan Penyelesaian PLSV",
+      "q": "Persamaan yang ekuivalen dengan x + 4 = 10 adalah …",
+      "options": [
+        "x = 14",
+        "x = 6",
+        "x = −6",
+        "x = 40"
+      ],
+      "answer": 1,
+      "pembahasan": "Kurangi kedua ruas dengan 4: x = 10 − 4 = 6. Jawaban: x = 6."
+    },
+    {
+      "bab": "Konsep dan Penyelesaian PLSV",
+      "q": "Himpunan penyelesaian x − 3 = 5 dengan x bilangan asli adalah …",
+      "options": [
+        "{8}",
+        "{2}",
+        "{15}",
+        "{−2}"
+      ],
+      "answer": 0,
+      "pembahasan": "x = 5 + 3 = 8, dan 8 adalah bilangan asli. Jawaban: {8}."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Penyelesaian dari 3x − 7 = 11 adalah …",
+      "options": [
+        "18",
+        "4",
+        "10",
+        "6"
+      ],
+      "answer": 3,
+      "pembahasan": "3x = 11 + 7 = 18, lalu x = 18 ÷ 3 = 6. Jawaban: 6."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Nilai x yang memenuhi 5(x − 2) = 25 adalah …",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "pembahasan": "Bagi kedua ruas dengan 5: x − 2 = 5, sehingga x = 7. Jawaban: 7."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Penyelesaian dari 3x + 4 = x + 12 adalah …",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "2"
+      ],
+      "answer": 0,
+      "pembahasan": "Kurangi x: 2x + 4 = 12, lalu 2x = 8, sehingga x = 4. Jawaban: 4."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Nilai x pada persamaan x/4 + 3 = 8 adalah …",
+      "options": [
+        "12",
+        "20",
+        "32",
+        "5"
+      ],
+      "answer": 1,
+      "pembahasan": "x/4 = 8 − 3 = 5, lalu x = 5 × 4 = 20. Jawaban: 20."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Penyelesaian dari 2x/3 = 8 adalah …",
+      "options": [
+        "12",
+        "24",
+        "16/3",
+        "6"
+      ],
+      "answer": 0,
+      "pembahasan": "Kalikan kedua ruas dengan 3: 2x = 24, lalu x = 12. Jawaban: 12."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Nilai x yang memenuhi 7 − 2x = 1 adalah …",
+      "options": [
+        "−3",
+        "4",
+        "3",
+        "−4"
+      ],
+      "answer": 2,
+      "pembahasan": "−2x = 1 − 7 = −6, jadi x = −6 ÷ (−2) = 3. Jawaban: 3."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Penyelesaian dari 2(x + 3) = 3x − 4 adalah …",
+      "options": [
+        "10",
+        "−10",
+        "2",
+        "14"
+      ],
+      "answer": 0,
+      "pembahasan": "2x + 6 = 3x − 4, lalu 6 + 4 = 3x − 2x, sehingga x = 10. Jawaban: 10."
+    },
+    {
+      "bab": "Menyelesaikan PLSV",
+      "q": "Jika x memenuhi 2x − 5 = 7, maka nilai 3x + 2 adalah …",
+      "options": [
+        "14",
+        "18",
+        "38",
+        "20"
+      ],
+      "answer": 3,
+      "pembahasan": "2x = 12, jadi x = 6. Maka 3x + 2 = 3 × 6 + 2 = 20. Jawaban: 20."
+    },
+    {
+      "bab": "PLSV dalam Soal Cerita",
+      "q": "Umur Budi 3 tahun lebih tua dari dua kali umur adiknya. Jika umur Budi 15 tahun, umur adiknya adalah … tahun.",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "pembahasan": "Misalkan umur adik a, maka 2a + 3 = 15. 2a = 12, jadi a = 6. Jawaban: 6."
+    },
+    {
+      "bab": "PLSV dalam Soal Cerita",
+      "q": "Harga 4 buku tulis ditambah ongkos kirim Rp5.000 adalah Rp37.000. Harga satu buku tulis adalah …",
+      "options": [
+        "Rp6.000",
+        "Rp8.000",
+        "Rp7.500",
+        "Rp32.000"
+      ],
+      "answer": 1,
+      "pembahasan": "Misalkan harga satu buku b, maka 4b + 5.000 = 37.000. 4b = 32.000, jadi b = 8.000. Jawaban: Rp8.000."
+    },
+    {
+      "bab": "PLSV dalam Soal Cerita",
+      "q": "Persegi panjang berukuran panjang (x + 4) cm dan lebar (x − 1) cm. Jika kelilingnya 38 cm, nilai x adalah …",
+      "options": [
+        "9",
+        "16",
+        "19",
+        "8"
+      ],
+      "answer": 3,
+      "pembahasan": "Keliling = 2 × (p + l) = 2(2x + 3) = 38, sehingga 2x + 3 = 19 dan x = 8. Jawaban: 8."
+    },
+    {
+      "bab": "PLSV dalam Soal Cerita",
+      "q": "Jumlah dua bilangan asli berurutan adalah 41. Bilangan yang terbesar adalah …",
+      "options": [
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "answer": 2,
+      "pembahasan": "Misalkan bilangan itu n dan n + 1, maka 2n + 1 = 41, n = 20. Bilangan terbesar 21. Jawaban: 21."
+    },
+    {
+      "bab": "PLSV dalam Soal Cerita",
+      "q": "Ani punya tabungan Rp20.000 dan menabung Rp15.000 setiap minggu. Setelah berapa minggu tabungannya menjadi Rp110.000?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "pembahasan": "20.000 + 15.000w = 110.000, sehingga 15.000w = 90.000 dan w = 6. Jawaban: 6 minggu."
+    },
+    {
+      "bab": "PLSV dalam Soal Cerita",
+      "q": "Tarif taksi terdiri dari biaya awal Rp8.000 ditambah Rp4.000 per km. Jika penumpang membayar Rp36.000, jarak tempuhnya adalah …",
+      "options": [
+        "6 km",
+        "8 km",
+        "9 km",
+        "7 km"
+      ],
+      "answer": 3,
+      "pembahasan": "8.000 + 4.000k = 36.000, sehingga 4.000k = 28.000 dan k = 7. Jawaban: 7 km."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa perbedaan PLSV dengan persamaan linear dua variabel?",
+      "a": "PLSV hanya memuat satu variabel, misalnya 2x + 3 = 9, sehingga punya satu penyelesaian. Persamaan linear dua variabel memuat dua variabel, misalnya x + y = 5, dan punya banyak pasangan penyelesaian. Di kelas 7 kamu fokus ke PLSV dulu; dua variabel baru dipelajari di kelas 8 sebagai sistem persamaan."
+    },
+    {
+      "q": "Bagaimana cara cepat menyelesaikan PLSV tanpa salah tanda?",
+      "a": "Tulis setiap langkah di baris baru dan lakukan operasi yang sama pada kedua ruas, jangan hanya memindahkan suku di kepala. Setelah dapat jawaban, substitusikan ke persamaan awal. Jika kedua ruas bernilai sama, jawabanmu benar. Kebiasaan mengecek ini paling efektif untuk mengurangi salah tanda pada bilangan negatif."
+    },
+    {
+      "q": "Apakah PLSV keluar di PTS, PAS, atau SAS kelas 7?",
+      "a": "PLSV termasuk materi inti aljabar kelas 7 semester 1 dan hampir selalu muncul di penilaian, baik soal pilihan ganda maupun soal cerita. Karena itu pastikan kamu bisa menyelesaikan bentuk dasar, bentuk dengan kurung, dan bentuk pecahan. Tanyakan ke gurumu cakupan pastinya, sebab bisa berbeda tiap sekolah."
+    },
+    {
+      "q": "Bagaimana mengubah soal cerita menjadi persamaan?",
+      "a": "Misalkan besaran yang ditanyakan dengan sebuah huruf, lalu cari kata yang berarti sama dengan, seperti total, jumlah, atau menjadi. Tulis semua informasi di soal dalam bentuk persamaan, selesaikan, dan jawab sesuai pertanyaan. Terakhir cek apakah hasilnya masuk akal, misalnya umur atau harga tidak mungkin negatif."
+    }
+  ]
+}
