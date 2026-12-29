@@ -148,8 +148,9 @@
       "keyword": "soal persamaan linear satu variabel",
       "volume_id": 2400,
       "source": "dataforseo-2026-12-15",
-      "status": "todo",
-      "label": "Persamaan Linear Satu Variabel (PLSV)"
+      "status": "done",
+      "label": "Persamaan Linear Satu Variabel (PLSV)",
+      "date": "2026-12-29"
     },
     {
       "slug": "soal-ipas-kelas-4",
