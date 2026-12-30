@@ -114,3 +114,11 @@
 - Search Console: usado. 25 filas (marca y home); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: desbloquear red para los panduan.
+
+## 2026-12-30 — página nueva
+- Tarea: nueva (`kelas`), miércoles, sin mejora. Intento de panduan (`aplikasi-jawab-soal`): WebFetch ENOTFOUND para pelajaranai.com y qanda.ai, no se pudo verificar nada; el item sigue `todo` (no se marcó blocked: solo se probaron dos dominios).
+- URL: https://pelajaranai.com/soal-ipas-kelas-4/
+- Keyword: «soal ipas kelas 4» (volumen ID 1.900).
+- Search Console: usado. 26 filas (marca, home y páginas de soal); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: permitir pelajaranai.com y las webs oficiales de apps en la red del entorno para los panduan.
