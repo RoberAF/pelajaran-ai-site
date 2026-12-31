@@ -1,0 +1,337 @@
+{
+  "slug": "soal-ipas-kelas-5",
+  "jenis": "kelas",
+  "mapel": "IPAS",
+  "kelas": 5,
+  "jenjang": "SD",
+  "title": "Soal IPAS Kelas 5 SD + Kunci Jawaban & Pembahasan",
+  "description": "Latihan 20 soal IPAS kelas 5 SD Kurikulum Merdeka lengkap dengan kunci jawaban, pembahasan langkah demi langkah, dan rangkuman materi tiap bab.",
+  "intro": "Halaman ini merangkum IPAS kelas 5 SD Kurikulum Merdeka: ekosistem, sistem pernapasan dan pencernaan, kalor, rangkaian listrik, dan cahaya. Setiap bab punya ringkasan, poin penting, dan contoh. Uji pemahamanmu dengan 20 soal pilihan ganda beserta kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Ekosistem dan Rantai Makanan",
+      "semester": 1,
+      "ringkasan": "Ekosistem adalah hubungan saling memengaruhi antara makhluk hidup dan lingkungannya. Di dalam ekosistem, tumbuhan hijau berperan sebagai produsen karena dapat membuat makanan sendiri melalui fotosintesis. Hewan berperan sebagai konsumen: herbivora memakan tumbuhan, karnivora memakan hewan lain, dan omnivora memakan keduanya. Jamur dan bakteri pengurai berperan sebagai dekomposer yang menguraikan sisa makhluk hidup menjadi unsur hara. Perpindahan makanan dari produsen ke konsumen membentuk rantai makanan, dan beberapa rantai yang saling berhubungan membentuk jaring-jaring makanan. Jika satu makhluk hidup berkurang, keseimbangan ekosistem dapat terganggu.",
+      "poin": [
+        "Produsen: tumbuhan hijau yang membuat makanan sendiri",
+        "Konsumen: herbivora, karnivora, dan omnivora",
+        "Dekomposer: jamur dan bakteri yang menguraikan sisa makhluk hidup",
+        "Rantai makanan selalu diawali dari produsen",
+        "Berkurangnya satu jenis makhluk hidup dapat mengganggu keseimbangan ekosistem"
+      ],
+      "contoh": "Pada rantai makanan padi → tikus → ular → elang, padi adalah produsen, tikus adalah konsumen tingkat 1, ular konsumen tingkat 2, dan elang konsumen tingkat 3. Jika ular banyak diburu, jumlah tikus akan meningkat dan padi di sawah bisa rusak."
+    },
+    {
+      "judul": "Sistem Pernapasan dan Pencernaan",
+      "semester": 1,
+      "ringkasan": "Sistem pernapasan memasukkan oksigen ke dalam tubuh dan mengeluarkan karbon dioksida. Udara masuk melalui hidung, lalu melewati tenggorokan dan batang tenggorok menuju paru-paru. Di paru-paru terjadi pertukaran gas: oksigen masuk ke darah, karbon dioksida keluar dari darah. Sistem pencernaan mengubah makanan menjadi sari makanan yang dapat diserap tubuh. Makanan dikunyah di mulut, melewati kerongkongan, dicerna di lambung, lalu sari makanan diserap di usus halus. Sisa makanan masuk ke usus besar, yang menyerap air dan membentuk tinja. Menjaga kesehatan kedua sistem ini penting, misalnya dengan tidak merokok dan makan makanan bergizi.",
+      "poin": [
+        "Jalur udara: hidung, tenggorokan, batang tenggorok, paru-paru",
+        "Pertukaran oksigen dan karbon dioksida terjadi di paru-paru",
+        "Pencernaan dimulai di mulut dengan bantuan air liur",
+        "Penyerapan sari makanan terjadi di usus halus",
+        "Usus besar menyerap air dari sisa makanan"
+      ],
+      "contoh": "Saat berlari, tubuhmu membutuhkan lebih banyak oksigen sehingga napasmu menjadi lebih cepat dan dalam. Oksigen diambil paru-paru dan diedarkan oleh darah ke seluruh tubuh untuk menghasilkan energi."
+    },
+    {
+      "judul": "Kalor dan Perpindahannya",
+      "semester": 2,
+      "ringkasan": "Kalor adalah bentuk energi panas yang berpindah dari benda bersuhu tinggi ke benda bersuhu rendah. Ada tiga cara perpindahan kalor. Konduksi adalah perpindahan kalor melalui zat padat tanpa zat itu berpindah, misalnya sendok logam yang ikut panas saat dimasukkan ke teh panas. Konveksi adalah perpindahan kalor melalui aliran zat cair atau gas, misalnya air mendidih yang bergerak naik dan turun. Radiasi adalah perpindahan kalor tanpa zat perantara, misalnya panas matahari yang sampai ke bumi. Bahan konduktor mudah menghantarkan kalor, sedangkan isolator sulit menghantarkan kalor.",
+      "poin": [
+        "Konduksi: kalor berpindah melalui zat padat",
+        "Konveksi: kalor berpindah bersama aliran zat cair atau gas",
+        "Radiasi: kalor berpindah tanpa zat perantara",
+        "Logam adalah konduktor kalor yang baik",
+        "Plastik dan kayu adalah isolator kalor"
+      ],
+      "contoh": "Ujung sendok besi yang dicelupkan ke dalam air panas lama-lama ikut terasa panas. Kalor merambat sepanjang sendok tanpa besi itu berpindah tempat, sehingga ini adalah perpindahan secara konduksi."
+    },
+    {
+      "judul": "Rangkaian Listrik Sederhana",
+      "semester": 2,
+      "ringkasan": "Rangkaian listrik sederhana terdiri atas sumber energi (baterai), penghantar (kabel), saklar, dan beban seperti lampu. Lampu menyala jika rangkaian tertutup, yaitu arus listrik mengalir dari kutub positif ke kutub negatif tanpa terputus. Bahan yang mudah menghantarkan listrik disebut konduktor, misalnya besi dan tembaga. Bahan yang sulit menghantarkan listrik disebut isolator, misalnya karet dan plastik. Pada rangkaian seri, komponen disusun berderet sehingga jika satu lampu putus, semua lampu padam. Pada rangkaian paralel, komponen disusun bercabang sehingga jika satu lampu putus, lampu lain tetap menyala.",
+      "poin": [
+        "Komponen dasar: baterai, kabel, saklar, dan lampu",
+        "Lampu menyala jika rangkaian tertutup",
+        "Konduktor menghantarkan listrik, isolator tidak",
+        "Rangkaian seri: tersusun berderet, satu putus semua padam",
+        "Rangkaian paralel: tersusun bercabang, satu putus yang lain tetap menyala"
+      ],
+      "contoh": "Tiga lampu dipasang seri pada satu baterai. Jika satu lampu dilepas, jalur arus terputus sehingga dua lampu lainnya ikut padam. Pada rangkaian paralel, kedua lampu lainnya akan tetap menyala."
+    },
+    {
+      "judul": "Cahaya dan Sifat-sifatnya",
+      "semester": 2,
+      "ringkasan": "Cahaya adalah gelombang yang memungkinkan kita melihat benda. Cahaya merambat lurus, sehingga sinar senter terlihat berupa garis lurus. Cahaya dapat dipantulkan, misalnya pada cermin datar yang membentuk bayangan sama besar dan tegak. Cahaya juga dapat dibiaskan ketika melewati dua zat bening berbeda, misalnya pensil yang tampak patah di dalam gelas berisi air. Pelangi terjadi ketika cahaya matahari dibiaskan dan diuraikan oleh tetes air hujan menjadi warna merah, jingga, kuning, hijau, biru, nila, dan ungu. Benda bening seperti kaca meneruskan cahaya, sedangkan benda gelap seperti kayu menghalangi cahaya dan membentuk bayangan.",
+      "poin": [
+        "Cahaya merambat lurus",
+        "Pemantulan: cahaya memantul dari permukaan mengkilap",
+        "Pembiasan: cahaya membelok saat berpindah zat bening",
+        "Cermin datar membentuk bayangan sama besar dan tegak",
+        "Pelangi terjadi karena penguraian cahaya matahari oleh tetes air"
+      ],
+      "contoh": "Saat kamu berdiri di depan cermin datar sejauh 1 meter, bayanganmu tampak sama besar dengan dirimu dan terlihat berada 1 meter di balik cermin. Hal ini karena cahaya dipantulkan oleh cermin."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Ekosistem dan Rantai Makanan",
+      "q": "Hewan yang hanya memakan tumbuhan disebut …",
+      "options": [
+        "karnivora",
+        "herbivora",
+        "omnivora",
+        "dekomposer"
+      ],
+      "answer": 1,
+      "pembahasan": "Herbivora adalah pemakan tumbuhan, contohnya sapi dan kambing. Jawaban: herbivora."
+    },
+    {
+      "bab": "Ekosistem dan Rantai Makanan",
+      "q": "Perhatikan rantai makanan: padi → tikus → ular → elang. Yang berperan sebagai produsen adalah …",
+      "options": [
+        "tikus",
+        "ular",
+        "padi",
+        "elang"
+      ],
+      "answer": 2,
+      "pembahasan": "Produsen adalah makhluk hidup yang membuat makanan sendiri, yaitu tumbuhan hijau. Pada rantai tersebut, padi adalah produsen."
+    },
+    {
+      "bab": "Ekosistem dan Rantai Makanan",
+      "q": "Jamur dan bakteri pengurai di dalam ekosistem berperan sebagai …",
+      "options": [
+        "produsen",
+        "konsumen tingkat 1",
+        "konsumen tingkat 2",
+        "dekomposer"
+      ],
+      "answer": 3,
+      "pembahasan": "Jamur dan bakteri pengurai menguraikan sisa makhluk hidup, sehingga disebut dekomposer."
+    },
+    {
+      "bab": "Ekosistem dan Rantai Makanan",
+      "q": "Pada rantai makanan rumput → belalang → katak → ular, jika katak berkurang drastis maka jumlah yang kemungkinan meningkat adalah …",
+      "options": [
+        "belalang",
+        "rumput",
+        "ular",
+        "matahari"
+      ],
+      "answer": 0,
+      "pembahasan": "Katak memakan belalang. Jika katak berkurang, belalang tidak banyak dimakan sehingga jumlahnya meningkat."
+    },
+    {
+      "bab": "Sistem Pernapasan dan Pencernaan",
+      "q": "Organ tempat terjadinya pertukaran oksigen dan karbon dioksida adalah …",
+      "options": [
+        "hidung",
+        "paru-paru",
+        "tenggorokan",
+        "lambung"
+      ],
+      "answer": 1,
+      "pembahasan": "Pertukaran gas antara udara dan darah terjadi di paru-paru, tepatnya di gelembung paru-paru."
+    },
+    {
+      "bab": "Sistem Pernapasan dan Pencernaan",
+      "q": "Urutan jalur udara saat kita bernapas yang benar adalah …",
+      "options": [
+        "hidung → batang tenggorok → tenggorokan → paru-paru",
+        "tenggorokan → hidung → batang tenggorok → paru-paru",
+        "hidung → tenggorokan → batang tenggorok → paru-paru",
+        "hidung → tenggorokan → paru-paru → batang tenggorok"
+      ],
+      "answer": 2,
+      "pembahasan": "Udara masuk lewat hidung, lalu tenggorokan, batang tenggorok, dan berakhir di paru-paru."
+    },
+    {
+      "bab": "Sistem Pernapasan dan Pencernaan",
+      "q": "Pencernaan makanan secara kimiawi pertama kali terjadi di …",
+      "options": [
+        "lambung",
+        "usus halus",
+        "usus besar",
+        "mulut"
+      ],
+      "answer": 3,
+      "pembahasan": "Di mulut, air liur mengandung enzim yang mulai mengubah makanan, terutama yang mengandung zat tepung."
+    },
+    {
+      "bab": "Sistem Pernapasan dan Pencernaan",
+      "q": "Penyerapan sari-sari makanan ke dalam darah terutama terjadi di …",
+      "options": [
+        "usus halus",
+        "lambung",
+        "kerongkongan",
+        "usus besar"
+      ],
+      "answer": 0,
+      "pembahasan": "Dinding usus halus memiliki banyak jonjot yang menyerap sari makanan ke dalam darah."
+    },
+    {
+      "bab": "Kalor dan Perpindahannya",
+      "q": "Perpindahan kalor tanpa memerlukan zat perantara disebut …",
+      "options": [
+        "konduksi",
+        "radiasi",
+        "konveksi",
+        "isolasi"
+      ],
+      "answer": 1,
+      "pembahasan": "Panas matahari sampai ke bumi melewati ruang hampa, sehingga perpindahannya adalah radiasi."
+    },
+    {
+      "bab": "Kalor dan Perpindahannya",
+      "q": "Sendok logam yang dicelupkan ke teh panas ikut terasa panas. Peristiwa ini adalah perpindahan kalor secara …",
+      "options": [
+        "konveksi",
+        "radiasi",
+        "konduksi",
+        "penguapan"
+      ],
+      "answer": 2,
+      "pembahasan": "Kalor merambat melalui zat padat (logam) tanpa logamnya berpindah, yaitu konduksi."
+    },
+    {
+      "bab": "Kalor dan Perpindahannya",
+      "q": "Pegangan panci dibuat dari plastik atau kayu karena kedua bahan tersebut merupakan …",
+      "options": [
+        "konduktor kalor",
+        "sumber kalor",
+        "penghasil radiasi",
+        "isolator kalor"
+      ],
+      "answer": 3,
+      "pembahasan": "Plastik dan kayu sulit menghantarkan kalor sehingga disebut isolator, dan tangan tidak kepanasan."
+    },
+    {
+      "bab": "Kalor dan Perpindahannya",
+      "q": "Air yang direbus dalam panci transparan terlihat bergerak naik dan turun. Perpindahan kalor ini disebut …",
+      "options": [
+        "konveksi",
+        "konduksi",
+        "radiasi",
+        "isolasi"
+      ],
+      "answer": 0,
+      "pembahasan": "Air panas yang lebih ringan naik, air dingin turun. Kalor berpindah bersama aliran zat cair, yaitu konveksi."
+    },
+    {
+      "bab": "Rangkaian Listrik Sederhana",
+      "q": "Bahan berikut yang merupakan konduktor listrik adalah …",
+      "options": [
+        "karet",
+        "besi",
+        "plastik",
+        "kayu kering"
+      ],
+      "answer": 1,
+      "pembahasan": "Logam seperti besi menghantarkan listrik dengan baik. Karet, plastik, dan kayu kering adalah isolator."
+    },
+    {
+      "bab": "Rangkaian Listrik Sederhana",
+      "q": "Komponen rangkaian listrik yang berfungsi sebagai sumber energi adalah …",
+      "options": [
+        "lampu",
+        "kabel",
+        "baterai",
+        "saklar"
+      ],
+      "answer": 2,
+      "pembahasan": "Baterai menyediakan energi listrik, lampu adalah beban, kabel adalah penghantar, dan saklar menghubungkan atau memutus arus."
+    },
+    {
+      "bab": "Rangkaian Listrik Sederhana",
+      "q": "Tiga lampu dipasang secara seri. Jika salah satu lampu dilepas, lampu lainnya akan …",
+      "options": [
+        "tetap menyala",
+        "menyala lebih terang",
+        "menyala lebih redup",
+        "padam"
+      ],
+      "answer": 3,
+      "pembahasan": "Pada rangkaian seri hanya ada satu jalur, sehingga jika satu lampu dilepas arus terputus dan semua lampu padam."
+    },
+    {
+      "bab": "Rangkaian Listrik Sederhana",
+      "q": "Keunggulan rangkaian paralel dibandingkan rangkaian seri adalah …",
+      "options": [
+        "jika satu lampu putus, lampu lain tetap menyala",
+        "jika satu lampu putus, semua lampu padam",
+        "hanya membutuhkan satu lampu",
+        "tidak memerlukan kabel"
+      ],
+      "answer": 0,
+      "pembahasan": "Rangkaian paralel punya cabang sendiri-sendiri, sehingga lampu lain tetap mendapat arus walau satu lampu putus."
+    },
+    {
+      "bab": "Cahaya dan Sifat-sifatnya",
+      "q": "Sinar senter yang dilewatkan melalui celah sempit tampak berupa garis lurus. Hal ini menunjukkan bahwa cahaya …",
+      "options": [
+        "dapat dibiaskan",
+        "merambat lurus",
+        "menembus semua benda",
+        "bergerak melingkar"
+      ],
+      "answer": 1,
+      "pembahasan": "Garis lurus yang terlihat membuktikan sifat cahaya merambat lurus."
+    },
+    {
+      "bab": "Cahaya dan Sifat-sifatnya",
+      "q": "Pelangi dapat terlihat setelah hujan karena cahaya matahari mengalami …",
+      "options": [
+        "penyerapan oleh awan",
+        "pemantulan oleh tanah",
+        "pembiasan dan penguraian oleh tetes air",
+        "perambatan lurus tanpa gangguan"
+      ],
+      "answer": 2,
+      "pembahasan": "Tetes air hujan membiaskan dan menguraikan cahaya putih matahari menjadi banyak warna."
+    },
+    {
+      "bab": "Cahaya dan Sifat-sifatnya",
+      "q": "Sifat bayangan yang dibentuk oleh cermin datar adalah …",
+      "options": [
+        "lebih besar dan tegak",
+        "lebih kecil dan tegak",
+        "sama besar dan terbalik atas-bawah",
+        "sama besar dan tegak"
+      ],
+      "answer": 3,
+      "pembahasan": "Bayangan pada cermin datar sama besar dengan bendanya, tegak, dan terletak sejauh jarak benda di balik cermin."
+    },
+    {
+      "bab": "Cahaya dan Sifat-sifatnya",
+      "q": "Benda yang meneruskan hampir seluruh cahaya yang mengenainya adalah …",
+      "options": [
+        "kaca bening",
+        "kardus",
+        "papan kayu",
+        "buku tebal"
+      ],
+      "answer": 0,
+      "pembahasan": "Kaca bening termasuk benda transparan yang meneruskan cahaya, sedangkan kardus, kayu, dan buku tebal menghalangi cahaya."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa saja materi IPAS kelas 5 SD Kurikulum Merdeka?",
+      "a": "IPAS kelas 5 SD mencakup ilmu alam dan sosial. Pada halaman ini, bagian alam meliputi ekosistem dan rantai makanan, sistem pernapasan dan pencernaan, kalor, rangkaian listrik, dan cahaya. Urutan dan cakupan bab bisa sedikit berbeda antarbuku dan sekolah, jadi cocokkan dengan buku pegangan dan arahan gurumu."
+    },
+    {
+      "q": "Bagaimana cara belajar IPAS agar mudah ingat?",
+      "a": "Pahami konsep dulu sebelum menghafal. Buat bagan rantai makanan atau gambar rangkaian listrik, lalu jelaskan dengan kata-katamu sendiri. Kerjakan soal latihan per bab, cek kunci jawaban dan pembahasan, lalu ulangi bagian yang masih salah. Belajar sedikit tetapi rutin lebih efektif daripada belajar menumpuk menjelang ujian."
+    },
+    {
+      "q": "Apakah soal di halaman ini cocok untuk persiapan PTS, PAS, atau SAS?",
+      "a": "Soal-soal ini cocok untuk latihan dan pemanasan sebelum PTS, PAS, atau SAS karena mengikuti topik yang umum dipelajari di kelas 5. Namun soal ujian sebenarnya dibuat oleh sekolah, jadi gunakan halaman ini sebagai tambahan latihan, bukan satu-satunya sumber belajar."
+    },
+    {
+      "q": "Bagaimana membedakan konduksi, konveksi, dan radiasi?",
+      "a": "Ingat medianya. Konduksi terjadi pada benda padat dan zatnya tidak berpindah. Konveksi terjadi pada zat cair atau gas dan ikut mengalir. Radiasi tidak memerlukan zat perantara sama sekali, seperti panas matahari yang sampai ke bumi. Tanyakan pada dirimu: kalornya lewat benda padat, lewat aliran, atau lewat ruang kosong?"
+    }
+  ]
+}

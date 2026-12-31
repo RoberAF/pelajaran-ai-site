@@ -122,3 +122,11 @@
 - Search Console: usado. 26 filas (marca, home y páginas de soal); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: permitir pelajaranai.com y las webs oficiales de apps en la red del entorno para los panduan.
+
+## 2026-12-31 — página nueva
+- Tarea: nueva (`kelas`), jueves, sin mejora. El panduan sigue `blocked`; el primer `todo` no es panduan.
+- URL: https://pelajaranai.com/soal-ipas-kelas-5/
+- Keyword: «soal ipas kelas 5» (volumen ID 1.900).
+- Search Console: usado. 28 filas (marca, home y páginas de soal); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: permitir pelajaranai.com y las webs oficiales de apps en la red del entorno para los panduan.
