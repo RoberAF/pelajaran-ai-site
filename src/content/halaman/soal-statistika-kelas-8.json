@@ -1,0 +1,313 @@
+{
+  "slug": "soal-statistika-kelas-8",
+  "jenis": "topik",
+  "mapel": "Matematika",
+  "kelas": 8,
+  "jenjang": "SMP",
+  "label": "Statistika Kelas 8",
+  "h1": "Soal Statistika Kelas 8 + Kunci Jawaban dan Pembahasan",
+  "title": "Soal Statistika Kelas 8 + Kunci Jawaban dan Pembahasan",
+  "description": "Soal statistika kelas 8 SMP: 20 soal pilihan ganda tentang diagram, mean, median, modus, dan jangkauan lengkap dengan kunci jawaban serta pembahasan.",
+  "intro": "Halaman ini berisi latihan soal statistika untuk kelas 8 SMP Kurikulum Merdeka. Kamu akan berlatih menyajikan data dalam tabel dan diagram, menghitung mean, median, dan modus, serta menafsirkan data dengan jangkauan. Ada contoh yang dikerjakan langkah demi langkah, lalu 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Penyajian Data",
+      "semester": 1,
+      "ringkasan": "Statistika mempelajari cara mengumpulkan, menyajikan, dan menafsirkan data. Data dapat disajikan dalam tabel frekuensi, diagram batang, diagram garis, atau diagram lingkaran. Tabel frekuensi memuat nilai data beserta banyaknya kemunculan. Diagram batang membandingkan nilai antarkategori, sedangkan diagram garis menunjukkan perubahan data dari waktu ke waktu. Pada diagram lingkaran, seluruh data digambarkan sebagai satu lingkaran penuh 360° atau 100%, dan setiap sektor mewakili bagian data. Besar sudut sektor dihitung dari perbandingan banyak data kategori terhadap jumlah seluruh data, lalu dikalikan 360°. Untuk persentase, kalikan perbandingan itu dengan 100%. Memilih jenis diagram yang tepat penting agar informasi mudah dibaca. Jangan lupa membaca judul, satuan, dan skala diagram sebelum menghitung. Secara umum: bandingkan kategori dengan diagram batang, lihat tren dengan diagram garis, dan tunjukkan bagian terhadap keseluruhan dengan diagram lingkaran.",
+      "poin": [
+        "Jumlah semua frekuensi sama dengan banyak seluruh data",
+        "Sudut sektor = (banyak data kategori : jumlah data) × 360°",
+        "Persentase sektor = (banyak data kategori : jumlah data) × 100%",
+        "Diagram batang untuk membandingkan, diagram garis untuk melihat tren",
+        "Total sudut semua sektor pada diagram lingkaran adalah 360°"
+      ],
+      "contoh": "Dari 30 siswa, 6 siswa memilih basket. Berapa sudut sektor basket? Langkah 1: perbandingan = 6/30 = 1/5. Langkah 2: sudut = 1/5 × 360° = 72°. Langkah 3: persentasenya 1/5 × 100% = 20%. Jadi sektor basket bersudut 72° atau 20%."
+    },
+    {
+      "judul": "Mean, Median, dan Modus",
+      "semester": 1,
+      "ringkasan": "Ukuran pemusatan data menunjukkan nilai yang dapat mewakili seluruh data. Mean atau rata-rata diperoleh dengan menjumlahkan semua data lalu membaginya dengan banyak data. Median adalah nilai tengah setelah data diurutkan dari yang terkecil. Jika banyak data ganjil, median adalah data paling tengah. Jika banyak data genap, median adalah rata-rata dua data tengah. Modus adalah data yang paling sering muncul, dan suatu data bisa tidak bermodus atau memiliki lebih dari satu modus. Pada tabel frekuensi, mean dihitung dengan menjumlahkan hasil kali setiap nilai dengan frekuensinya, kemudian membaginya dengan jumlah frekuensi. Jika jumlah dan banyak data diketahui, kamu dapat mencari satu data yang hilang, karena jumlah data sama dengan mean dikali banyak data. Cara ini sangat berguna untuk soal nilai ulangan dan rata-rata gabungan.",
+      "poin": [
+        "Mean = jumlah seluruh data : banyak data",
+        "Median: urutkan data dahulu, lalu ambil nilai tengahnya",
+        "Jumlah data = mean × banyak data",
+        "Modus adalah data dengan frekuensi terbesar",
+        "Mean pada tabel frekuensi = jumlah (nilai × frekuensi) : jumlah frekuensi"
+      ],
+      "contoh": "Cari mean, median, dan modus dari data 6, 8, 7, 8, 11. Langkah 1: mean = (6 + 8 + 7 + 8 + 11) : 5 = 40 : 5 = 8. Langkah 2: urutkan menjadi 6, 7, 8, 8, 11, median = data ke-3 = 8. Langkah 3: angka 8 muncul paling sering, jadi modus = 8."
+    },
+    {
+      "judul": "Jangkauan dan Menafsirkan Data",
+      "semester": 1,
+      "ringkasan": "Selain pusat data, kita perlu tahu seberapa tersebar data itu. Jangkauan atau range, ukuran penyebaran paling sederhana, adalah selisih data terbesar dan data terkecil. Semakin besar jangkauan, semakin lebar sebaran data. Jika setiap data ditambah atau dikurangi bilangan yang sama, mean ikut berubah sebesar bilangan itu, tetapi jangkauan tidak berubah. Data ekstrem atau pencilan, yaitu nilai yang jauh berbeda dari data lain, dapat menggeser mean sehingga kurang mewakili. Dalam kasus itu median lebih tepat. Modus cocok untuk data yang berupa pilihan terbanyak, misalnya ukuran sepatu atau rasa favorit. Mean cocok jika data tersebar cukup merata dan tidak ada pencilan. Kemampuan menafsirkan data berarti memilih ukuran yang sesuai dengan tujuan, lalu menarik kesimpulan yang masuk akal dari tabel, diagram, dan ukuran statistiknya, bukan sekadar menghitung angka.",
+      "poin": [
+        "Jangkauan = data terbesar − data terkecil",
+        "Pencilan dapat membuat mean terlalu besar atau terlalu kecil",
+        "Gunakan median jika ada data ekstrem",
+        "Gunakan modus untuk menentukan pilihan paling banyak",
+        "Menambah semua data dengan bilangan sama tidak mengubah jangkauan"
+      ],
+      "contoh": "Data 10, 12, 11, 13, 64. Tentukan ukuran yang mewakili. Langkah 1: mean = 110 : 5 = 22, lebih besar dari hampir semua data karena ada 64. Langkah 2: median = 12 (data terurut 10, 11, 12, 13, 64). Langkah 3: median lebih mewakili. Jangkauan = 64 − 10 = 54."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Penyajian Data",
+      "q": "Tabel frekuensi nilai ulangan: nilai 5 dipilih 3 siswa, nilai 6 dipilih 5 siswa, nilai 7 dipilih 8 siswa, dan nilai 8 dipilih 4 siswa. Banyak siswa yang mengikuti ulangan adalah …",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "answer": 2,
+      "pembahasan": "Jumlahkan semua frekuensi: 3 + 5 + 8 + 4 = 20. Jadi ada 20 siswa."
+    },
+    {
+      "bab": "Penyajian Data",
+      "q": "Dari 40 siswa, 15 siswa menyukai sepak bola. Jika data digambar dengan diagram lingkaran, besar sudut sektor sepak bola adalah …",
+      "options": [
+        "135°",
+        "90°",
+        "120°",
+        "150°"
+      ],
+      "answer": 0,
+      "pembahasan": "Sudut = 15/40 × 360° = 135°."
+    },
+    {
+      "bab": "Penyajian Data",
+      "q": "Pada diagram lingkaran, sektor untuk hobi membaca besar sudutnya 72°. Persentase siswa yang hobi membaca adalah …",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "answer": 1,
+      "pembahasan": "Persentase = 72/360 × 100% = 20%."
+    },
+    {
+      "bab": "Penyajian Data",
+      "q": "Penjualan es krim selama lima hari: Senin 12, Selasa 15, Rabu 9, Kamis 18, Jumat 16. Selisih penjualan tertinggi dan terendah adalah …",
+      "options": [
+        "6",
+        "7",
+        "11",
+        "9"
+      ],
+      "answer": 3,
+      "pembahasan": "Tertinggi 18 (Kamis), terendah 9 (Rabu). Selisih = 18 − 9 = 9."
+    },
+    {
+      "bab": "Penyajian Data",
+      "q": "Suhu ruangan pada lima jam berturut-turut adalah 26°C, 28°C, 27°C, 31°C, dan 30°C. Kenaikan suhu terbesar antarjam berturut-turut adalah …",
+      "options": [
+        "2°C",
+        "3°C",
+        "4°C",
+        "5°C"
+      ],
+      "answer": 2,
+      "pembahasan": "Perubahan: +2, −1, +4, −1. Kenaikan terbesar adalah 4°C, dari 27°C ke 31°C."
+    },
+    {
+      "bab": "Penyajian Data",
+      "q": "Sebuah sekolah memiliki 600 siswa. Pada diagram lingkaran, sektor siswa yang membawa bekal adalah 30%. Banyak siswa yang membawa bekal adalah …",
+      "options": [
+        "150 siswa",
+        "180 siswa",
+        "200 siswa",
+        "240 siswa"
+      ],
+      "answer": 1,
+      "pembahasan": "30% × 600 = 0,3 × 600 = 180 siswa."
+    },
+    {
+      "bab": "Penyajian Data",
+      "q": "Jenis diagram yang paling tepat untuk menunjukkan perubahan suhu suatu kota setiap jam selama sehari adalah …",
+      "options": [
+        "diagram batang",
+        "diagram lingkaran",
+        "diagram garis",
+        "tabel turus"
+      ],
+      "answer": 2,
+      "pembahasan": "Diagram garis cocok untuk menampilkan perubahan data dari waktu ke waktu sehingga kenaikan dan penurunannya terlihat jelas."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Rata-rata dari data 6, 7, 8, 9, dan 10 adalah …",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah = 40, banyak data 5, sehingga rata-rata = 40 : 5 = 8."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Rata-rata nilai 5 siswa adalah 72. Jika satu siswa bernilai 84 bergabung, rata-rata nilai 6 siswa sekarang adalah …",
+      "options": [
+        "74",
+        "73",
+        "75",
+        "76"
+      ],
+      "answer": 0,
+      "pembahasan": "Jumlah awal = 5 × 72 = 360. Jumlah baru = 360 + 84 = 444. Rata-rata = 444 : 6 = 74."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Median dari data 12, 7, 9, 15, 8, 11, 10 adalah …",
+      "options": [
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "pembahasan": "Urutkan: 7, 8, 9, 10, 11, 12, 15. Banyak data 7 (ganjil), median adalah data ke-4, yaitu 10."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Median dari data 4, 9, 6, 12, 8, 10 adalah …",
+      "options": [
+        "8",
+        "8,5",
+        "9",
+        "9,5"
+      ],
+      "answer": 1,
+      "pembahasan": "Urutkan: 4, 6, 8, 9, 10, 12. Banyak data 6 (genap), median = (8 + 9) : 2 = 8,5."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Modus dari data 3, 5, 4, 5, 6, 4, 5, 7, 4, 5 adalah …",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "pembahasan": "Frekuensi: 3 muncul 1 kali, 4 muncul 3 kali, 5 muncul 4 kali, 6 muncul 1 kali, 7 muncul 1 kali. Yang paling sering adalah 5."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Tabel nilai: nilai 5 dipilih 2 siswa, nilai 6 dipilih 3 siswa, nilai 7 dipilih 4 siswa, nilai 8 dipilih 1 siswa. Rata-rata nilainya adalah …",
+      "options": [
+        "6,4",
+        "6,2",
+        "6,6",
+        "6,8"
+      ],
+      "answer": 0,
+      "pembahasan": "Jumlah nilai = 5×2 + 6×3 + 7×4 + 8×1 = 10 + 18 + 28 + 8 = 64. Banyak siswa = 10. Rata-rata = 64 : 10 = 6,4."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Nilai empat ulangan Rani adalah 70, 80, 75, dan x. Jika rata-ratanya 78, nilai x adalah …",
+      "options": [
+        "85",
+        "86",
+        "88",
+        "87"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah seluruh nilai = 4 × 78 = 312. Jumlah tiga nilai lain = 70 + 80 + 75 = 225. Jadi x = 312 − 225 = 87."
+    },
+    {
+      "bab": "Mean, Median, dan Modus",
+      "q": "Rata-rata 7 bilangan adalah 15. Jika satu bilangan yang bernilai 27 dikeluarkan, rata-rata 6 bilangan sisanya adalah …",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 1,
+      "pembahasan": "Jumlah 7 bilangan = 7 × 15 = 105. Setelah 27 dikeluarkan, jumlah = 78. Rata-rata = 78 : 6 = 13."
+    },
+    {
+      "bab": "Jangkauan dan Menafsirkan Data",
+      "q": "Jangkauan (range) dari data 14, 22, 9, 30, 18 adalah …",
+      "options": [
+        "16",
+        "19",
+        "21",
+        "23"
+      ],
+      "answer": 2,
+      "pembahasan": "Jangkauan = data terbesar − data terkecil = 30 − 9 = 21."
+    },
+    {
+      "bab": "Jangkauan dan Menafsirkan Data",
+      "q": "Data tinggi tanaman (cm): 20, 22, 21, 23, 94. Ukuran pemusatan yang paling tepat mewakili data ini adalah …",
+      "options": [
+        "mean",
+        "median",
+        "modus",
+        "jangkauan"
+      ],
+      "answer": 1,
+      "pembahasan": "Nilai 94 adalah data ekstrem yang membuat mean terlalu besar (mean = 36). Median (22) tidak banyak terpengaruh data ekstrem sehingga lebih mewakili."
+    },
+    {
+      "bab": "Jangkauan dan Menafsirkan Data",
+      "q": "Data 4, 8, 6, 10, 12 masing-masing ditambah 5. Mean dan jangkauan data baru adalah …",
+      "options": [
+        "mean 13 dan jangkauan 8",
+        "mean 13 dan jangkauan 13",
+        "mean 8 dan jangkauan 13",
+        "mean 8 dan jangkauan 8"
+      ],
+      "answer": 0,
+      "pembahasan": "Mean awal = 40 : 5 = 8, jadi mean baru = 8 + 5 = 13. Jangkauan awal = 12 − 4 = 8, dan tidak berubah karena selisihnya tetap. Jawaban: mean 13, jangkauan 8."
+    },
+    {
+      "bab": "Jangkauan dan Menafsirkan Data",
+      "q": "Toko sepatu ingin menentukan ukuran sepatu yang paling perlu diperbanyak stoknya. Ukuran pemusatan yang paling tepat digunakan adalah …",
+      "options": [
+        "mean",
+        "median",
+        "jangkauan",
+        "modus"
+      ],
+      "answer": 3,
+      "pembahasan": "Ukuran yang paling banyak dibeli adalah data yang paling sering muncul, yaitu modus."
+    },
+    {
+      "bab": "Jangkauan dan Menafsirkan Data",
+      "q": "Data terurut 2, 4, 6, x, 10, 12, 14 memiliki median yang sama dengan mean. Nilai x adalah …",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": 0,
+      "pembahasan": "Median adalah data ke-4, yaitu x. Mean = (48 + x) : 7. Karena x = (48 + x) : 7, maka 7x = 48 + x, 6x = 48, x = 8."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa perbedaan mean, median, dan modus?",
+      "a": "Mean adalah rata-rata, yaitu jumlah seluruh data dibagi banyak data. Median adalah nilai tengah setelah data diurutkan. Modus adalah nilai yang paling sering muncul. Ketiganya sama-sama ukuran pemusatan, tetapi dipakai pada situasi berbeda: mean untuk data merata, median jika ada data ekstrem, dan modus untuk mencari pilihan terbanyak."
+    },
+    {
+      "q": "Bagaimana cara menghitung sudut diagram lingkaran?",
+      "a": "Bagi banyak data satu kategori dengan jumlah seluruh data, lalu kalikan dengan 360°. Misalnya 15 dari 40 siswa berarti 15/40 × 360° = 135°. Untuk persentase, kalikan perbandingan itu dengan 100%. Setelah selesai, periksa bahwa jumlah semua sudut sektor tepat 360° dan jumlah persentasenya 100%."
+    },
+    {
+      "q": "Kapan median lebih baik dipakai daripada mean?",
+      "a": "Gunakan median ketika ada data ekstrem atau pencilan, yaitu nilai yang sangat jauh dari data lainnya. Nilai seperti itu menarik mean ke arahnya sehingga tidak lagi mewakili kebanyakan data. Median hanya bergantung pada posisi tengah data, jadi hasilnya lebih stabil. Contohnya data gaji atau harga rumah yang sebagian sangat tinggi."
+    },
+    {
+      "q": "Bagaimana cara belajar statistika kelas 8 agar cepat paham?",
+      "a": "Mulai dari membaca tabel dan diagram dengan teliti, lalu hafalkan rumus mean, median, dan modus dengan mengerjakannya pada data sederhana. Urutkan data sebelum mencari median dan selalu periksa hasil dengan memasukkan kembali ke soal. Latih soal cerita secara rutin, lalu cocokkan jawabanmu dengan pembahasan di halaman ini."
+    }
+  ]
+}

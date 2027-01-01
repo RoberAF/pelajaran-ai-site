@@ -185,8 +185,9 @@
       "keyword": "soal statistika kelas 8",
       "volume_id": 1900,
       "source": "dataforseo-2026-12-15",
-      "status": "todo",
-      "label": "Statistika Kelas 8"
+      "status": "done",
+      "label": "Statistika Kelas 8",
+      "date": "2027-01-01"
     },
     {
       "slug": "soal-peluang-kelas-8",
