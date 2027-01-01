@@ -130,3 +130,11 @@
 - Search Console: usado. 28 filas (marca, home y páginas de soal); sin consultas nuevas ni candidatas a mejora.
 - Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
 - Problemas: ninguno. Pendiente humano: permitir pelajaranai.com y las webs oficiales de apps en la red del entorno para los panduan.
+
+## 2027-01-01 — página nueva
+- Tarea: nueva (`topik`), viernes, sin mejora. El panduan sigue `blocked`; el primer `todo` no es panduan.
+- URL: https://pelajaranai.com/soal-statistika-kelas-8/
+- Keyword: «soal statistika kelas 8» (volumen ID 1.900).
+- Search Console: usado. 28 filas (marca, home y páginas de soal); sin consultas nuevas ni candidatas a mejora.
+- Validación: `npm run build`, `check_soal.py` y `seo_check.py` OK.
+- Problemas: ninguno. Pendiente humano: permitir pelajaranai.com y las webs oficiales de apps en la red del entorno para los panduan.
