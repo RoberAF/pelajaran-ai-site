@@ -198,8 +198,9 @@
       "keyword": "soal peluang kelas 8",
       "volume_id": 1600,
       "source": "dataforseo-2026-12-15",
-      "status": "todo",
-      "label": "Peluang Kelas 8"
+      "status": "done",
+      "label": "Peluang Kelas 8",
+      "date": "2027-01-02"
     },
     {
       "slug": "soal-perpangkatan-kelas-9",

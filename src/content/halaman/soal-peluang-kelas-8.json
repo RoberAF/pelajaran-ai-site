@@ -1,0 +1,313 @@
+{
+  "slug": "soal-peluang-kelas-8",
+  "jenis": "topik",
+  "mapel": "Matematika",
+  "kelas": 8,
+  "jenjang": "SMP",
+  "label": "Peluang Kelas 8",
+  "h1": "Soal Peluang Kelas 8 + Kunci Jawaban dan Pembahasan",
+  "title": "Soal Peluang Kelas 8 + Kunci Jawaban dan Pembahasan",
+  "description": "Soal peluang kelas 8 SMP: 20 soal pilihan ganda tentang ruang sampel, peluang teoretik, dan frekuensi harapan lengkap dengan kunci jawaban serta pembahasan.",
+  "intro": "Halaman ini berisi latihan soal peluang untuk kelas 8 SMP Kurikulum Merdeka. Kamu akan berlatih menentukan ruang sampel, menghitung peluang dadu, koin, dan kartu, serta memakai frekuensi relatif dan frekuensi harapan. Ada contoh yang dikerjakan langkah demi langkah, lalu 20 soal pilihan ganda lengkap dengan kunci jawaban dan pembahasan.",
+  "bab": [
+    {
+      "judul": "Ruang Sampel dan Kejadian",
+      "semester": 2,
+      "ringkasan": "Percobaan acak adalah percobaan yang hasilnya tidak dapat dipastikan sebelumnya, misalnya melempar dadu atau koin. Himpunan semua hasil yang mungkin disebut ruang sampel dan dilambangkan S, sedangkan banyak anggotanya ditulis n(S). Setiap anggota ruang sampel disebut titik sampel. Kejadian adalah himpunan bagian dari ruang sampel, yaitu hasil-hasil yang kita perhatikan, misalnya muncul mata dadu genap. Untuk menuliskan ruang sampel, gunakan daftar, tabel, atau diagram pohon agar tidak ada hasil yang terlewat. Jika suatu percobaan terdiri atas beberapa tahap, banyak hasilnya didapat dengan mengalikan banyak hasil setiap tahap. Misalnya satu koin dan satu dadu memiliki 2 × 6 = 12 titik sampel. Pastikan kamu menghitung hasil yang berbeda urutan sebagai hasil berbeda, misalnya (1,6) berbeda dengan (6,1) pada pelemparan dua dadu.",
+      "poin": [
+        "Ruang sampel S adalah himpunan semua hasil yang mungkin",
+        "Kejadian adalah himpunan bagian dari ruang sampel",
+        "Satu dadu: n(S) = 6; satu koin: n(S) = 2; dua dadu: n(S) = 36",
+        "Percobaan bertahap: kalikan banyak hasil tiap tahap",
+        "Gunakan tabel atau diagram pohon agar tidak ada hasil yang terlewat"
+      ],
+      "contoh": "Tuliskan ruang sampel pelemparan dua koin. Langkah 1: koin pertama bisa A atau G. Langkah 2: untuk tiap hasil, koin kedua juga bisa A atau G. Langkah 3: S = {AA, AG, GA, GG}, sehingga n(S) = 4."
+    },
+    {
+      "judul": "Peluang Teoretik",
+      "semester": 2,
+      "ringkasan": "Peluang teoretik suatu kejadian adalah perbandingan antara banyak hasil yang diinginkan dengan banyak seluruh hasil yang mungkin, dengan syarat setiap hasil memiliki kesempatan yang sama. Rumusnya P(A) = n(A) : n(S). Nilai peluang selalu berada antara 0 dan 1. Peluang 0 berarti kejadian mustahil, sedangkan peluang 1 berarti kejadian pasti. Peluang bahwa kejadian A tidak terjadi disebut komplemen dan dihitung dengan 1 − P(A). Jumlah peluang semua hasil yang mungkin sama dengan 1. Pada pelemparan dua dadu, hitung dulu banyak pasangan yang memenuhi syarat, lalu bagi dengan 36. Hasil peluang sebaiknya ditulis dalam bentuk pecahan paling sederhana. Selalu cek apakah bilangan yang kamu dapat berada di antara 0 dan 1 sebelum menjawab. Latihan soal dadu, koin, dan kartu membantu kamu terbiasa memakai rumus ini dengan cepat, teliti, dan percaya diri.",
+      "poin": [
+        "P(A) = n(A) : n(S)",
+        "0 ≤ P(A) ≤ 1; peluang 0 = mustahil, peluang 1 = pasti",
+        "Peluang komplemen: P(bukan A) = 1 − P(A)",
+        "Dua dadu: n(S) = 36; dua koin: n(S) = 4",
+        "Sederhanakan pecahan hasil akhir"
+      ],
+      "contoh": "Sebuah kotak berisi 4 bola merah dan 6 bola putih. Berapa peluang terambil bola merah? Langkah 1: n(S) = 4 + 6 = 10. Langkah 2: n(A) = 4. Langkah 3: P = 4/10 = 2/5."
+    },
+    {
+      "judul": "Peluang Empirik dan Frekuensi Harapan",
+      "semester": 2,
+      "ringkasan": "Peluang empirik atau frekuensi relatif diperoleh dari hasil percobaan yang benar-benar dilakukan, yaitu banyak kejadian muncul dibagi banyak percobaan. Misalnya sebuah koin dilempar 100 kali dan angka muncul 48 kali, maka frekuensi relatifnya 48/100. Semakin banyak percobaan dilakukan, frekuensi relatif cenderung mendekati peluang teoretiknya. Peluang empirik berguna jika hasil tidak sama mungkin, misalnya menentukan peluang lampu rusak dari hasil pemeriksaan di pabrik. Frekuensi harapan adalah perkiraan banyaknya suatu kejadian terjadi pada banyak percobaan tertentu, yaitu peluang dikali banyak percobaan. Jika peluang hujan 0,2 dalam 30 hari, harapan hari hujan adalah 6 hari. Ingat bahwa frekuensi harapan hanyalah perkiraan, sehingga hasil nyata bisa sedikit berbeda. Dalam soal cerita, tentukan dulu peluangnya, lalu kalikan dengan banyak percobaan yang ditanyakan dan tulis satuannya dengan benar agar jawabanmu lengkap.",
+      "poin": [
+        "Frekuensi relatif = banyak kejadian muncul : banyak percobaan",
+        "Semakin banyak percobaan, frekuensi relatif mendekati peluang teoretik",
+        "Frekuensi harapan = peluang × banyak percobaan",
+        "Peluang empirik dipakai jika hasil tidak sama mungkin",
+        "Frekuensi harapan hanyalah perkiraan"
+      ],
+      "contoh": "Peluang sebuah mesin menghasilkan produk cacat adalah 0,02. Berapa perkiraan cacat dari 1.500 produk? Langkah 1: frekuensi harapan = peluang × banyak percobaan. Langkah 2: 0,02 × 1.500 = 30. Jadi perkiraan ada 30 produk cacat."
+    }
+  ],
+  "soal": [
+    {
+      "bab": "Ruang Sampel dan Kejadian",
+      "q": "Pada pelemparan satu dadu, banyak anggota ruang sampelnya adalah …",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "36"
+      ],
+      "answer": 1,
+      "pembahasan": "Mata dadu yang mungkin muncul adalah 1, 2, 3, 4, 5, 6 sehingga n(S) = 6. Jawaban: 6."
+    },
+    {
+      "bab": "Ruang Sampel dan Kejadian",
+      "q": "Dua koin dilempar bersamaan. Banyak titik sampelnya adalah …",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "pembahasan": "Setiap koin punya 2 hasil, sehingga 2 × 2 = 4, yaitu AA, AG, GA, GG. Jawaban: 4."
+    },
+    {
+      "bab": "Ruang Sampel dan Kejadian",
+      "q": "Sebuah koin dan sebuah dadu dilempar bersamaan. Banyak anggota ruang sampelnya adalah …",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "pembahasan": "Koin punya 2 hasil dan dadu punya 6 hasil, sehingga n(S) = 2 × 6 = 12. Jawaban: 12."
+    },
+    {
+      "bab": "Ruang Sampel dan Kejadian",
+      "q": "Pada pelemparan satu dadu, banyak anggota kejadian muncul mata dadu prima adalah …",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "pembahasan": "Bilangan prima pada mata dadu adalah 2, 3, dan 5, sehingga ada 3 anggota. Angka 1 bukan prima. Jawaban: 3."
+    },
+    {
+      "bab": "Ruang Sampel dan Kejadian",
+      "q": "Tiga koin dilempar bersamaan. Banyak anggota ruang sampelnya adalah …",
+      "options": [
+        "8",
+        "6",
+        "9",
+        "16"
+      ],
+      "answer": 0,
+      "pembahasan": "Setiap koin punya 2 hasil, sehingga 2 × 2 × 2 = 8. Jawaban: 8."
+    },
+    {
+      "bab": "Ruang Sampel dan Kejadian",
+      "q": "Sebuah kartu diambil dari kartu bernomor 1 sampai 10. Banyak anggota kejadian terambil bilangan genap yang lebih dari 4 adalah …",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "pembahasan": "Bilangan genap lebih dari 4 pada 1 sampai 10 adalah 6, 8, dan 10. Jadi ada 3 anggota. Jawaban: 3."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Peluang muncul mata dadu 5 pada pelemparan satu dadu adalah …",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "5/6"
+      ],
+      "answer": 2,
+      "pembahasan": "Ada 1 hasil yang diinginkan dari 6 hasil yang mungkin, sehingga P = 1/6. Jawaban: 1/6."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Pada pelemparan satu dadu, peluang muncul mata dadu prima adalah …",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "answer": 0,
+      "pembahasan": "Mata dadu prima adalah 2, 3, 5 sehingga ada 3 hasil. P = 3/6 = 1/2. Jawaban: 1/2."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Sebuah kotak berisi 5 bola merah, 3 bola biru, dan 2 bola hijau. Satu bola diambil secara acak. Peluang terambil bola biru adalah …",
+      "options": [
+        "3/5",
+        "3/7",
+        "3/8",
+        "3/10"
+      ],
+      "answer": 3,
+      "pembahasan": "Jumlah bola 5 + 3 + 2 = 10. Bola biru ada 3, sehingga P = 3/10. Jawaban: 3/10."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Pada kotak yang sama (5 merah, 3 biru, 2 hijau), peluang terambil bola yang bukan hijau adalah …",
+      "options": [
+        "1/5",
+        "4/5",
+        "2/5",
+        "3/5"
+      ],
+      "answer": 1,
+      "pembahasan": "Peluang hijau = 2/10 = 1/5. Peluang bukan hijau = 1 − 1/5 = 4/5. Jawaban: 4/5."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Dua koin dilempar bersamaan. Peluang muncul dua sisi angka adalah …",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "3/4"
+      ],
+      "answer": 2,
+      "pembahasan": "Ruang sampel ada 4 (AA, AG, GA, GG) dan hanya 1 yang dua angka. P = 1/4. Jawaban: 1/4."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Dua dadu dilempar bersamaan. Peluang jumlah kedua mata dadu sama dengan 7 adalah …",
+      "options": [
+        "1/6",
+        "1/12",
+        "1/9",
+        "7/36"
+      ],
+      "answer": 0,
+      "pembahasan": "Pasangan berjumlah 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) ada 6 dari 36. P = 6/36 = 1/6. Jawaban: 1/6."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Dua dadu dilempar bersamaan. Peluang jumlah kedua mata dadu sama dengan 10 adalah …",
+      "options": [
+        "1/6",
+        "1/9",
+        "1/18",
+        "1/12"
+      ],
+      "answer": 3,
+      "pembahasan": "Pasangan berjumlah 10: (4,6), (5,5), (6,4) ada 3 dari 36. P = 3/36 = 1/12. Jawaban: 1/12."
+    },
+    {
+      "bab": "Peluang Teoretik",
+      "q": "Sebuah kartu diambil dari kartu bernomor 1 sampai 20. Peluang terambil kartu kelipatan 3 adalah …",
+      "options": [
+        "1/4",
+        "3/10",
+        "1/3",
+        "7/20"
+      ],
+      "answer": 1,
+      "pembahasan": "Kelipatan 3: 3, 6, 9, 12, 15, 18 ada 6 kartu. P = 6/20 = 3/10. Jawaban: 3/10."
+    },
+    {
+      "bab": "Peluang Empirik dan Frekuensi Harapan",
+      "q": "Sebuah dadu dilempar 60 kali dan mata dadu 4 muncul 12 kali. Frekuensi relatif munculnya mata dadu 4 adalah …",
+      "options": [
+        "1/5",
+        "1/6",
+        "1/4",
+        "1/10"
+      ],
+      "answer": 0,
+      "pembahasan": "Frekuensi relatif = banyak kejadian : banyak percobaan = 12/60 = 1/5. Jawaban: 1/5."
+    },
+    {
+      "bab": "Peluang Empirik dan Frekuensi Harapan",
+      "q": "Sebuah koin dilempar 50 kali dan sisi angka muncul 27 kali. Peluang empirik muncul sisi gambar adalah …",
+      "options": [
+        "27/50",
+        "1/2",
+        "21/50",
+        "23/50"
+      ],
+      "answer": 3,
+      "pembahasan": "Sisi gambar muncul 50 − 27 = 23 kali. Peluang empiriknya 23/50. Jawaban: 23/50."
+    },
+    {
+      "bab": "Peluang Empirik dan Frekuensi Harapan",
+      "q": "Peluang hujan turun pada suatu hari di bulan tertentu adalah 0,3. Dalam 30 hari, frekuensi harapan turun hujan adalah … hari.",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 2,
+      "pembahasan": "Frekuensi harapan = peluang × banyak percobaan = 0,3 × 30 = 9. Jawaban: 9 hari."
+    },
+    {
+      "bab": "Peluang Empirik dan Frekuensi Harapan",
+      "q": "Sebuah dadu dilempar 120 kali. Frekuensi harapan muncul mata dadu kelipatan 3 adalah …",
+      "options": [
+        "20",
+        "40",
+        "60",
+        "80"
+      ],
+      "answer": 1,
+      "pembahasan": "Kelipatan 3 pada dadu adalah 3 dan 6, sehingga P = 2/6 = 1/3. Frekuensi harapan = 1/3 × 120 = 40. Jawaban: 40."
+    },
+    {
+      "bab": "Peluang Empirik dan Frekuensi Harapan",
+      "q": "Dari 500 lampu yang diperiksa, 15 lampu rusak. Jika pabrik memproduksi 4.000 lampu dengan kualitas sama, perkiraan banyak lampu rusak adalah …",
+      "options": [
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "answer": 3,
+      "pembahasan": "Peluang empirik rusak = 15/500 = 0,03. Perkiraan rusak = 0,03 × 4.000 = 120. Jawaban: 120."
+    },
+    {
+      "bab": "Peluang Empirik dan Frekuensi Harapan",
+      "q": "Sebuah kantong berisi 4 kelereng merah dan beberapa kelereng biru. Jika peluang terambil kelereng merah adalah 2/5, banyak kelereng biru adalah …",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "pembahasan": "Misalkan jumlah seluruh kelereng N. Maka 4/N = 2/5, sehingga N = 10. Kelereng biru = 10 − 4 = 6. Jawaban: 6."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apa perbedaan peluang empirik dan peluang teoretik?",
+      "a": "Peluang teoretik dihitung dari analisis semua hasil yang mungkin, misalnya peluang angka pada koin adalah 1/2. Peluang empirik dihitung dari hasil percobaan nyata, yaitu banyak kejadian muncul dibagi banyak percobaan. Jika percobaan dilakukan sangat banyak, peluang empirik biasanya mendekati peluang teoretik."
+    },
+    {
+      "q": "Bagaimana cara cepat menghitung peluang dua dadu?",
+      "a": "Ruang sampel dua dadu selalu 36. Buat tabel 6 × 6 lalu tandai pasangan yang memenuhi syarat soal, misalnya jumlah 7 ada 6 pasangan. Setelah itu bagi banyak pasangan itu dengan 36 dan sederhanakan pecahannya. Tabel membantu agar tidak ada pasangan yang terlewat."
+    },
+    {
+      "q": "Mengapa nilai peluang tidak boleh lebih dari 1?",
+      "a": "Banyak hasil yang diinginkan tidak mungkin melebihi banyak seluruh hasil yang mungkin, sehingga perbandingannya paling besar 1. Peluang 1 berarti kejadian pasti terjadi dan peluang 0 berarti mustahil. Jika hasil hitunganmu lebih dari 1 atau negatif, periksa kembali n(A) dan n(S)."
+    },
+    {
+      "q": "Bagaimana cara belajar peluang agar cepat paham?",
+      "a": "Mulai dari menuliskan ruang sampel dengan tabel atau diagram pohon, lalu hitung n(A) dan n(S). Kerjakan soal dadu, koin, dan kartu secara bertahap, periksa pembahasan setiap soal, dan ulangi soal yang salah. Terakhir, latih soal cerita tentang frekuensi harapan. Belajar sedikit tetapi rutin setiap hari lebih efektif daripada menumpuk semuanya sehari sebelum ulangan."
+    }
+  ]
+}
